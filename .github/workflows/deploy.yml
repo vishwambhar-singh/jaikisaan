@@ -6,13 +6,16 @@ on:
       - main
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 concurrency:
   group: jaikisaansolar-production
   cancel-in-progress: true
 
 jobs:
   deploy:
-    name: Build & Deploy to EC2
+    name: Build & Deploy
     runs-on: ubuntu-latest
 
     steps:
@@ -56,3 +59,18 @@ jobs:
           target: "/opt/apps/jaikisaansolar-website/frontend"
           strip_components: 1
           overwrite: true
+
+      - name: Build & Deploy to GitHub Pages
+        if: ${{ github.repository == 'vishwambhar-singh/jaikisaan' }}
+        run: |
+          npx tsc -b
+          npx vite build --base=/jaikisaan/
+          touch dist/.nojekyll
+          cd dist
+          git init
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b gh-pages
+          git add -A
+          git commit -m "deploy: ${{ github.sha }}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages

@@ -14,7 +14,7 @@ function run(cmd, cwd = rootDir) {
 }
 
 console.log('--- Step 1: Building project for GitHub Pages ---');
-run('npm run build');
+run('npx tsc -b && npx vite build --base=/jaikisaan/');
 
 // Ensure .nojekyll exists in dist
 const nojekyllPath = path.join(distDir, '.nojekyll');
