@@ -579,7 +579,7 @@ const Contact: React.FC = () => {
                     </div>
                   )}
                   <a
-                    href="https://maps.google.com"
+                    href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(hub.address)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-2 text-xs font-heading font-semibold text-[#005733] flex items-center justify-between hover:underline pt-2 border-t border-[#F0F2EB]"

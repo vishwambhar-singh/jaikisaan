@@ -10,7 +10,6 @@ import Projects from './pages/Projects';
 import CaseStudy from './pages/CaseStudy';
 import Contact from './pages/Contact';
 import Blog from './pages/Blog';
-import CitySelectorPage from './pages/CitySelectorPage';
 import Founder from './pages/Founder';
 import Partners from './pages/Partners';
 import Investors from './pages/Investors';
@@ -31,9 +30,9 @@ const App: React.FC = () => {
           <Route path="/solutions" element={<Solutions />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/projects/:slug" element={<CaseStudy />} />
-          <Route path="/city-selector" element={<CitySelectorPage />} />
-          <Route path="/city-architecture" element={<CitySelectorPage />} />
-          <Route path="/city-spec" element={<CitySelectorPage />} />
+          <Route path="/city-selector" element={<Navigate to="/careers" replace />} />
+          <Route path="/city-architecture" element={<Navigate to="/careers" replace />} />
+          <Route path="/city-spec" element={<Navigate to="/careers" replace />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/founder" element={<Founder />} />

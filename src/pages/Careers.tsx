@@ -76,7 +76,7 @@ const Careers: React.FC = () => {
                       ARCHIVED LISTING · {role.location.toUpperCase()}
                     </span>
                     <span className="text-xs font-mono text-[#4B6D00] font-semibold">
-                      Exp: {role.experience}
+                      Experience: {role.experience}
                     </span>
                   </div>
 
@@ -100,7 +100,7 @@ const Careers: React.FC = () => {
 
                   <div className="pt-3 border-t border-[#E8EAE3]">
                     <strong className="text-xs font-mono text-[#1A1C19] uppercase tracking-wider block mb-1">
-                      Candidate Profile:
+                      Candidate profile:
                     </strong>
                     <p className="font-body text-xs text-[#3F4942] leading-relaxed">
                       {role.qualification}

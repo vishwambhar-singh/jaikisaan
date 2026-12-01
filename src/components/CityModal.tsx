@@ -1,7 +1,6 @@
 import React from 'react';
-import { X, CheckCircle, MapPin, Zap, Sun, Shield, ArrowRight } from 'lucide-react';
-import { CITIES, CITY_DETAILS, City, useCity } from '../context/CityContext';
-import { Link } from 'react-router-dom';
+import { X, CheckCircle, MapPin, Zap, Sun, Shield } from 'lucide-react';
+import { CITIES, CITY_DETAILS, useCity } from '../context/CityContext';
 
 const CityModal: React.FC = () => {
   const { activeCity, setActiveCity, modalOpen, setModalOpen, cityData } = useCity();
@@ -111,13 +110,6 @@ const CityModal: React.FC = () => {
           </div>
 
           <div className="flex items-center gap-2 flex-shrink-0">
-            <Link
-              to="/city-selector"
-              onClick={() => setModalOpen(false)}
-              className="text-xs font-body text-brand-lime hover:underline flex items-center gap-1 mr-2"
-            >
-              Full Spec Architecture <ArrowRight size={12} />
-            </Link>
             <button
               onClick={() => setModalOpen(false)}
               className="h-10 px-5 rounded-xl bg-brand-forest hover:bg-brand-forestLight text-white font-body font-semibold text-xs border border-brand-forest transition-colors shadow-glow-lime"
