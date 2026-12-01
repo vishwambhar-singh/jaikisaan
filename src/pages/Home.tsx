@@ -870,17 +870,17 @@ const CEOSection: React.FC = () => (
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* Left Column: Portrait */}
           <div className="lg:col-span-5 flex flex-col gap-4">
-            <div className="relative rounded-2xl overflow-hidden shadow-elevated h-96 sm:h-[440px] bg-neutral-100">
+            <div className="relative rounded-2xl overflow-hidden shadow-elevated aspect-[2/3] w-full max-w-[420px] mx-auto bg-neutral-100">
               <img
                 src={asset('/assets/images/sanjeev-kumar-portrait.jpg')}
                 alt="Sanjeev Kumar — Chief Executive Officer"
-                className="w-full h-full object-cover object-center"
+                className="w-full h-full object-cover object-top"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
               <div className="absolute bottom-5 left-5 right-5 text-white">
                 <div className="font-heading font-extrabold text-xl">Sanjeev Kumar</div>
-                <div className="text-xs font-mono text-brand-lime">Founder &amp; Group CEO</div>
-                <div className="text-[11px] text-gray-300 mt-0.5">JaiKisaan Solar (A SunScope Group Company)</div>
+                <div className="text-xs font-mono text-brand-lime">Founder &amp; Chief Executive Officer</div>
+                <div className="text-[11px] text-gray-300 mt-0.5">JaiKisaan Solar Pvt. Ltd. (SunScope Group)</div>
               </div>
             </div>
 

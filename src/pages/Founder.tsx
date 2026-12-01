@@ -65,18 +65,25 @@ const Founder: React.FC = () => (
       <div className="max-w-[1248px] mx-auto px-6 flex flex-col gap-12">
 
         {/* ─── Executive Profile Banner ─────────────────────────────────────── */}
-        <div className="rounded-3xl overflow-hidden border border-[#E8EAE3] shadow-card bg-white grid md:grid-cols-12 items-center">
+        <div className="rounded-3xl overflow-hidden border border-[#E8EAE3] shadow-card bg-white p-6 sm:p-8 md:p-12 grid md:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Portrait Column */}
-          <div className="md:col-span-5 h-[400px] sm:h-[460px] relative overflow-hidden bg-neutral-100">
-            <img
-              src={asset('/assets/images/sanjeev-kumar-portrait.jpg')}
-              alt="Sanjeev Kumar - CEO, SunScope Group of Companies"
-              className="w-full h-full object-cover object-center"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent md:hidden" />
+          <div className="md:col-span-5">
+            <div className="relative rounded-2xl overflow-hidden shadow-elevated aspect-[2/3] w-full max-w-[420px] mx-auto bg-neutral-100">
+              <img
+                src={asset('/assets/images/sanjeev-kumar-portrait.jpg')}
+                alt="Sanjeev Kumar — Founder & CEO"
+                className="w-full h-full object-cover object-top"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+              <div className="absolute bottom-5 left-5 right-5 text-white">
+                <div className="font-heading font-extrabold text-xl">Sanjeev Kumar</div>
+                <div className="text-xs font-mono text-brand-lime">Founder &amp; Chief Executive Officer</div>
+                <div className="text-[11px] text-gray-300 mt-0.5">JaiKisaan Solar Pvt. Ltd. (SunScope Group)</div>
+              </div>
+            </div>
           </div>
           {/* Info & CTAs Column */}
-          <div className="md:col-span-7 p-8 md:p-12 flex flex-col justify-center gap-6">
+          <div className="md:col-span-7 flex flex-col justify-center gap-6">
             <div>
               <span className="text-xs font-mono font-semibold text-[#4B6D00] uppercase tracking-widest">
                 LEADERSHIP PROFILE
