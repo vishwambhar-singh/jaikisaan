@@ -1,6 +1,7 @@
 
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { submitInquiryToEmail } from '../lib/mail';
 import {
   Phone, Mail, MapPin, MessageCircle, CheckCircle, Clock, ArrowRight,
   Building2, Shield, Radio, ExternalLink, Zap
@@ -163,7 +164,9 @@ const FILTER_TABS = [
 
 const Contact: React.FC = () => {
   const [activeFilter, setActiveFilter] = useState('All Hubs (14 Displayed)');
+  const [submitting, setSubmitting] = useState(false);
   const [formSubmitted, setFormSubmitted] = useState(false);
+  const [errorMsg, setErrorMsg] = useState('');
   const [formData, setFormData] = useState({
     fullName: '',
     mobile: '',
@@ -179,9 +182,28 @@ const Contact: React.FC = () => {
     return hub.state === activeFilter;
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setFormSubmitted(true);
+    setSubmitting(true);
+    setErrorMsg('');
+    try {
+      await submitInquiryToEmail({
+        subject: `New Engineering Inquiry — ${formData.fullName} (${formData.hub || 'General'})`,
+        sourcePage: 'Contact Us · Engineering Feasibility Desk',
+        name: formData.fullName,
+        phone: formData.mobile,
+        email: formData.email,
+        hub: formData.hub,
+        category: formData.category,
+        monthlyBill: formData.monthlyBill,
+        details: formData.details,
+      });
+      setFormSubmitted(true);
+    } catch {
+      setErrorMsg('Unable to dispatch inquiry automatically. Please retry or email info@jaikisaansolar.com directly.');
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -374,12 +396,19 @@ const Contact: React.FC = () => {
                     />
                   </div>
 
+                  {errorMsg && (
+                    <div className="p-3 rounded-xl bg-red-50 border border-red-200 text-xs font-body text-red-700">
+                      {errorMsg}
+                    </div>
+                  )}
+
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-3">
                     <button
                       type="submit"
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl bg-[#005733] hover:bg-[#004729] text-white font-heading font-bold text-xs uppercase tracking-wider transition-colors shadow-card"
+                      disabled={submitting}
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl bg-[#005733] hover:bg-[#004729] disabled:opacity-60 text-white font-heading font-bold text-xs uppercase tracking-wider transition-colors shadow-card"
                     >
-                      <span>Submit Technical Inquiry</span>
+                      <span>{submitting ? 'Sending Inquiry...' : 'Submit Technical Inquiry'}</span>
                       <Zap size={14} />
                     </button>
                     <div className="flex items-center justify-center sm:justify-start gap-2 text-xs font-mono text-[#6E776F]">

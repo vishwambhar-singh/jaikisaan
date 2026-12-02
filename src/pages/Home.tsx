@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { asset } from '../lib/assets';
+import { submitInquiryToEmail } from '../lib/mail';
 import SolarSavingsCalculator from '../components/SolarSavingsCalculator';
 import {
   ArrowRight, MessageCircle, Zap, Sun, TrendingUp, Shield, Award, CheckCircle,
@@ -136,16 +137,15 @@ const HeroSection: React.FC = () => {
 
             {/* CTAs from Jaikisaanfinal.txt */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
-              <a
-                href="#calculator"
-                onClick={(e) => {
-                  e.preventDefault();
+              <button
+                type="button"
+                onClick={() => {
                   document.getElementById('calculator')?.scrollIntoView({ behavior: 'smooth' });
                 }}
                 className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl bg-brand-lime hover:bg-brand-limeHover text-[#17231D] font-heading font-bold text-xs sm:text-sm tracking-wide transition-all shadow-glow-lime text-center"
               >
                 Book a Free Solar Consultation <ArrowRight size={16} />
-              </a>
+              </button>
               <Link
                 to="/solutions"
                 className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl bg-transparent hover:bg-white/8 text-white font-heading font-semibold text-xs sm:text-sm tracking-wide transition-colors border border-white/20 text-center"
@@ -586,16 +586,15 @@ const SolutionsSection: React.FC = () => (
                     >
                       Explore Specifications <ArrowRight size={14} />
                     </Link>
-                    <a
-                      href="#feasibility"
-                      onClick={(e) => {
-                        e.preventDefault();
+                    <button
+                      type="button"
+                      onClick={() => {
                         document.getElementById('feasibility')?.scrollIntoView({ behavior: 'smooth' });
                       }}
                       className="text-xs font-body font-semibold text-[#3F4942] hover:text-brand-forest"
                     >
                       Book Feasibility Survey →
-                    </a>
+                    </button>
                   </div>
                 </div>
               </div>
@@ -862,85 +861,7 @@ const SustainabilitySection: React.FC = () => (
   </section>
 );
 
-// ─── Section 08: CEO's Corner — "Vision Beyond Energy" ────────────────────────
-const CEOSection: React.FC = () => (
-  <section className="bg-[#F9FAF4] py-20 md:py-28 border-b border-[#E8EAE3]">
-    <div className="max-w-[1248px] mx-auto px-6">
-      <div className="rounded-3xl bg-white border border-[#E8EAE3] p-8 md:p-14 shadow-card">
-        <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-          {/* Left Column: Portrait */}
-          <div className="lg:col-span-5 flex flex-col gap-4">
-            <div className="relative rounded-2xl overflow-hidden shadow-elevated aspect-[2/3] w-full max-w-[420px] mx-auto bg-neutral-100">
-              <img
-                src={asset('/assets/images/sanjeev-kumar-portrait.jpg')}
-                alt="Sanjeev Kumar — Chief Executive Officer"
-                className="w-full h-full object-cover object-top"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
-              <div className="absolute bottom-5 left-5 right-5 text-white">
-                <div className="font-heading font-extrabold text-xl">Sanjeev Kumar</div>
-                <div className="text-xs font-mono text-brand-lime">Founder &amp; Chief Executive Officer</div>
-                <div className="text-[11px] text-gray-300 mt-0.5">JaiKisaan Solar Pvt. Ltd. (SunScope Group)</div>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-3">
-              <span className="text-[11px] font-mono uppercase bg-[#F3F4EE] text-[#1A1C19] px-3 py-1.5 rounded-lg border border-[#E8EAE3] font-semibold">
-                ESG Governance Verified
-              </span>
-              <span className="text-[11px] font-mono uppercase bg-brand-forest/10 text-brand-forest px-3 py-1.5 rounded-lg font-semibold">
-                SunScope Group Executive
-              </span>
-            </div>
-          </div>
-
-          {/* Right Column: Signed Editorial Letter */}
-          <div className="lg:col-span-7 flex flex-col gap-5">
-            <span className="text-xs font-mono font-semibold text-[#4B6D00] uppercase tracking-widest">
-              VISION &amp; MISSION STATEMENT
-            </span>
-            <h2 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#1A1C19] leading-tight">
-              &ldquo;At SunScope Group of Companies, we believe in the power of innovation, sustainability, and collaboration to create a brighter future.&rdquo;
-            </h2>
-            <div className="flex flex-col gap-3.5 text-sm md:text-base font-body text-[#3F4942] leading-relaxed">
-              <p>
-                Our journey has been driven by a simple yet powerful vision—to bring clean energy, advanced technology, and financial empowerment to businesses and communities worldwide. Each of our group companies plays a key role: Jaikisaan Solar delivers EPC services for solar projects of all scales, eSunScope leads go-to-market strategy, and CityScene Global drives digital transformation.
-              </p>
-              <p>
-                Delivering quality with the highest professional standards is at the core of everything we do. We are committed to excellence in every aspect of our operations—from design and execution to service delivery and stakeholder engagement. Our approach is built on precision, reliability, and continuous improvement.
-              </p>
-            </div>
-
-            <div className="pt-4 border-t border-[#E8EAE3] flex flex-wrap items-center justify-between gap-3">
-              <div>
-                <div className="font-heading font-bold text-sm text-[#1A1C19]">Sanjeev Kumar</div>
-                <div className="text-xs font-body text-[#3F4942]">Group CEO, SunScope Group of Companies</div>
-              </div>
-              <div className="flex items-center gap-4">
-                <a
-                  href="https://youtu.be/Ij_OQRmgdpE"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-xs font-heading font-semibold text-brand-forest hover:underline"
-                >
-                  ▶ Watch Video Address
-                </a>
-                <Link
-                  to="/founder"
-                  className="text-xs font-heading font-semibold text-brand-forest hover:underline"
-                >
-                  Read full founder's message →
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-);
-
-// ─── Section 09: Solar Insights & Knowledge (3 Whitepaper Cards) ──────────────
+// ─── Section 08: Solar Insights & Knowledge (3 Whitepaper Cards) ──────────────
 const WHITEPAPERS = [
   {
     tag: 'SAVINGS & ROI',
@@ -1118,11 +1039,32 @@ const ConversionSection: React.FC = () => {
   const [form, setForm] = useState({
     name: '', phone: '', email: '', city: '', classification: '', goal: '', details: ''
   });
+  const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [errorMsg, setErrorMsg] = useState('');
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    setErrorMsg('');
+    try {
+      await submitInquiryToEmail({
+        subject: `New Solar Consultation Request — ${form.name} (${form.city})`,
+        sourcePage: 'Home Page · Solar Feasibility Audit',
+        name: form.name,
+        phone: form.phone,
+        email: form.email,
+        city: form.city,
+        category: form.classification,
+        goal: form.goal,
+        details: form.details,
+      });
+      setSubmitted(true);
+    } catch {
+      setErrorMsg('Unable to send automatically right now. Please retry or email info@jaikisaansolar.com directly.');
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -1293,11 +1235,18 @@ const ConversionSection: React.FC = () => {
                     />
                   </div>
 
+                  {errorMsg && (
+                    <div className="p-3 rounded-xl bg-red-500/15 border border-red-400/30 text-xs font-body text-red-200">
+                      {errorMsg}
+                    </div>
+                  )}
+
                   <button
                     type="submit"
-                    className="mt-2 h-12 px-4 rounded-xl bg-brand-lime hover:bg-brand-limeHover text-[#17231D] font-heading font-extrabold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2 shadow-glow-lime uppercase tracking-wider text-center"
+                    disabled={submitting}
+                    className="mt-2 h-12 px-4 rounded-xl bg-brand-lime hover:bg-brand-limeHover disabled:opacity-60 text-[#17231D] font-heading font-extrabold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2 shadow-glow-lime uppercase tracking-wider text-center"
                   >
-                    <span>Request Technical Feasibility Study</span> ⚡
+                    <span>{submitting ? 'Sending Consultation Request...' : 'Request Technical Feasibility Study'}</span> ⚡
                   </button>
                   <p className="text-center text-[11px] font-mono text-[#A3B3AA]">
                     Zero spam. Absolute confidentiality. Handled directly by senior solar engineers.
@@ -1323,7 +1272,6 @@ const Home: React.FC = () => (
     <WhyChooseUsSection />
     <ProjectShowcaseSection />
     <SustainabilitySection />
-    <CEOSection />
     <InsightsSection />
     <CalculatorSection />
     <TestimonialsSection />

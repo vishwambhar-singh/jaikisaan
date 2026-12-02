@@ -64,10 +64,10 @@ const Founder: React.FC = () => (
     <section className="bg-[#F9FAF4] py-14 md:py-20 border-b border-[#E8EAE3]">
       <div className="max-w-[1248px] mx-auto px-6 flex flex-col gap-12">
 
-        {/* ─── Executive Profile Banner ─────────────────────────────────────── */}
-        <div className="rounded-3xl overflow-hidden border border-[#E8EAE3] shadow-card bg-white p-6 sm:p-8 md:p-12 grid md:grid-cols-12 gap-8 lg:gap-12 items-center">
+        {/* ─── Executive Profile Banner (Vision & Mission Statement + Full Portrait) ─── */}
+        <div className="rounded-3xl overflow-hidden border border-[#E8EAE3] shadow-card bg-white p-6 sm:p-8 md:p-14 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* Portrait Column */}
-          <div className="md:col-span-5">
+          <div className="lg:col-span-5 flex flex-col gap-4">
             <div className="relative rounded-2xl overflow-hidden shadow-elevated aspect-[2/3] w-full max-w-[420px] mx-auto bg-neutral-100">
               <img
                 src={asset('/assets/images/sanjeev-kumar-portrait.jpg')}
@@ -81,40 +81,55 @@ const Founder: React.FC = () => (
                 <div className="text-[11px] text-gray-300 mt-0.5">JaiKisaan Solar Pvt. Ltd. (SunScope Group)</div>
               </div>
             </div>
-          </div>
-          {/* Info & CTAs Column */}
-          <div className="md:col-span-7 flex flex-col justify-center gap-6">
-            <div>
-              <span className="text-xs font-mono font-semibold text-[#4B6D00] uppercase tracking-widest">
-                LEADERSHIP PROFILE
+
+            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3">
+              <span className="text-[11px] font-mono uppercase bg-[#F3F4EE] text-[#1A1C19] px-3 py-1.5 rounded-lg border border-[#E8EAE3] font-semibold">
+                ESG Governance Verified
               </span>
-              <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-[#1A1C19] mt-2">
-                Sanjeev Kumar
-              </h2>
-              <p className="font-body text-base text-[#3F4942] mt-1 font-semibold">
-                Chief Executive Officer, SunScope Group of Companies · Jai Kisaan Solar
+              <span className="text-[11px] font-mono uppercase bg-brand-forest/10 text-brand-forest px-3 py-1.5 rounded-lg font-semibold">
+                SunScope Group Executive
+              </span>
+            </div>
+          </div>
+
+          {/* Right Column: Vision & Mission Statement + Actions */}
+          <div className="lg:col-span-7 flex flex-col justify-center gap-5">
+            <span className="text-xs font-mono font-semibold text-[#4B6D00] uppercase tracking-widest">
+              VISION &amp; MISSION STATEMENT
+            </span>
+            <h2 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#1A1C19] leading-tight">
+              &ldquo;At SunScope Group of Companies, we believe in the power of innovation, sustainability, and collaboration to create a brighter future.&rdquo;
+            </h2>
+            <div className="flex flex-col gap-3.5 text-sm md:text-base font-body text-[#3F4942] leading-relaxed">
+              <p>
+                Our journey has been driven by a simple yet powerful vision—to bring clean energy, advanced technology, and financial empowerment to businesses and communities worldwide. Each of our group companies plays a key role: Jaikisaan Solar delivers EPC services for solar projects of all scales, eSunScope leads go-to-market strategy, and CityScene Global drives digital transformation.
+              </p>
+              <p>
+                Delivering quality with the highest professional standards is at the core of everything we do. We are committed to excellence in every aspect of our operations—from design and execution to service delivery and stakeholder engagement. Our approach is built on precision, reliability, and continuous improvement.
               </p>
             </div>
 
-            <p className="font-body text-sm text-[#556A5C] leading-relaxed">
-              Leading the national clean energy transition through distributed solar engineering, agricultural solarization, and sustainable industrial microgrids across India.
-            </p>
-
-            <div className="flex gap-3 flex-wrap pt-2">
-              <a
-                href="https://youtu.be/Ij_OQRmgdpE"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-brand-lime text-brand-forest font-heading font-bold text-sm px-6 py-3 rounded-xl hover:bg-lime-400 transition-colors shadow-sm"
-              >
-                ▶ Watch Video Message
-              </a>
-              <Link
-                to="/contact"
-                className="inline-flex items-center gap-2 border border-brand-forest text-brand-forest font-heading font-bold text-sm px-6 py-3 rounded-xl hover:bg-brand-forest hover:text-white transition-colors"
-              >
-                Connect with Our Team ↗
-              </Link>
+            <div className="pt-4 border-t border-[#E8EAE3] flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <div className="font-heading font-bold text-sm text-[#1A1C19]">Sanjeev Kumar</div>
+                <div className="text-xs font-body text-[#3F4942]">Group CEO, SunScope Group of Companies</div>
+              </div>
+              <div className="flex gap-3 flex-wrap">
+                <a
+                  href="https://youtu.be/Ij_OQRmgdpE"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-brand-lime text-brand-forest font-heading font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl hover:bg-lime-400 transition-colors shadow-sm"
+                >
+                  ▶ Watch Video Message
+                </a>
+                <Link
+                  to="/contact"
+                  className="inline-flex items-center gap-2 border border-brand-forest text-brand-forest font-heading font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl hover:bg-brand-forest hover:text-white transition-colors"
+                >
+                  Connect with Our Team ↗
+                </Link>
+              </div>
             </div>
           </div>
         </div>

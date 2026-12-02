@@ -216,17 +216,16 @@ const CaseStudy: React.FC = () => {
 
             {/* Right: 3 CTAs */}
             <div className="lg:col-span-4 flex flex-col gap-2.5 justify-start pt-2">
-              <a
-                href="#download"
-                onClick={(e) => {
-                  e.preventDefault();
+              <button
+                type="button"
+                onClick={() => {
                   window.print();
                 }}
                 className="inline-flex items-center gap-2.5 h-11 px-5 rounded-xl bg-[#17231D] hover:bg-[#005733] text-white font-heading font-bold text-xs uppercase tracking-wider transition-colors shadow-card"
               >
                 <Download size={14} />
                 Download Case Study PDF (8.4 MB)
-              </a>
+              </button>
               <Link
                 to="/contact"
                 className="inline-flex items-center gap-2.5 h-11 px-5 rounded-xl bg-white hover:bg-[#F3F4EE] text-[#17231D] font-heading font-semibold text-xs uppercase tracking-wider transition-colors border border-[#E8EAE3]"

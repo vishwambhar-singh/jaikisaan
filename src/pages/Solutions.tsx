@@ -131,7 +131,7 @@ const SOLUTIONS = [
     eyebrow: 'PM-KUSUM Component B & C',
     title: 'Solar Agricultural Pumps',
     subtitle: 'Subsidized solar pumping systems empowering small and marginal farmers with zero-diesel irrigation.',
-    desc: 'Empaneled under PM-KUSUM and state renewable agencies, JaiKisaan Solar delivers 3 HP to 15 HP standalone (Component B) and grid-connected (Component C) solar agricultural pumps. We manage the entire lifecycle — DPR feasibility, boring inspection, DISCOM subsidy clearance, Tier-1 hardware installation, and 5-year comprehensive on-site AMC.',
+    desc: 'Empaneled under PM-KUSUM and state renewable agencies, JaiKisaan Solar delivers 3 kW to 15 kW standalone (Component B) and grid-connected (Component C) solar agricultural pumps. We manage the entire lifecycle — DPR feasibility, boring inspection, DISCOM subsidy clearance, Tier-1 hardware installation, and 5-year comprehensive on-site AMC.',
     image: '/assets/images/8cf9afdfdade266942ddb840b554b0834187be15.jpg',
     icon: Droplets,
     stats: [
@@ -324,7 +324,7 @@ const Solutions: React.FC = () => {
           </div>
           <h1 className="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl text-white tracking-tight leading-tight">
             Engineered for High-Yield Performance.
-            <span className="block text-brand-lime font-bold mt-1">From 3 HP to 120 MWp.</span>
+            <span className="block text-brand-lime font-bold mt-1">From 3 kW to 120 MWp.</span>
           </h1>
           <p className="font-body text-xs sm:text-sm md:text-base text-text-onDarkMuted mt-3 max-w-2xl mx-auto leading-relaxed">
             Bankable solar architecture designed for extreme heat, verified generation, and regulatory compliance under PM Surya Ghar and PM-KUSUM.

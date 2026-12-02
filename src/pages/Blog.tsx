@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { asset } from '../lib/assets';
+import { submitInquiryToEmail } from '../lib/mail';
 import { 
   Search, ArrowRight, Clock, Shield, CheckCircle, 
   Phone, MessageCircle, TrendingUp, Sparkles, Zap
@@ -129,7 +130,9 @@ const Blog: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState('All Articles (11)');
   const [searchQuery, setSearchQuery] = useState('');
   const [newsletterEmail, setNewsletterEmail] = useState('');
+  const [submitting, setSubmitting] = useState(false);
   const [subscribed, setSubscribed] = useState(false);
+  const [subError, setSubError] = useState('');
 
   const filtered = ARTICLES.filter((art) => {
     const matchesCategory =
@@ -142,10 +145,22 @@ const Blog: React.FC = () => {
     return matchesCategory && matchesSearch;
   });
 
-  const handleSubscribe = (e: React.FormEvent) => {
+  const handleSubscribe = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (newsletterEmail) {
+    if (!newsletterEmail) return;
+    setSubmitting(true);
+    setSubError('');
+    try {
+      await submitInquiryToEmail({
+        subject: `New Intelligence Digest Subscription — ${newsletterEmail}`,
+        sourcePage: 'Blog · Engineering Intelligence Digest',
+        email: newsletterEmail,
+      });
       setSubscribed(true);
+    } catch {
+      setSubError('Unable to subscribe automatically. Please email info@jaikisaansolar.com directly.');
+    } finally {
+      setSubmitting(false);
     }
   };
 
@@ -271,17 +286,16 @@ const Blog: React.FC = () => {
                 </div>
 
                 <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 pt-5">
-                  <a
-                    href="#archive"
-                    onClick={(e) => {
-                      e.preventDefault();
+                  <button
+                    type="button"
+                    onClick={() => {
                       document.getElementById('archive')?.scrollIntoView({ behavior: 'smooth' });
                     }}
                     className="inline-flex items-center justify-center gap-2 h-11 px-5 rounded-full bg-[#005733] hover:bg-[#004729] text-white font-heading font-bold text-xs uppercase tracking-wider transition-colors shadow-card w-full sm:w-auto"
                   >
                     <span>Read Technical Analysis</span>
                     <ArrowRight size={13} />
-                  </a>
+                  </button>
                   <span className="text-[11px] font-mono text-[#6E776F] flex items-center justify-center sm:justify-start gap-1.5">
                     <Shield size={13} className="text-[#005733]" />
                     Field Verified
@@ -347,17 +361,16 @@ const Blog: React.FC = () => {
                     <Clock size={11} />
                     {article.readTime}
                   </span>
-                  <a
-                    href="#archive"
-                    onClick={(e) => {
-                      e.preventDefault();
+                  <button
+                    type="button"
+                    onClick={() => {
                       document.getElementById('archive')?.scrollIntoView({ behavior: 'smooth' });
                     }}
                     className="text-[#005733] font-bold hover:underline flex items-center gap-1"
                   >
                     <span>Explore More</span>
                     <span>↗</span>
-                  </a>
+                  </button>
                 </div>
               </article>
             ))}
@@ -403,11 +416,17 @@ const Blog: React.FC = () => {
                       />
                       <button
                         type="submit"
-                        className="h-12 px-6 rounded-xl bg-[#C5F176] hover:bg-[#d6f799] text-[#17231D] font-heading font-bold text-xs uppercase tracking-wider transition-colors shadow-glow-lime whitespace-nowrap"
+                        disabled={submitting}
+                        className="h-12 px-6 rounded-xl bg-[#C5F176] hover:bg-[#d6f799] disabled:opacity-60 text-[#17231D] font-heading font-bold text-xs uppercase tracking-wider transition-colors shadow-glow-lime whitespace-nowrap"
                       >
-                        Subscribe
+                        {submitting ? 'Subscribing...' : 'Subscribe'}
                       </button>
                     </div>
+                    {subError && (
+                      <div className="text-[11px] font-body text-red-300">
+                        {subError}
+                      </div>
+                    )}
                     <div className="text-[11px] font-mono text-[#A3B3AA] flex items-center gap-4">
                       <span>🛡️ No marketing spam</span>
                       <span>·</span>

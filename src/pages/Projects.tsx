@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { 
-  ArrowRight, MapPin, Zap, Building2, Filter, Phone, CheckCircle, 
+  ArrowRight, MapPin, Zap, Building2, Search, X, Phone, CheckCircle, 
   Star, Award, Shield, Compass, Radio, Droplets, Sun, Layers 
 } from 'lucide-react';
 import { useCity } from '../context/CityContext';
@@ -151,13 +151,17 @@ const ALL_PROJECTS = [
   },
 ];
 
-const SEGMENTS = [
-  'All Projects (1,420+)',
-  'Commercial Cold Storage (42)',
-  'Solar Irrigation Pumps (850+)',
-  'Ground Mount Microgrids (18)',
-  'C&I Rooftops (510+)',
+const ALL_SEGMENT_TABS = [
+  'All Projects',
+  'Commercial Cold Storage',
+  'Solar Irrigation Pumps',
+  'Ground Mount Microgrids',
+  'C&I Rooftops',
 ];
+
+const VISIBLE_SEGMENTS = ALL_SEGMENT_TABS.filter(
+  (seg) => seg === 'All Projects' || ALL_PROJECTS.some((p) => p.segment === seg)
+);
 
 const GIS_REGIONS = [
   { state: 'All States', mw: '28.4 MWp', sites: '1,420+', hubs: '13 Hubs', uptime: '99.2%' },
@@ -166,17 +170,23 @@ const GIS_REGIONS = [
 ];
 
 const Projects: React.FC = () => {
-  const [activeSegment, setActiveSegment] = useState('All Projects (1,420+)');
+  const [activeSegment, setActiveSegment] = useState('All Projects');
+  const [searchQuery, setSearchQuery] = useState('');
   const [activeGIS, setActiveGIS] = useState('All States');
   const { activeCity, cityData } = useCity();
 
   const filtered = ALL_PROJECTS.filter((p) => {
-    if (activeSegment.startsWith('All Projects')) return true;
-    if (activeSegment.startsWith('Commercial Cold Storage')) return p.segment === 'Commercial Cold Storage';
-    if (activeSegment.startsWith('Solar Irrigation Pumps')) return p.segment === 'Solar Irrigation Pumps';
-    if (activeSegment.startsWith('Ground Mount Microgrids')) return p.segment === 'Ground Mount Microgrids';
-    if (activeSegment.startsWith('C&I Rooftops')) return p.segment === 'C&I Rooftops';
-    return true;
+    const matchesSegment = activeSegment === 'All Projects' || p.segment === activeSegment;
+    const q = searchQuery.trim().toLowerCase();
+    const matchesSearch =
+      !q ||
+      p.title.toLowerCase().includes(q) ||
+      p.client.toLowerCase().includes(q) ||
+      p.city.toLowerCase().includes(q) ||
+      p.capacity.toLowerCase().includes(q) ||
+      p.facilityType.toLowerCase().includes(q) ||
+      p.segment.toLowerCase().includes(q);
+    return matchesSegment && matchesSearch;
   });
 
   const selectedGIS = GIS_REGIONS.find((g) => g.state === activeGIS) || GIS_REGIONS[0];
@@ -212,16 +222,15 @@ const Projects: React.FC = () => {
                 >
                   Book Feasibility Survey <ArrowRight size={15} />
                 </Link>
-                <a
-                  href="#portfolio"
-                  onClick={(e) => {
-                    e.preventDefault();
+                <button
+                  type="button"
+                  onClick={() => {
                     document.getElementById('portfolio')?.scrollIntoView({ behavior: 'smooth' });
                   }}
                   className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-xl bg-white hover:bg-[#F3F4EE] text-[#1A1C19] font-heading font-semibold text-xs uppercase tracking-wider transition-colors border border-[#E8EAE3]"
                 >
                   Explore Verified Projects
-                </a>
+                </button>
               </div>
             </div>
 
@@ -305,107 +314,7 @@ const Projects: React.FC = () => {
         </div>
       </section>
 
-      {/* ─── 3. In-Page Filter & Verified Landmark Projects Grid ──────────────── */}
-      <section id="portfolio" className="bg-[#F9FAF4] py-20 md:py-28 border-b border-[#E8EAE3]">
-        <div className="max-w-[1248px] mx-auto px-6">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-            <div>
-              <span className="text-xs font-mono font-semibold text-[#4B6D00] uppercase tracking-widest">
-                EPC PORTFOLIO
-              </span>
-              <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-[#1A1C19] mt-2">
-                Verified EPC Landmark Projects
-              </h2>
-            </div>
-            <div className="text-xs font-mono text-[#3F4942] bg-white px-3.5 py-1.5 rounded-xl border border-[#E8EAE3]">
-              Showing {filtered.length} of {ALL_PROJECTS.length} audited installations
-            </div>
-          </div>
-
-          {/* Filter Pills matching Figma */}
-          <div className="flex gap-2 mb-8 pb-3 border-b border-[#E8EAE3] overflow-x-auto no-scrollbar md:flex-wrap">
-            {SEGMENTS.map((seg) => (
-              <button
-                key={seg}
-                onClick={() => setActiveSegment(seg)}
-                className={`px-4 py-2 rounded-xl text-xs font-heading font-semibold transition-all border whitespace-nowrap flex-shrink-0 ${
-                  activeSegment === seg
-                    ? 'bg-brand-forest text-white border-brand-forest shadow-card'
-                    : 'bg-white text-[#3F4942] border-[#E8EAE3] hover:border-brand-forest'
-                }`}
-              >
-                {seg}
-              </button>
-            ))}
-          </div>
-
-          {/* 3-Column Projects Grid with all 10 cards */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {filtered.map((project) => (
-              <div
-                key={project.title}
-                className="flex flex-col rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow group"
-              >
-                <div className="h-56 relative overflow-hidden">
-                  <img
-                    src={asset(project.image)}
-                    alt={project.title}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <div className="absolute top-3 left-3 bg-[#17231D]/90 text-brand-lime text-xs font-mono font-bold px-3 py-1 rounded-full">
-                    {project.capacity}
-                  </div>
-                </div>
-
-                <div className="p-6 flex flex-col gap-3 flex-1 justify-between">
-                  <div>
-                    <h3 className="font-heading font-bold text-base text-[#1A1C19] leading-snug">
-                      {project.title}
-                    </h3>
-                    <div className="flex flex-col gap-1 text-xs text-[#3F4942] font-body mt-2">
-                      <div className="flex items-center gap-1.5">
-                        <Building2 size={13} className="text-[#4B6D00] flex-shrink-0" />
-                        <span>{project.facilityType} · {project.client}</span>
-                      </div>
-                      <div className="flex items-center gap-1.5">
-                        <MapPin size={13} className="text-[#4B6D00] flex-shrink-0" />
-                        <span>{project.city}</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="pt-3 border-t border-[#E8EAE3]">
-                    <div className="grid grid-cols-3 gap-2 text-xs mb-3">
-                      <div>
-                        <span className="text-[10px] text-[#7C8F83] block font-mono">Monthly Savings</span>
-                        <span className="font-heading font-bold text-brand-forest">{project.monthlySavings}</span>
-                      </div>
-                      <div>
-                        <span className="text-[10px] text-[#7C8F83] block font-mono">Fleet Uptime</span>
-                        <span className="font-mono text-emerald-600 font-bold">{project.uptime}</span>
-                      </div>
-                      <div>
-                        <span className="text-[10px] text-[#7C8F83] block font-mono">Project IRR</span>
-                        <span className="font-mono text-[#1A1C19] font-bold">{project.irr}</span>
-                      </div>
-                    </div>
-
-                    <Link
-                      to={`/projects/${project.slug}`}
-                      className="font-heading font-bold text-xs uppercase tracking-wider text-brand-forest hover:text-brand-forestLight transition-colors flex items-center justify-between"
-                    >
-                      <span>Explore Case Study</span>
-                      <ArrowRight size={14} />
-                    </Link>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ─── 4. Case Study Deep-Dive Spotlight (Node 117:4866) ────────────────── */}
+      {/* ─── 3. Case Study Deep-Dive Spotlight Briefing ──────────────────────── */}
       <section className="bg-[#F9FAF4] py-16 md:py-24 border-b border-[#E8EAE3]">
         <div className="max-w-[1248px] mx-auto px-6">
           <div className="rounded-[32px] bg-white border border-[#E8EAE3] p-8 md:p-12 lg:p-14 shadow-card">
@@ -417,7 +326,7 @@ const Projects: React.FC = () => {
                     ENGINEERING DEEP-DIVE
                   </span>
                   <span className="text-xs font-mono font-medium text-[#6E776F] uppercase tracking-wider">
-                    · CASE STUDY #48
+                    · CASE STUDY 48
                   </span>
                 </div>
                 <h2 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#17231D] leading-tight tracking-tight">
@@ -523,6 +432,151 @@ const Projects: React.FC = () => {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* ─── 4. Search, Filter Tabs & Verified Landmark Projects Grid ────────── */}
+      <section id="portfolio" className="bg-[#F9FAF4] py-20 md:py-28 border-b border-[#E8EAE3] scroll-mt-24">
+        <div className="max-w-[1248px] mx-auto px-6">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+            <div>
+              <span className="text-xs font-mono font-semibold text-[#4B6D00] uppercase tracking-widest">
+                EPC PORTFOLIO
+              </span>
+              <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-[#1A1C19] mt-2">
+                Verified EPC Landmark Projects
+              </h2>
+            </div>
+            <div className="text-xs font-mono text-[#3F4942] bg-white px-3.5 py-1.5 rounded-xl border border-[#E8EAE3] w-fit">
+              Showing {filtered.length} of {ALL_PROJECTS.length} audited installations
+            </div>
+          </div>
+
+          {/* Search Bar & Filter Tabs below Spotlight Briefing */}
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8 pb-5 border-b border-[#E8EAE3]">
+            {/* Search Input */}
+            <div className="relative w-full lg:max-w-sm">
+              <Search size={15} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-[#6E776F]" />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Search project, client, city, capacity..."
+                aria-label="Search projects"
+                className="w-full h-10 pl-10 pr-9 rounded-xl border border-[#E8EAE3] bg-white text-xs font-body text-[#1A1C19] placeholder:text-[#9BA39B] focus:outline-none focus:border-brand-forest transition-colors"
+              />
+              {searchQuery && (
+                <button
+                  type="button"
+                  onClick={() => setSearchQuery('')}
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 text-[#6E776F] hover:text-[#1A1C19]"
+                  aria-label="Clear search"
+                >
+                  <X size={14} />
+                </button>
+              )}
+            </div>
+
+            {/* Clean Category Tabs (no numbers, empty categories hidden) */}
+            <div className="flex gap-2 overflow-x-auto no-scrollbar pb-1 lg:pb-0 md:flex-wrap">
+              {VISIBLE_SEGMENTS.map((seg) => (
+                <button
+                  key={seg}
+                  type="button"
+                  onClick={() => setActiveSegment(seg)}
+                  className={`px-4 py-2 rounded-xl text-xs font-heading font-semibold transition-all border whitespace-nowrap flex-shrink-0 ${
+                    activeSegment === seg
+                      ? 'bg-brand-forest text-white border-brand-forest shadow-card'
+                      : 'bg-white text-[#3F4942] border-[#E8EAE3] hover:border-brand-forest'
+                  }`}
+                >
+                  {seg}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {/* 3-Column Projects Grid */}
+          {filtered.length === 0 ? (
+            <div className="rounded-3xl bg-white border border-[#E8EAE3] p-12 text-center shadow-card flex flex-col items-center gap-4">
+              <p className="font-heading font-bold text-lg text-[#1A1C19]">
+                No installations matched &ldquo;{searchQuery}&rdquo;
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  setSearchQuery('');
+                  setActiveSegment('All Projects');
+                }}
+                className="px-5 py-2.5 rounded-xl bg-brand-forest text-white text-xs font-heading font-semibold hover:bg-brand-forestLight transition-colors"
+              >
+                Reset Search &amp; Filters
+              </button>
+            </div>
+          ) : (
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {filtered.map((project) => (
+                <div
+                  key={project.title}
+                  className="flex flex-col rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow group"
+                >
+                  <div className="h-56 relative overflow-hidden">
+                    <img
+                      src={asset(project.image)}
+                      alt={project.title}
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                    <div className="absolute top-3 left-3 bg-[#17231D]/90 text-brand-lime text-xs font-mono font-bold px-3 py-1 rounded-full">
+                      {project.capacity}
+                    </div>
+                  </div>
+
+                  <div className="p-6 flex flex-col gap-3 flex-1 justify-between">
+                    <div>
+                      <h3 className="font-heading font-bold text-base text-[#1A1C19] leading-snug">
+                        {project.title}
+                      </h3>
+                      <div className="flex flex-col gap-1 text-xs text-[#3F4942] font-body mt-2">
+                        <div className="flex items-center gap-1.5">
+                          <Building2 size={13} className="text-[#4B6D00] flex-shrink-0" />
+                          <span>{project.facilityType} · {project.client}</span>
+                        </div>
+                        <div className="flex items-center gap-1.5">
+                          <MapPin size={13} className="text-[#4B6D00] flex-shrink-0" />
+                          <span>{project.city}</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div className="pt-3 border-t border-[#E8EAE3]">
+                      <div className="grid grid-cols-3 gap-2 text-xs mb-3">
+                        <div>
+                          <span className="text-[10px] text-[#7C8F83] block font-mono">Monthly Savings</span>
+                          <span className="font-heading font-bold text-brand-forest">{project.monthlySavings}</span>
+                        </div>
+                        <div>
+                          <span className="text-[10px] text-[#7C8F83] block font-mono">Fleet Uptime</span>
+                          <span className="font-mono text-emerald-600 font-bold">{project.uptime}</span>
+                        </div>
+                        <div>
+                          <span className="text-[10px] text-[#7C8F83] block font-mono">Project IRR</span>
+                          <span className="font-mono text-[#1A1C19] font-bold">{project.irr}</span>
+                        </div>
+                      </div>
+
+                      <Link
+                        to={`/projects/${project.slug}`}
+                        className="font-heading font-bold text-xs uppercase tracking-wider text-brand-forest hover:text-brand-forestLight transition-colors flex items-center justify-between"
+                      >
+                        <span>Explore Case Study</span>
+                        <ArrowRight size={14} />
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
         </div>
       </section>
 
