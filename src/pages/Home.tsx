@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { asset } from '../lib/assets';
 import { submitInquiryToEmail } from '../lib/mail';
 import SolarSavingsCalculator from '../components/SolarSavingsCalculator';
+import GreenBondsSection from '../components/GreenBondsSection';
 import {
   ArrowRight, MessageCircle, Zap, Sun, TrendingUp, Shield, Award, CheckCircle,
   ChevronRight, ChevronLeft, Leaf, Phone, Mail, MapPin, Star, Building2, Battery, Cpu
@@ -1269,6 +1270,7 @@ const Home: React.FC = () => (
     <AboutSection />
     <CEOMessageBanner />
     <SolutionsSection />
+    <GreenBondsSection />
     <WhyChooseUsSection />
     <ProjectShowcaseSection />
     <SustainabilitySection />
