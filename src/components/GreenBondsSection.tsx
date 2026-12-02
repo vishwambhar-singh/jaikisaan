@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
 import {
   Leaf,
   Sun,
@@ -12,7 +11,6 @@ import {
   AlertTriangle,
   ChevronDown,
   ChevronUp,
-  ArrowRight,
   Scale,
   ClipboardCheck,
   Landmark,
@@ -248,26 +246,17 @@ const GreenBondsSection: React.FC = () => {
     <section id="green-bonds" className="bg-white py-20 md:py-28 border-b border-[#E8EAE3]">
       <div className="max-w-[1248px] mx-auto px-6">
         {/* Header Row */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
-          <div className="max-w-3xl">
-            <span className="text-xs font-mono font-semibold text-[#4B6D00] uppercase tracking-widest flex items-center gap-2">
-              <Leaf size={13} className="text-[#4B6D00]" />
-              GREEN BONDS · FINANCE WITH PURPOSE · GENERAL INVESTOR GUIDE
-            </span>
-            <h2 className="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-[#1A1C19] mt-2 leading-tight">
-              A Practical Guide to Understanding, Investing &amp; Evaluating Green Bonds
-            </h2>
-            <p className="font-body text-sm sm:text-base text-[#3F4942] mt-3 leading-relaxed">
-              Green bonds help channel capital towards projects designed to deliver environmental benefits, while offering investors a debt-investment opportunity.
-            </p>
-          </div>
-
-          <Link
-            to="/investors"
-            className="inline-flex items-center gap-2 h-11 px-5 rounded-xl bg-brand-forest hover:bg-brand-forestLight text-white font-heading font-semibold text-xs uppercase tracking-wider transition-colors shadow-card w-fit flex-shrink-0"
-          >
-            Investor Relations <ArrowRight size={14} />
-          </Link>
+        <div className="max-w-3xl mb-12">
+          <span className="text-xs font-mono font-semibold text-[#4B6D00] uppercase tracking-widest flex items-center gap-2">
+            <Leaf size={13} className="text-[#4B6D00]" />
+            GREEN BONDS · FINANCE WITH PURPOSE · GENERAL INVESTOR GUIDE
+          </span>
+          <h2 className="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-[#1A1C19] mt-2 leading-tight">
+            A Practical Guide to Understanding, Investing &amp; Evaluating Green Bonds
+          </h2>
+          <p className="font-body text-sm sm:text-base text-[#3F4942] mt-3 leading-relaxed">
+            Green bonds help channel capital towards projects designed to deliver environmental benefits, while offering investors a debt-investment opportunity.
+          </p>
         </div>
 
         {/* What Is a Green Bond Highlight Band */}
@@ -601,14 +590,6 @@ const GreenBondsSection: React.FC = () => {
               <p className="font-body text-xs text-[#A3B3AA] leading-relaxed">
                 The right investment decision should balance financial suitability, issuer quality, clear disclosures and credible environmental reporting.
               </p>
-              <div className="pt-3 border-t border-white/10">
-                <Link
-                  to="/investors"
-                  className="inline-flex items-center gap-2 text-xs font-heading font-bold text-brand-lime hover:underline"
-                >
-                  Explore Jai Kisaan Solar Investor Relations →
-                </Link>
-              </div>
             </div>
           </div>
         )}
