@@ -7,172 +7,280 @@ import {
 import { useCity } from '../context/CityContext';
 import { asset } from '../lib/assets';
 
-// ─── 9 Verified Landmark Projects matching Figma Frame 4 ───────────────────────
+// ─── Verified Commissioned Projects & Flagship Portfolio (21+ MWp Total) ──────
 const ALL_PROJECTS = [
   {
+    title: 'Raghunathpura PM-KUSUM Solar Plant',
+    capacity: '2 MWp',
+    facilityType: 'PM-KUSUM Feeder Project',
+    client: 'PM-KUSUM Agricultural Cluster',
+    city: 'Rajasthan',
+    monthlySavings: 'Clean Feeder Power',
+    image: '/assets/images/86f4a949d08f6296a12f8e095d8f906c5f5481b1.jpg',
+    slug: 'raghunathpura-pm-kusum',
+    segment: 'PM-KUSUM',
+    uptime: '100%',
+    irr: 'Flagship',
+    payback: 'Feeder Grid',
+  },
+  {
+    title: 'Naredi Group (3 Industrial Projects)',
+    capacity: '1.26 MWp',
+    facilityType: 'Industrial',
+    client: 'Naredi Group',
+    city: 'Rajasthan',
+    monthlySavings: 'Industrial Yield',
+    image: '/assets/images/4bb4436fda7c0f69c46e53acc7f3be717b2b1624.jpg',
+    slug: 'naredi-group',
+    segment: 'Industrial',
+    uptime: '99.6%',
+    irr: '21.8%',
+    payback: '3.2 yrs',
+  },
+  {
+    title: 'EMGEE Industries Solar Plant',
+    capacity: '500 kWp',
+    facilityType: 'Industrial',
+    client: 'EMGEE Industries',
+    city: 'Rajasthan',
+    monthlySavings: '₹5.2+ Lakh',
+    image: '/assets/images/hero_slide_3.webp',
+    slug: 'emgee-industries',
+    segment: 'Industrial',
+    uptime: '99.5%',
+    irr: '21.2%',
+    payback: '3.3 yrs',
+  },
+  {
+    title: 'Hakimi Rope Industrial Rooftop',
+    capacity: '480 kWp',
+    facilityType: 'Industrial',
+    client: 'Hakimi Rope',
+    city: 'Rajasthan',
+    monthlySavings: '₹5.0+ Lakh',
+    image: '/assets/images/5be129ff0eab27a57ee6c861001a327d9c19cd89.jpg',
+    slug: 'hakimi-rope',
+    segment: 'Industrial',
+    uptime: '99.5%',
+    irr: '21.0%',
+    payback: '3.3 yrs',
+  },
+  {
+    title: 'Shakambari Minerals Solar EPC',
+    capacity: '425 kWp',
+    facilityType: 'Industrial',
+    client: 'Shakambari Minerals',
+    city: 'Rajasthan',
+    monthlySavings: '₹4.4+ Lakh',
+    image: '/assets/images/8d3210a274b9a82f6bc7b88ce3706382e20c9bb7.jpg',
+    slug: 'shakambari-minerals',
+    segment: 'Industrial',
+    uptime: '99.4%',
+    irr: '20.8%',
+    payback: '3.4 yrs',
+  },
+  {
+    title: 'Marudhar Minerals Solar Array',
+    capacity: '425 kWp',
+    facilityType: 'Industrial',
+    client: 'Marudhar Minerals',
+    city: 'Rajasthan',
+    monthlySavings: '₹4.4+ Lakh',
+    image: '/assets/images/91fff17c130fbfe7684a3e0e7fe83e3d5ca439c3.jpg',
+    slug: 'marudhar-minerals',
+    segment: 'Industrial',
+    uptime: '99.4%',
+    irr: '20.8%',
+    payback: '3.4 yrs',
+  },
+  {
+    title: 'Bhartiya Public School, Sikar',
+    capacity: '228 kWp',
+    facilityType: 'Institutional / Education',
+    client: 'Bhartiya Public School',
+    city: 'Sikar, Rajasthan',
+    monthlySavings: '₹2.3+ Lakh',
+    image: '/assets/images/final_commercial.webp',
+    slug: 'bhartiya-public-school-sikar',
+    segment: 'Institutional',
+    uptime: '99.6%',
+    irr: '20.4%',
+    payback: '3.4 yrs',
+  },
+  {
     title: 'Mr. Vikas Data Large Rooftop Solar',
-    capacity: '220 kW',
-    facilityType: 'C&I Rooftops',
+    capacity: '220 kWp',
+    facilityType: 'Commercial & Cold Chain',
     client: 'Mr. Vikas Data',
     city: 'Jaipur, Rajasthan',
     monthlySavings: '₹1.83 Lakh',
     image: '/assets/images/final_utility.webp',
     slug: 'vikas-cold-storage',
-    segment: 'C&I Rooftops',
+    segment: 'Commercial',
     uptime: '99.8%',
     irr: '21.4%',
     payback: '3.2 yrs',
   },
   {
+    title: 'Bhartiya Engineering College, Sikar',
+    capacity: '181 kWp',
+    facilityType: 'Institutional / Education',
+    client: 'Bhartiya Engineering College',
+    city: 'Sikar, Rajasthan',
+    monthlySavings: '₹1.85 Lakh',
+    image: '/assets/images/eab97aa25e778902c8e5697219ec4b273879eb75.jpg',
+    slug: 'bhartiya-engineering-college-sikar',
+    segment: 'Institutional',
+    uptime: '99.5%',
+    irr: '20.0%',
+    payback: '3.5 yrs',
+  },
+  {
+    title: 'Bhartiya Public School, Laxmangarh',
+    capacity: '175 kWp',
+    facilityType: 'Institutional / Education',
+    client: 'Bhartiya Public School',
+    city: 'Laxmangarh, Rajasthan',
+    monthlySavings: '₹1.75 Lakh',
+    image: '/assets/images/3712df8d0ed3a730f764212b2da268c26dd7890b.jpg',
+    slug: 'bhartiya-public-school-laxmangarh',
+    segment: 'Institutional',
+    uptime: '99.5%',
+    irr: '19.9%',
+    payback: '3.5 yrs',
+  },
+  {
+    title: 'UDB Harmony Residential Society',
+    capacity: '100 kWp',
+    facilityType: 'Residential Group Housing',
+    client: 'UDB Harmony Society',
+    city: 'Jaipur, Rajasthan',
+    monthlySavings: '₹9.37 Lakh Value',
+    image: '/assets/images/hero_slide_1.webp',
+    slug: 'udb-harmony',
+    segment: 'Residential',
+    uptime: '110.6% PR',
+    irr: '62% <1 Yr',
+    payback: '< 1.6 yrs',
+  },
+  {
+    title: 'Shri Om Alloys Industrial Rooftop',
+    capacity: '95 kWp',
+    facilityType: 'Industrial',
+    client: 'Shri Om Alloys',
+    city: 'Rajasthan',
+    monthlySavings: '₹1.05 Lakh',
+    image: '/assets/images/709f7acc5449a720085baaeae6b5d101de5ffa01.jpg',
+    slug: 'shri-om-alloys',
+    segment: 'Industrial',
+    uptime: '99.3%',
+    irr: '19.5%',
+    payback: '3.6 yrs',
+  },
+  {
     title: 'Deepak Enterprises Business Rooftop',
-    capacity: '40 kW',
-    facilityType: 'C&I Rooftops',
+    capacity: '40 kWp',
+    facilityType: 'Commercial',
     client: 'Deepak Enterprises',
     city: 'Rajasthan',
     monthlySavings: '₹55,000',
     image: '/assets/images/b3252ac1cb2738f4b6f03681f95eeb8d49ac4836.jpg',
     slug: 'deepak-enterprises',
-    segment: 'C&I Rooftops',
+    segment: 'Commercial',
     uptime: '99.5%',
     irr: '20.2%',
     payback: '3.4 yrs',
   },
   {
     title: 'Mr. Sharad Purohit Solar Installation',
-    capacity: '20 kW',
-    facilityType: 'C&I Rooftops',
+    capacity: '20 kWp',
+    facilityType: 'Commercial',
     client: 'Hotel The Grand Manmuralidhar',
     city: 'Rajasthan',
     monthlySavings: '₹28,000',
-    image: '/assets/images/final_commercial.webp',
+    image: '/assets/images/d051cf5fc13615be3fba2903ec3803486f48d58e.jpg',
     slug: 'sharad-purohit-hotel',
-    segment: 'C&I Rooftops',
+    segment: 'Commercial',
     uptime: '99.4%',
     irr: '19.8%',
     payback: '3.5 yrs',
   },
   {
     title: 'Mr. Kapil Agrawal Residential Rooftop',
-    capacity: '12 kW',
-    facilityType: 'C&I Rooftops',
+    capacity: '12 kWp',
+    facilityType: 'Residential Rooftop',
     client: 'Mr. Kapil Agrawal',
     city: 'Jaipur, Rajasthan',
     monthlySavings: '₹18,500',
     image: '/assets/images/f70e46246c0eadb339a0759c440e95b373112a57.jpg',
     slug: 'kapil-agrawal-rooftop',
-    segment: 'C&I Rooftops',
+    segment: 'Residential',
     uptime: '99.2%',
     irr: '18.6%',
     payback: '3.8 yrs',
   },
   {
     title: 'Mr. Rajesh Chopra Rooftop Solar',
-    capacity: '10 kW',
-    facilityType: 'C&I Rooftops',
+    capacity: '10 kWp',
+    facilityType: 'Residential Rooftop',
     client: 'Mr. Rajesh Chopra',
     city: 'Rajasthan',
     monthlySavings: '₹14,000',
     image: '/assets/images/041b0b41d4ba4d7cdb31074d9ef7d96101bca018.jpg',
     slug: 'rajesh-chopra-solar',
-    segment: 'C&I Rooftops',
+    segment: 'Residential',
     uptime: '99.1%',
     irr: '18.2%',
     payback: '3.9 yrs',
   },
   {
     title: 'Mr. M. K. Goyal Rooftop Solar',
-    capacity: '8 kW',
-    facilityType: 'C&I Rooftops',
+    capacity: '8 kWp',
+    facilityType: 'Residential Rooftop',
     client: 'Mr. M. K. Goyal',
     city: 'Rajasthan',
     monthlySavings: '₹11,500',
     image: '/assets/images/75399722b175abd96556879da5a72a00b092ea5b.jpg',
     slug: 'mk-goyal-solar',
-    segment: 'C&I Rooftops',
+    segment: 'Residential',
     uptime: '99.0%',
     irr: '17.9%',
     payback: '4.0 yrs',
-  },
-  {
-    title: 'Bundelkhand Cooperative Irrigation Scheme',
-    capacity: '100 HP',
-    facilityType: 'Solar Irrigation Pumps',
-    client: 'Bundelkhand Farmers Producer Co.',
-    city: 'Banda & Jhansi, UP',
-    monthlySavings: '₹5.8 Lakh',
-    image: '/assets/images/3712df8d0ed3a730f764212b2da268c26dd7890b.jpg',
-    slug: 'bundelkhand-irrigation',
-    segment: 'Solar Irrigation Pumps',
-    uptime: '99.2%',
-    irr: '21.0%',
-    payback: '3.6 yrs',
-  },
-  {
-    title: 'Sardarshahar Agri-Solar Park',
-    capacity: '50 MWp',
-    facilityType: 'Ground Mount Microgrids',
-    client: 'Rajasthan Clean Grid Corp',
-    city: 'Churu, Rajasthan',
-    monthlySavings: '₹18.5 Lakh',
-    image: '/assets/images/86f4a949d08f6296a12f8e095d8f906c5f5481b1.jpg',
-    slug: 'sardarshahar-agri-park',
-    segment: 'Ground Mount Microgrids',
-    uptime: '99.4%',
-    irr: '23.1%',
-    payback: '4.5 yrs',
-  },
-  {
-    title: 'Hyderabad Agro-Photovoltaics (Green H2)',
-    capacity: '1 MWp',
-    facilityType: 'Ground Mount Microgrids',
-    client: 'SunScope R&D Consortium',
-    city: 'Hyderabad Cluster',
-    monthlySavings: '₹6.2 Lakh',
-    image: '/assets/images/eab97aa25e778902c8e5697219ec4b273879eb75.jpg',
-    slug: 'hyderabad-agri-pv',
-    segment: 'Ground Mount Microgrids',
-    uptime: '99.6%',
-    irr: '24.5%',
-    payback: '3.9 yrs',
-  },
-  {
-    title: 'Panki Industrial Heavy Engineering Rooftop',
-    capacity: '350 kWp',
-    facilityType: 'C&I Rooftops',
-    client: 'Kanpur Forgings Ltd',
-    city: 'Kanpur, UP',
-    monthlySavings: '₹4.8 Lakh',
-    image: '/assets/images/4bb4436fda7c0f69c46e53acc7f3be717b2b1624.jpg',
-    slug: 'panki-industrial-rooftop',
-    segment: 'C&I Rooftops',
-    uptime: '99.5%',
-    irr: '22.8%',
-    payback: '3.1 yrs',
   },
 ];
 
 const ALL_SEGMENT_TABS = [
   'All Projects',
-  'Commercial Cold Storage',
-  'Solar Irrigation Pumps',
-  'Ground Mount Microgrids',
-  'C&I Rooftops',
+  'Industrial',
+  'Commercial',
+  'Institutional',
+  'Residential',
+  'PM-KUSUM',
 ];
 
 const VISIBLE_SEGMENTS = ALL_SEGMENT_TABS.filter(
   (seg) => seg === 'All Projects' || ALL_PROJECTS.some((p) => p.segment === seg)
 );
 
+const PORTFOLIO_SEGMENTS = [
+  { label: 'Industrial & Manufacturing', mw: '12+ MWp', desc: 'Largest segment, serving factories & manufacturing units' },
+  { label: 'Commercial', mw: '5+ MWp', desc: 'Office complexes, retail, and commercial facilities' },
+  { label: 'Residential', mw: '4+ MWp', desc: 'Individual household rooftop systems' },
+  { label: 'Institutional / Education', mw: '1.2 MWp', desc: 'Schools, colleges & educational institutions' },
+  { label: 'Residential Community', mw: '200 kWp', desc: 'Group housing societies & community projects' },
+];
+
 const GIS_REGIONS = [
-  { state: 'All States', mw: '28.4 MWp', sites: '1,420+', hubs: '13 Hubs', uptime: '99.2%' },
-  { state: 'Rajasthan', mw: '16.8 MWp', sites: '780+', hubs: '5 Hubs (Jaipur, Jodhpur, Udaipur, Bikaner, Churu)', uptime: '99.6%' },
-  { state: 'Uttar Pradesh', mw: '11.6 MWp', sites: '640+', hubs: '8 Hubs (Lucknow, Gorakhpur, Varanasi, Barabanki, Kanpur)', uptime: '99.0%' },
+  { state: 'All States (RJ, UP, MP, PB)', mw: '21+ MWp', underExec: '3.4+ MWp', sites: '819+ Delivered', booked: '917+ Booked · 80+ Under Construction' },
+  { state: 'Rajasthan & Punjab', mw: '16+ MWp', underExec: '2.2+ MWp', sites: '620+ Delivered', booked: 'Headquarters: Jaipur · State Head: Ravi Tiwari' },
+  { state: 'Uttar Pradesh', mw: '3.5+ MWp', underExec: '0.8+ MWp', sites: '140+ Delivered', booked: 'Headquarters: Lucknow · State Head: Arpit Choudhary' },
+  { state: 'Madhya Pradesh', mw: '1.5+ MWp', underExec: '0.4+ MWp', sites: '60+ Delivered', booked: 'Headquarters: Bhopal · State Head: Somendra Bhadoria' },
 ];
 
 const Projects: React.FC = () => {
   const [activeSegment, setActiveSegment] = useState('All Projects');
   const [searchQuery, setSearchQuery] = useState('');
-  const [activeGIS, setActiveGIS] = useState('All States');
+  const [activeGIS, setActiveGIS] = useState('All States (RJ, UP, MP, PB)');
   const { activeCity, cityData } = useCity();
 
   const filtered = ALL_PROJECTS.filter((p) => {
@@ -201,7 +309,7 @@ const Projects: React.FC = () => {
             <div className="lg:col-span-7 flex flex-col gap-6">
               <div className="flex items-center gap-2">
                 <span className="text-[11px] font-mono font-semibold text-[#4B6D00] uppercase tracking-widest bg-brand-forest/10 px-3 py-1 rounded-full">
-                  12-HUB SYNCHRONIZED STATE PRESENCE
+                  819+ DELIVERED · 917+ BOOKED · 21+ MWp
                 </span>
               </div>
 
@@ -212,7 +320,7 @@ const Projects: React.FC = () => {
               </h1>
 
               <p className="font-body text-base md:text-lg text-[#3F4942] leading-relaxed max-w-xl">
-                Delivering bankable, high-yield solar arrays across North &amp; West India&apos;s agricultural heartlands, commercial hubs, and cold-storage networks.
+                Delivering standardised, digital-first solar assets across Rajasthan, Uttar Pradesh, Madhya Pradesh, and Punjab — spanning Industrial, Commercial, Institutional, Residential, and PM-KUSUM installations.
               </p>
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -245,13 +353,13 @@ const Projects: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 text-white">
                   <span className="text-[10px] font-mono uppercase bg-brand-forest text-brand-lime px-2.5 py-1 rounded-full font-bold">
-                    Featured Landmark Asset
+                    Flagship Commissioned Asset
                   </span>
                   <div className="font-heading font-extrabold text-xl mt-2">
-                    50 MWp Sardarshahar Utility Park
+                    2 MWp Raghunathpura PM-KUSUM
                   </div>
                   <div className="text-xs font-mono text-gray-200 mt-1">
-                    Evacuating into JVVNL 132kV Substation · Churu
+                    Leading a 21+ MWp Commissioned Fleet (3.4+ MWp Under Execution)
                   </div>
                 </div>
               </div>
@@ -292,29 +400,40 @@ const Projects: React.FC = () => {
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
             <div className="p-5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
               <div className="font-heading font-extrabold text-3xl sm:text-4xl text-brand-forest">{selectedGIS.mw}</div>
-              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">Installed Solar Capacity</div>
+              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">Commissioned Capacity</div>
             </div>
             <div className="p-5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-              <div className="font-heading font-extrabold text-3xl sm:text-4xl text-brand-forest">{selectedGIS.sites}</div>
-              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">Commissioned Installations</div>
+              <div className="font-heading font-extrabold text-3xl sm:text-4xl text-brand-forest">{selectedGIS.underExec}</div>
+              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">Under Execution</div>
             </div>
             <div className="p-5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-              <div className="font-heading font-extrabold text-3xl sm:text-4xl text-brand-forest">99.2%</div>
-              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">SCADA Verified Uptime</div>
+              <div className="font-heading font-extrabold text-2xl sm:text-3xl text-brand-forest">{selectedGIS.sites}</div>
+              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">Projects Completed</div>
             </div>
             <div className="p-5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-              <div className="font-heading font-extrabold text-3xl sm:text-4xl text-brand-forest">30+</div>
-              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">Engineers on 24/7 Standby</div>
+              <div className="font-heading font-extrabold text-3xl sm:text-4xl text-brand-forest">Est. 2022</div>
+              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">Jaipur HQ · SunScope Group</div>
             </div>
           </div>
 
           <div className="mt-4 p-3.5 rounded-xl bg-[#F9FAF4] border border-[#E8EAE3] text-center text-xs font-mono text-[#4B6D00]">
-            Operational Clusters: <strong>{selectedGIS.hubs}</strong> · 100% Empanelled with UPNEDA &amp; RRECL
+            Regional Presence: <strong>{selectedGIS.booked}</strong>
+          </div>
+
+          {/* Portfolio by Segment Breakdown */}
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-3 mt-6">
+            {PORTFOLIO_SEGMENTS.map((seg) => (
+              <div key={seg.label} className="p-4 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
+                <div className="font-heading font-extrabold text-xl text-brand-forest">{seg.mw}</div>
+                <div className="font-heading font-bold text-xs text-[#1A1C19] mt-1">{seg.label}</div>
+                <p className="font-body text-[11px] text-[#3F4942] mt-0.5 leading-snug">{seg.desc}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* ─── 3. Case Study Deep-Dive Spotlight Briefing ──────────────────────── */}
+      {/* ─── 3. Case Study Deep-Dive Spotlight Briefing: UDB Harmony ──────────── */}
       <section className="bg-[#F9FAF4] py-16 md:py-24 border-b border-[#E8EAE3]">
         <div className="max-w-[1248px] mx-auto px-6">
           <div className="rounded-[32px] bg-white border border-[#E8EAE3] p-8 md:p-12 lg:p-14 shadow-card">
@@ -323,27 +442,27 @@ const Projects: React.FC = () => {
               <div className="flex-1">
                 <div className="flex items-center gap-2 mb-3">
                   <span className="px-3 py-1 rounded-full text-[11px] font-mono font-bold bg-[#E8F5E9] text-[#005733] uppercase tracking-wider">
-                    ENGINEERING DEEP-DIVE
+                    RESIDENTIAL SOCIETY SUCCESS STORY
                   </span>
                   <span className="text-xs font-mono font-medium text-[#6E776F] uppercase tracking-wider">
-                    · CASE STUDY 48
+                    · 100 kWp SYSTEM CAPACITY
                   </span>
                 </div>
                 <h2 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#17231D] leading-tight tracking-tight">
-                  Industrial Cold-Chain Turnkey Execution:
-                  <span className="block text-[#005733] mt-1">Mr. Vikas Data 220 kW Plant</span>
+                  UDB Harmony – Residential Group Housing Society:
+                  <span className="block text-[#005733] mt-1">62% Cost Recovered in Less Than One Year</span>
                 </h2>
                 <p className="font-body text-sm md:text-base text-[#4E564F] mt-3.5 max-w-2xl leading-relaxed">
-                  Transforming an energy-intensive industrial processing factory in Jaipur into an automated self-sustaining energy fortress with zero midday diesel expenditure.
+                  &ldquo;Demonstrating how residential communities can unlock long-term savings and sustainability through professionally managed solar infrastructure.&rdquo; (₹27.43 Lakhs recovered against ₹44 Lakhs project cost).
                 </p>
               </div>
 
               <div className="flex items-center pt-2">
                 <Link
-                  to="/projects/vikas-cold-storage"
+                  to="/projects/udb-harmony"
                   className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full bg-[#005733] hover:bg-[#004729] text-white font-heading font-bold text-xs uppercase tracking-wider transition-colors shadow-card flex-shrink-0"
                 >
-                  Read Full Case Study (Whitepaper) 📖
+                  Read UDB Harmony Case Study →
                 </Link>
               </div>
             </div>
@@ -351,84 +470,87 @@ const Projects: React.FC = () => {
             {/* 4 Big Metrics in a row */}
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 py-6 sm:py-8 border-t border-b border-[#E8EAE3]">
               <div>
-                <div className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-[#005733] tracking-tight">
-                  68%
+                <div className="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-[#005733] tracking-tight">
+                  132,853
                 </div>
                 <div className="font-heading font-bold text-xs sm:text-sm text-[#17231D] mt-1.5 sm:mt-2">
-                  Energy Cost Reduction
+                  Units Generated
                 </div>
                 <div className="font-body text-[11px] sm:text-xs text-[#6E776F] mt-0.5">
-                  From ₹3.4M to ₹1.1M grid billing/yr
+                  ₹9.37 Lakhs Electricity Value
                 </div>
               </div>
 
               <div>
-                <div className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-[#17231D] tracking-tight">
-                  4.2
+                <div className="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-[#17231D] tracking-tight">
+                  110.6%
                 </div>
                 <div className="font-heading font-bold text-xs sm:text-sm text-[#17231D] mt-1.5 sm:mt-2">
-                  Years Capital Payback
+                  Performance Ratio
                 </div>
                 <div className="font-body text-[11px] sm:text-xs text-[#6E776F] mt-0.5">
-                  Accelerated Section 32 tax depreciation
+                  Verified digital output monitoring
                 </div>
               </div>
 
               <div>
-                <div className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-[#4A7228] tracking-tight">
-                  210t
+                <div className="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-[#4A7228] tracking-tight">
+                  ₹18 Lakhs
                 </div>
                 <div className="font-heading font-bold text-xs sm:text-sm text-[#17231D] mt-1.5 sm:mt-2">
-                  Annual CO₂ Cut
+                  Subsidy Realized
                 </div>
                 <div className="font-body text-[11px] sm:text-xs text-[#6E776F] mt-0.5">
-                  Equivalent to planting 9,500 trees
+                  End-to-end subsidy procurement support
                 </div>
               </div>
 
               <div>
-                <div className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-[#005733] tracking-tight">
-                  99.8%
+                <div className="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-[#005733] tracking-tight">
+                  62%
                 </div>
                 <div className="font-heading font-bold text-xs sm:text-sm text-[#17231D] mt-1.5 sm:mt-2">
-                  Uptime SLA Guaranteed
+                  Recovered &lt; 1 Year
                 </div>
                 <div className="font-body text-[11px] sm:text-xs text-[#6E776F] mt-0.5">
-                  24x7 IoT predictive anomaly dispatch
+                  ₹27.43L recovered of ₹44L CAPEX
                 </div>
               </div>
             </div>
 
-            {/* 3 Columns below metrics */}
+            {/* 3 Columns below metrics: Project Details & Scope of Services */}
             <div className="grid md:grid-cols-3 gap-8 pt-8">
               <div className="flex flex-col gap-2.5">
-                <div className="flex items-center gap-1.5 text-xs font-mono font-bold tracking-wider text-[#C0392B] uppercase">
-                  <span>⚠️</span>
-                  <span>THE OPERATIONAL CHALLENGE</span>
+                <div className="text-xs font-mono font-bold tracking-wider text-[#005733] uppercase">
+                  PROJECT DETAILS
                 </div>
                 <p className="font-body text-xs sm:text-sm text-[#4E564F] leading-relaxed">
-                  Heavy continuous chiller machinery led to severe midday peak electricity tariffs, combined with unannounced feeder shedding that necessitated thousands of liters in high-cost diesel genset fuel each month.
+                  <strong>Segment:</strong> Residential Group Housing Society<br />
+                  <strong>System Capacity:</strong> 100 kWp<br />
+                  <strong>Capital Economics:</strong> ₹27.43 Lakhs recovered (₹18L subsidy + ₹9.37L power value) in under 12 months.
                 </p>
               </div>
 
               <div className="flex flex-col gap-2.5">
-                <div className="flex items-center gap-1.5 text-xs font-mono font-bold tracking-wider text-[#005733] uppercase">
-                  <span>🛠️</span>
-                  <span>ENGINEERING SOLUTION</span>
+                <div className="text-xs font-mono font-bold tracking-wider text-[#005733] uppercase">
+                  EPC &amp; REGULATORY SCOPE
                 </div>
-                <p className="font-body text-xs sm:text-sm text-[#4E564F] leading-relaxed">
-                  Turnkey deployment of a 220 kWp high-efficiency bifacial solar array anchored by non-penetrative 850 HDG hot-dip galvanized mounting systems, synced with dual smart multi-MPPT inverters and 11 kV transformer infeed.
-                </p>
+                <ul className="font-body text-xs sm:text-sm text-[#4E564F] space-y-1.5">
+                  <li>• EPC Design &amp; Installation</li>
+                  <li>• Net Metering Facilitation</li>
+                  <li>• Subsidy Procurement Support</li>
+                </ul>
               </div>
 
               <div className="flex flex-col gap-2.5">
-                <div className="flex items-center gap-1.5 text-xs font-mono font-bold tracking-wider text-[#005733] uppercase">
-                  <span>✅</span>
-                  <span>TANGIBLE OUTCOME</span>
+                <div className="text-xs font-mono font-bold tracking-wider text-[#005733] uppercase">
+                  LIFECYCLE O&amp;M SCOPE
                 </div>
-                <p className="font-body text-xs sm:text-sm text-[#4E564F] leading-relaxed">
-                  Guaranteed generation exceeding 320,000 kWh annually with zero structural degradation after severe monsoons. JVVNL net-metering yields clean credit offsetting remaining facility baseline demand.
-                </p>
+                <ul className="font-body text-xs sm:text-sm text-[#4E564F] space-y-1.5">
+                  <li>• Digital Performance Monitoring</li>
+                  <li>• Comprehensive O&amp;M Services</li>
+                  <li>• Scheduled Power Cleaning</li>
+                </ul>
               </div>
             </div>
           </div>

@@ -7,42 +7,42 @@ import {
   ChevronLeft, ChevronRight
 } from 'lucide-react';
 
-// ─── 1. Evolution Phases (5-phase progressive flow, Phase 5 highlighted dark) ─
+// ─── 1. Delivery Methodology (5-Stage Sequential Execution) ───────────────────
 const EVOLUTION_PHASES = [
   {
-    phase: 'Phase 01',
-    year: '2015',
-    title: 'Expanding Horizons in C&I Solar',
-    desc: 'Powering businesses since 2015 with tailored solar solutions for offices and factories — delivering cost savings, sustainability, and expert EPC service with every project.',
+    phase: 'Stage 01',
+    year: 'Survey',
+    title: 'Site Survey',
+    desc: 'Assess site conditions, structural integrity, roof orientation, shading analysis, and electrical demand profiles.',
     isDark: false,
   },
   {
-    phase: 'Phase 02',
-    year: '2018',
-    title: 'Scaling Up Utility-Scale Solar',
-    desc: 'Leading the way in utility-scale solar from our first 20 MWp plant to our milestone 120 MWp project, fueled by engineering innovation and flawless execution.',
+    phase: 'Stage 02',
+    year: 'Design',
+    title: 'System Design',
+    desc: 'Define technical specifications, system architecture, inverter topology, and complete Bill of Materials (BOM).',
     isDark: false,
   },
   {
-    phase: 'Phase 03',
-    year: '2022',
-    title: 'Lighting Up India & PM Surya Ghar',
-    desc: 'Lighting up India since 2022 — slashing power bills, protecting the planet, and accelerating solar adoption through government schemes like PM Surya Ghar Muft Bijli Yojana.',
+    phase: 'Stage 03',
+    year: 'Procure',
+    title: 'Engineering & Procurement',
+    desc: 'Finalize engineering layouts, complete DISCOM/subsidy documentation, and execute centralised Tier-1 procurement.',
     isDark: false,
   },
   {
-    phase: 'Phase 04',
-    year: '2024',
-    title: 'Transmission Lines & EV Networks',
-    desc: 'Powering the future with solar, high-voltage transmission lines, substations, and EV charging stations — fast, efficient, and built for a sustainable tomorrow.',
+    phase: 'Stage 04',
+    year: 'Install',
+    title: 'Installation',
+    desc: 'Standardised on-site deployment under a strict quality assurance framework ensuring faster installation cycles.',
     isDark: false,
   },
   {
-    phase: 'Phase 05',
-    year: '2026',
-    title: '300+ Projects & Green Hydrogen',
-    desc: 'With 300+ projects delivered successfully, our 5-year green hydrogen roadmap pioneers scalable clean hydrogen production for transport, industry, and energy storage.',
-    isDark: true, // Dark sanctuary card in Figma
+    phase: 'Stage 05',
+    year: 'Sync',
+    title: 'Commissioning & O&M',
+    desc: 'Test and validate systems with clear handoffs, activate digital performance monitoring, and ensure long-term support.',
+    isDark: true,
   },
 ];
 
@@ -75,64 +75,64 @@ const HYDROGEN_CARDS = [
   },
 ];
 
-// ─── 3. Why Choose JKS (6 Cards) ──────────────────────────────────────────────
+// ─── 3. Why Choose Jai Kisaan (6 Verified Pillars) ────────────────────────────
 const WHY_CHOOSE_JKS = [
   {
     icon: Award,
-    title: 'Institutional Standards',
-    desc: 'Empanelled with 8 State Nodal Agencies under MNRE. Every project complies with central subsidy and grid-interconnection codes.',
+    title: 'Proven Execution (917+ Booked)',
+    desc: '819+ projects delivered and 917+ booked across Rajasthan, Uttar Pradesh, Madhya Pradesh, and Punjab, with 80+ projects under active construction.',
   },
   {
     icon: Cpu,
-    title: 'Tier-1 BOS Hardware',
-    desc: 'Exclusively Tier-1 DCR Monocrystalline Bifacial modules (Waaree, Adani) and industrial IP65 string inverters with 25-year linear performance warranty.',
-  },
-  {
-    icon: TrendingUp,
-    title: 'Bankable Financial Engineering',
-    desc: 'Tailored for Section 32 40% accelerated depreciation, project IRR exceeding 21%, and transparent 25-year cash flow projections.',
+    title: 'Technology Enabled Operations',
+    desc: 'End-to-end digital workflows, real-time monitoring systems, performance analytics, and centralised project tracking across all sites.',
   },
   {
     icon: CheckCircle,
-    title: 'Turnkey Lifecycle Delivery',
-    desc: 'Site feasibility DPR → DISCOM liaison → Net metering sanction → Commissioning → 5-Year comprehensive AMC with zero handoffs.',
+    title: 'Quality & Reliability',
+    desc: 'Standardised engineering practices, a structured quality assurance framework, centralised procurement, and faster installation cycles.',
+  },
+  {
+    icon: TrendingUp,
+    title: 'Scalable Delivery Across Segments',
+    desc: 'Proven deployment spanning Industrial (12+ MWp), Commercial (5+ MWp), Residential (4+ MWp), Institutional (1.2 MWp), and Group Housing.',
   },
   {
     icon: Gauge,
-    title: '5-Minute SCADA Telemetry',
-    desc: 'Continuous real-time generation monitoring, automated string anomaly alerts, and predictive cleaning schedules via dedicated client app.',
+    title: 'Strong Market Position',
+    desc: 'Operating at the intersection of government solar schemes (~30% capital subsidy, 10M+ households targeted) and India’s $40B+ rooftop opportunity.',
   },
   {
     icon: Wrench,
-    title: '48-Hour Rapid Regional O&M',
-    desc: 'Dedicated field engineers and mobile replacement parts inventory stationed across 7 key industrial hubs in UP and Rajasthan.',
+    title: 'Backed by SunScope Group',
+    desc: 'Leveraging SunScope Group expertise, digital platforms, Solar Ambassador & franchise distribution networks, and turnkey EPC & O&M.',
   },
 ];
 
-// ─── 4. Executive Leadership ──────────────────────────────────────────────────
+// ─── 4. Executive & Regional Leadership (Real Verified Leaders) ───────────────
 const LEADERSHIP = [
   {
     name: 'Sanjeev Kumar',
-    role: 'Group CEO, SunScope Group',
-    bio: 'Leads SunScope Group of Companies (eSunScope, Jai Kisaan Solar, CityScene Global). Directs corporate strategy, process intelligence, and green hydrogen innovations.',
+    role: 'Group CEO · SunScope Group & Jai Kisaan Solar (HQ: Jaipur)',
+    bio: 'Leads SunScope Group of Companies (Jai Kisaan Solar, eSunScope, CityScene Global). Guides technology-enabled solar EPC growth, group synergy, and national clean energy vision.',
     image: '/assets/images/sanjeev-kumar-portrait.jpg',
   },
   {
-    name: 'Rajesh Varma',
-    role: 'Chief Technology Officer',
-    bio: 'Ex-BHEL power electronics specialist. 18 years experience designing high-efficiency grid-tied inverters and industrial harmonic suppression systems.',
+    name: 'Ravi Tiwari',
+    role: 'State Head – Rajasthan & Punjab · HQ: Jaipur',
+    bio: '7+ years in solar project management. Spearheaded numerous large-scale solar projects across Rajasthan, focusing on commercial and industrial installations with deep expertise in policy navigation.',
     image: '/assets/images/ec93fb54d6f34afd281f8e8c0cae0dd28a7d011e.jpg',
   },
   {
-    name: 'Dr. Kavita Nair',
-    role: 'Head of Green Hydrogen R&D',
-    bio: 'Ph.D. in Chemical Engineering from IIT Delhi. Spearheads PEM electrolyser pilots and agricultural biomass-to-hydrogen synthesis protocols.',
+    name: 'Arpit Choudhary',
+    role: 'State Head – Uttar Pradesh · HQ: Lucknow',
+    bio: '5+ years in commercial solar development. Led successful expansion into UP’s residential and industrial sector, delivering significant energy savings for manufacturing clients with innovative financing.',
     image: '/assets/images/dafba3748d9108091a86ef6d6581a34c57f6b195.jpg',
   },
   {
-    name: 'Priyanshu Mishra',
-    role: 'VP Projects & Grid Integration',
-    bio: 'Supervised 250+ MW of turnkey solar installations across UP, Rajasthan, and MP. Specialist in DISCOM net-metering and 33kV bay substations.',
+    name: 'Somendra Bhadoria',
+    role: 'State Head – Madhya Pradesh · HQ: Bhopal',
+    bio: '9+ years in residential solar development. Championed the adoption of solar technology in semi-urban communities, improving livelihoods for middle-class residents across distributed generation.',
     image: '/assets/images/728d8a26212d3c1480e93c883325c4666067c0dc.jpg',
   },
 ];
@@ -244,13 +244,13 @@ const About: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 text-white">
                   <span className="text-[10px] font-mono uppercase bg-brand-forest text-brand-lime px-2.5 py-1 rounded-full font-bold">
-                    SunScope Group Company
+                    SunScope Group · Est. 2022 · Jaipur
                   </span>
                   <div className="font-heading font-extrabold text-xl mt-2">
-                    520+ Commercial &amp; Agro Solar Plants
+                    819+ Delivered · 21+ MWp Commissioned
                   </div>
                   <div className="text-xs font-mono text-gray-200 mt-1">
-                    Operating across UP, Rajasthan, MP &amp; Gujarat
+                    Serving Rajasthan, Uttar Pradesh, Madhya Pradesh &amp; Punjab
                   </div>
                 </div>
               </div>
@@ -271,15 +271,15 @@ const About: React.FC = () => {
                 Engineering Renewable Sovereignty for India&apos;s Future
               </h2>
               <p className="font-body text-base text-[#3F4942] leading-relaxed">
-                What began in 2015 as a targeted commercial &amp; industrial solar EPC practice has grown into one of North and West India&apos;s premier clean energy companies. Jai Kisaan Solar provides solar panel installation, energy solutions, and maintenance for residential and commercial clients, promoting renewable energy under the SunScope Group umbrella.
+                Established in 2022 and headquartered in Jaipur, Jai Kisaan Solar is a technology-enabled solar EPC company within the SunScope Group, focused on accelerating rooftop solar adoption across residential, agricultural, commercial, institutional, and utility sectors. Operating across Rajasthan, Uttar Pradesh, Madhya Pradesh, and Punjab, we bridge the gap between fragmented local installers and large utility EPCs with standardised digital execution.
               </p>
               <div className="flex flex-col gap-3 pt-2">
                 {[
-                  'Full-lifecycle EPC: Feasibility DPR → DISCOM Subsidy Liaison → Turnkey Installation → 25-Year AMC',
-                  'Empanelled with 8 State Nodal Agencies under MNRE guidelines',
-                  'Exclusively Tier-1 DCR Monocrystalline Bifacial solar hardware',
-                  'Bankable financial models tailored for Section 32 40% accelerated depreciation',
-                  'Member of the SunScope Group family of renewable infrastructure companies',
+                  'Market Opportunity: $40B+ India rooftop opportunity · 600+ GW national potential · 10M+ households targeted',
+                  'Digital-First Operations: End-to-end workflows, real-time monitoring, analytics & centralised tracking',
+                  'Execution Excellence: Standardised engineering, QA framework, centralised procurement & fast installation',
+                  'Scalable Distribution: Online acquisition, Solar Ambassador network & franchise-led pan-India expansion',
+                  'Proven Portfolio: 12+ MWp Industrial, 5+ MWp Commercial, 4+ MWp Residential, 1.2 MWp Institutional',
                 ].map((item) => (
                   <div key={item} className="flex items-start gap-3">
                     <CheckCircle size={16} className="text-brand-forest flex-shrink-0 mt-0.5" />
@@ -289,27 +289,27 @@ const About: React.FC = () => {
               </div>
             </div>
 
-            {/* 4 Stats Grid matching Figma Frame 2 exactly: 2015, 300+, 120 MWp, 99.4% */}
+            {/* 4 Verified Corporate Execution Stats */}
             <div className="lg:col-span-5 grid grid-cols-2 gap-3 sm:gap-4">
               <div className="p-4 sm:p-6 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">2015</div>
-                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Powering Businesses</div>
-                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">Solar &amp; EPC Heritage</p>
+                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">2022</div>
+                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Year Established</div>
+                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">Jaipur HQ · SunScope Group</p>
               </div>
               <div className="p-4 sm:p-6 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">300+</div>
-                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Delivered Projects</div>
-                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">Endless happy customers</p>
+                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">819+</div>
+                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Projects Delivered</div>
+                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">917+ booked · 80+ active</p>
               </div>
               <div className="p-4 sm:p-6 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">120 MWp</div>
-                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Utility Plant Scale</div>
-                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">From 20 MWp to 120 MWp</p>
+                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">21+ MWp</div>
+                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Commissioned Scale</div>
+                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">3.4+ MWp under execution</p>
               </div>
               <div className="p-4 sm:p-6 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">6+ States</div>
-                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">National Footprint</div>
-                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">RJ, UP, MP, TS, PB, DL</p>
+                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">4 States</div>
+                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Core States Served</div>
+                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">Rajasthan, UP, MP &amp; Punjab</p>
               </div>
             </div>
           </div>
@@ -321,13 +321,13 @@ const About: React.FC = () => {
         <div className="max-w-[1248px] mx-auto px-6">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <span className="text-xs font-mono font-semibold text-[#4B6D00] uppercase tracking-widest">
-              PROGRESSIVE ROADMAP
+              DELIVERY METHODOLOGY
             </span>
             <h2 className="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-[#1A1C19] mt-2">
-              The 5-Phase Evolution of JaiKisaan Solar
+              5-Stage Sequential Execution Framework
             </h2>
             <p className="font-body text-base text-[#3F4942] mt-3">
-              Our progressive expansion from rooftop arrays to multi-megawatt industrial microgrids and clean hydrogen generation.
+              Sequential execution ensures each stage is completed with clear handoffs, quality checks, and accountability from site assessment through long-term support.
             </p>
           </div>
 
@@ -592,13 +592,13 @@ const About: React.FC = () => {
         <div className="max-w-[1248px] mx-auto px-6">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <span className="text-xs font-mono font-semibold text-[#4B6D00] uppercase tracking-widest">
-              MANAGEMENT TEAM
+              EXECUTIVE &amp; REGIONAL LEADERSHIP
             </span>
             <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-[#1A1C19] mt-2">
-              Executive Leadership Driving Operational Excellence
+              Leadership &amp; State Heads Across Key Markets
             </h2>
             <p className="font-body text-base text-[#3F4942] mt-3">
-              Experienced leaders from utility power, power electronics, chemical engineering, and regulatory affairs.
+              Our experienced state heads lead regional operations across Jaipur, Lucknow, and Bhopal, ensuring localized expertise and strong execution.
             </p>
           </div>
 

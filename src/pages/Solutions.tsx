@@ -43,9 +43,9 @@ const SOLUTIONS = [
     image: '/assets/images/86f4a949d08f6296a12f8e095d8f906c5f5481b1.jpg',
     icon: Building2,
     stats: [
-      { metric: '120 MWp', label: 'Utility Pipeline Capacity' },
-      { metric: '21%+', label: 'Bankable Project IRR' },
-      { metric: '42 Days', label: 'Fast-Track Commissioning' },
+      { metric: '21+ MWp', label: 'Commissioned Capacity' },
+      { metric: '3.4+ MWp', label: 'Under Execution' },
+      { metric: '12+ MWp', label: 'Industrial & Utility EPC' },
     ],
     features: [
       'Geotechnical analysis, solar irradiance modeling & layout optimization',
@@ -130,14 +130,14 @@ const SOLUTIONS = [
     id: 'agri-pumps',
     eyebrow: 'PM-KUSUM Component B & C',
     title: 'Solar Agricultural Pumps',
-    subtitle: 'Subsidized solar pumping systems empowering small and marginal farmers with zero-diesel irrigation.',
-    desc: 'Empaneled under PM-KUSUM and state renewable agencies, JaiKisaan Solar delivers 3 kW to 15 kW standalone (Component B) and grid-connected (Component C) solar agricultural pumps. We manage the entire lifecycle — DPR feasibility, boring inspection, DISCOM subsidy clearance, Tier-1 hardware installation, and 5-year comprehensive on-site AMC.',
+    subtitle: 'Subsidized solar pumping & rural energy infrastructure under PM-KUSUM across Rajasthan, UP, MP & Punjab.',
+    desc: 'Empaneled under PM-KUSUM and state renewable agencies, JaiKisaan Solar delivers 3 kW to 15 kW standalone (Component B) and grid-connected (Component C) solar agricultural pumps alongside large-scale PM-KUSUM feeder installations like our 2 MWp Raghunathpura plant.',
     image: '/assets/images/8cf9afdfdade266942ddb840b554b0834187be15.jpg',
     icon: Droplets,
     stats: [
-      { metric: '60–90%', label: 'Combined Government Subsidy' },
+      { metric: '~30–60%', label: 'Capital Subsidy Support' },
       { metric: '₹0', label: 'Daytime Pumping Energy Cost' },
-      { metric: '5 Years', label: 'Comprehensive On-Site AMC' },
+      { metric: '2 MWp+', label: 'PM-KUSUM Track Record' },
     ],
     features: [
       'MNRE-empanelled and compliant with state nodal agencies (UPNEDA, RRECL)',
@@ -154,28 +154,28 @@ const SOLUTIONS = [
 const PROCESS_STEPS = [
   {
     step: '01',
-    title: 'Site Survey & Energy Audit',
-    desc: 'Our engineers visit your site, assess solar potential, measure roof/land area, and audit your existing electricity consumption patterns.',
+    title: 'Site Survey',
+    desc: 'Assess site conditions, rooftop or ground topography, structural load capacity, shading patterns, and electrical infrastructure.',
   },
   {
     step: '02',
-    title: 'DPR & Financial Modelling',
-    desc: 'We prepare a Detailed Project Report with exact system sizing, generation estimates, subsidy calculations, payback period, and 25-year cash flow projections.',
+    title: 'System Design',
+    desc: 'Define technical specifications, DC/AC sizing, shadow-free array layout, and the complete Bill of Materials (BOM).',
   },
   {
     step: '03',
-    title: 'Subsidy & Approvals',
-    desc: 'Our regulatory team handles all government paperwork — PM-KUSUM applications, net metering approvals, DISCOM liaison, and subsidy disbursement follow-up.',
+    title: 'Engineering & Procurement',
+    desc: 'Finalize detailed electrical engineering, statutory/DISCOM approvals, subsidy paperwork, and centralised Tier-1 procurement.',
   },
   {
     step: '04',
-    title: 'Procurement & Installation',
-    desc: 'We procure Tier-1 hardware (Waaree/Adani panels, DJM/Havells BOS), install the system, and commission it with full SCADA monitoring integration.',
+    title: 'Installation',
+    desc: 'Standardized on-site mounting, module stringing, inverter integration, earthing, and lightning protection under QA protocols.',
   },
   {
     step: '05',
-    title: 'Monitoring & O&M',
-    desc: 'Post-commissioning, we provide real-time SCADA monitoring, preventive maintenance, and rapid on-site response through our 5-year comprehensive AMC.',
+    title: 'Commissioning',
+    desc: 'Test and validate systems, synchronize net-metering with DISCOM, activate digital monitoring, and hand over with long-term O&M.',
   },
 ];
 
@@ -324,7 +324,7 @@ const Solutions: React.FC = () => {
           </div>
           <h1 className="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl text-white tracking-tight leading-tight">
             Engineered for High-Yield Performance.
-            <span className="block text-brand-lime font-bold mt-1">From 3 kW to 120 MWp.</span>
+            <span className="block text-brand-lime font-bold mt-1">From 3 kW to 21+ MWp.</span>
           </h1>
           <p className="font-body text-xs sm:text-sm md:text-base text-text-onDarkMuted mt-3 max-w-2xl mx-auto leading-relaxed">
             Bankable solar architecture designed for extreme heat, verified generation, and regulatory compliance under PM Surya Ghar and PM-KUSUM.
@@ -439,10 +439,10 @@ const Solutions: React.FC = () => {
         <div className="max-w-container mx-auto px-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
             {[
-              { metric: '120 MWp', label: 'Contracted & Pipeline Capacity' },
-              { metric: '300+', label: 'Delivered Projects Across India' },
-              { metric: '10+ Yrs', label: 'Solar EPC Experience (Est. 2015)' },
-              { metric: '99.4%', label: 'Average Fleet Grid Sync' },
+              { metric: '21+ MWp', label: 'Commissioned Capacity (3.4+ MWp Exec.)' },
+              { metric: '819+', label: 'Projects Delivered (917+ Booked)' },
+              { metric: 'Est. 2022', label: 'Jaipur HQ · SunScope Group' },
+              { metric: '4 States', label: 'RJ, UP, MP & Punjab Active' },
             ].map((s) => (
               <div key={s.metric} className="text-center">
                 <div className="font-heading font-bold text-xl sm:text-2xl text-brand-lime">{s.metric}</div>

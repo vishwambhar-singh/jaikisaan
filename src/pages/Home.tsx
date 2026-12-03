@@ -213,19 +213,19 @@ const HeroSection: React.FC = () => {
               </span>
             </div>
 
-            {/* Telemetry quick metrics strip from Jaikisaanfinal.txt */}
+            {/* Telemetry quick metrics strip from Verified Company Data */}
             <div className="grid grid-cols-3 gap-2 sm:gap-3 pt-4 border-t border-white/10 max-w-lg">
               <div>
                 <div className="font-heading font-bold text-xl sm:text-2xl text-white">
-                  120 MWp+
+                  21+ MWp
                 </div>
                 <div className="text-[9px] sm:text-[11px] font-mono text-[#A3B3AA] uppercase mt-0.5 leading-tight">
-                  Installed Capacity
+                  Commissioned Capacity
                 </div>
               </div>
               <div>
                 <div className="font-heading font-bold text-xl sm:text-2xl text-brand-lime">
-                  300+
+                  819+
                 </div>
                 <div className="text-[9px] sm:text-[11px] font-mono text-[#A3B3AA] uppercase mt-0.5 leading-tight">
                   Projects Delivered
@@ -233,10 +233,10 @@ const HeroSection: React.FC = () => {
               </div>
               <div>
                 <div className="font-heading font-bold text-xl sm:text-2xl text-white">
-                  10+ Yrs
+                  Est. 2022
                 </div>
                 <div className="text-[9px] sm:text-[11px] font-mono text-[#A3B3AA] uppercase mt-0.5 leading-tight">
-                  Solar EPC (Est. 2015)
+                  Jaipur HQ · 4 States
                 </div>
               </div>
             </div>
@@ -440,15 +440,15 @@ const AboutSection: React.FC = () => (
             </h2>
           </div>
           <p className="font-body text-base text-[#3F4942] leading-relaxed">
-            We are building reliable &amp; affordable energy in power supply and renewable energy solutions. At Jai Kisaan Solar, we offer eco-friendly energy solutions including solar panel installation, energy solutions, and maintenance for residential and commercial clients, promoting renewable energy across North and West India.
+            Established in 2022 and headquartered in Jaipur, Jai Kisaan Solar is a technology-enabled solar EPC company within the SunScope Group. Operating across Rajasthan, Uttar Pradesh, Madhya Pradesh, and Punjab, we bridge the gap between fragmented local installers and large utility EPCs with standardized execution and transparent digital monitoring.
           </p>
 
           <div className="flex flex-col gap-3.5 pt-2">
             {[
-              { title: '100% Empanelled & Certified', desc: 'Active empanelments with MNRE, UPNEDA, and RRECL for direct state and central subsidy settlement.' },
-              { title: 'Tier-1 DCR Hardware Exclusively', desc: 'Exclusively Tier-1 Waaree & Adani bifacial Mono-PERC modules with heavy hot-dip galvanized mounting structures.' },
-              { title: 'End-to-End Turnkey Execution', desc: 'Complete project lifecycle managed in-house — engineering DPR, CEIG clearances, DISCOM net-metering, and grid synchronization.' },
-              { title: 'SunScope Group Lineage', desc: 'Backed by the engineering pedigree and capital strength of SunScope Group, accelerating India’s clean energy sovereign future.' },
+              { title: 'Digital-First Operations', desc: 'End-to-end digital workflows, centralised project tracking, real-time monitoring, and live performance analytics.' },
+              { title: 'Execution Excellence', desc: 'Standardised engineering practices, quality assurance framework, centralised procurement, and faster installation cycles.' },
+              { title: 'Scalable Multi-State Distribution', desc: 'Online customer acquisition, Solar Ambassador network, and franchise-led expansion across RJ, UP, MP, and Punjab.' },
+              { title: 'SunScope Group Lineage', desc: 'Backed by the engineering capability and operational strength of SunScope Group across residential, commercial, industrial, and PM-KUSUM sectors.' },
             ].map((pillar) => (
               <div key={pillar.title} className="flex items-start gap-3.5 p-3 rounded-xl bg-white border border-[#E8EAE3]">
                 <div className="flex-shrink-0 w-6 h-6 rounded-full bg-brand-forest/10 flex items-center justify-center mt-0.5">
@@ -607,31 +607,31 @@ const SolutionsSection: React.FC = () => (
   </section>
 );
 
-// ─── Section 05: Why Choose Us (Dark Spatial Sanctuary) ───────────────────────
+// ─── Section 05: Why Choose Jai Kisaan (Dark Spatial Sanctuary) ──────────────
 const WHY_US_CARDS = [
   {
-    title: 'Solar Panel Installation',
-    desc: 'Delivering reliable and sustainable solar energy solutions — rooftop, ground-mount, and utility-scale — with full turnkey execution from DPR to DISCOM net-metering.',
+    title: 'Proven Execution',
+    desc: '819+ projects delivered and 917+ booked (with 80+ under construction) and 21+ MWp commissioned across our growing multi-state presence.',
   },
   {
-    title: 'Fast Technical Services',
-    desc: 'Swift and reliable technical support for all your needs. Dedicated district liaison officers and 48-hour rapid dispatch field engineering cells across UP and Rajasthan.',
+    title: 'Technology Enabled',
+    desc: 'End-to-end digital workflows, real-time monitoring systems, centralised project tracking, and standardised engineering execution.',
   },
   {
-    title: 'Safety and Reliability',
-    desc: 'Prioritizing safety and delivering reliable solutions you can trust. Hot-dip galvanised structural framing tested to withstand 160 km/h wind shear, with IP65-rated inverters.',
+    title: 'Quality & Reliability',
+    desc: 'Centralised engineering, centralised procurement, and a strict quality assurance framework ensuring consistent long-term performance.',
   },
   {
-    title: 'Turnkey Delivery & Strict SLA',
-    desc: 'Streamlined 45-day execution guarantee from DPR approval to meter testing with dedicated district liaison officers stationed in all operational zones.',
+    title: 'Scalable Delivery',
+    desc: 'Proven capability across Industrial (12+ MWp), Commercial (5+ MWp), Residential (4+ MWp), Institutional (1.2 MWp), and Housing Societies.',
   },
   {
-    title: 'Transparent Consultative Model',
-    desc: 'Bankable financial DPR reports with verified P50/P90 generation modeling, Accelerated Depreciation computations, and transparent bill of materials.',
+    title: 'Strong Market Position',
+    desc: 'Operating at the intersection of government initiatives (PM Surya Ghar & PM-KUSUM, ~30% subsidy support) and India’s $40B+ rooftop solar opportunity.',
   },
   {
-    title: '25-Year Warranty & O&M',
-    desc: 'Real-time IoT cloud SCADA monitoring with automated anomaly alerts and 48-hour rapid dispatch field engineering cells throughout UP and Rajasthan.',
+    title: 'Backed by SunScope Group',
+    desc: 'Leveraging SunScope Group expertise, Solar Ambassador & franchise distribution networks, and turnkey EPC & O&M capabilities.',
   },
 ];
 
@@ -702,98 +702,98 @@ const ProjectShowcaseSection: React.FC = () => {
           </div>
         </div>
 
-        {/* Asymmetric Masonry matching Figma screenshot: 1 Tall Card on Left, 2 Stacked Cards on Right */}
+        {/* Asymmetric Masonry: 1 Tall Real Flagship Story + 2 Stacked Flagship Cards */}
         <div className="grid lg:grid-cols-12 gap-8 items-stretch">
-          {/* Left Column: 1 Tall Flagship Card (7 cols) */}
+          {/* Left Column: 1 Tall Flagship Card — UDB Harmony (7 cols) */}
           <div className="lg:col-span-7 rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow flex flex-col group">
             <div className="h-80 sm:h-96 lg:h-[460px] relative overflow-hidden">
               <img
                 src={asset('/assets/images/final_utility.webp')}
-                alt="Mr. Vikas Data 220 kW Large Rooftop Solar"
+                alt="UDB Harmony 100 kWp Residential Group Housing Society"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" />
               <div className="absolute top-5 left-5 bg-brand-forest text-brand-lime text-xs font-mono font-bold px-3 py-1 rounded-full">
-                50 MWp Utility Ground-Mount
+                100 kWp Residential Society · 110.6% PR
               </div>
               <div className="absolute bottom-6 left-6 right-6 text-white">
-                <span className="text-xs font-mono text-brand-lime uppercase">Sardarshahar, Churu, Rajasthan</span>
-                <h3 className="font-heading font-extrabold text-2xl sm:text-3xl mt-1">Mr. Vikas Data — Large Solar Rooftop</h3>
+                <span className="text-xs font-mono text-brand-lime uppercase">Jaipur, Rajasthan · Success Story</span>
+                <h3 className="font-heading font-extrabold text-2xl sm:text-3xl mt-1">UDB Harmony — Residential Group Housing</h3>
                 <p className="font-body text-xs sm:text-sm text-gray-200 mt-2 line-clamp-2">
-                  50 MWp ground-mount bifacial solar park evacuating directly into JVVNL 132kV grid substation, powering 1,200+ agricultural pumping stations across arid Rajasthan.
+                  132,853 units generated (₹9.37 Lakhs electricity value) and ₹18 Lakhs subsidy realized — recovering 62% of project cost (₹27.43L of ₹44L) in less than one year.
                 </p>
                 <div className="flex flex-wrap items-center gap-4 mt-4 pt-3 border-t border-white/20 text-xs font-mono">
-                  <span>DISCOM: JVVNL</span>
+                  <span>62% Cost Recovered &lt; 1 Yr</span>
                   <span>•</span>
-                  <span>481,000 MWh Lifetime</span>
+                  <span>132,853 Units</span>
                   <span>•</span>
-                  <Link to="/projects" className="text-brand-lime font-bold hover:underline ml-auto">
-                    View Project Dossier →
+                  <Link to="/projects/udb-harmony" className="text-brand-lime font-bold hover:underline ml-auto">
+                    View Case Study →
                   </Link>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Right Column: 2 Stacked Project Cards (5 cols) */}
+          {/* Right Column: 2 Stacked Verified Flagship Project Cards (5 cols) */}
           <div className="lg:col-span-5 flex flex-col gap-8">
-            {/* Top Card: Commercial Cold Storage */}
+            {/* Top Card: Raghunathpura PM-KUSUM 2 MWp */}
             <div className="rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow flex flex-col group flex-1">
               <div className="h-48 sm:h-56 relative overflow-hidden">
                 <img
                   src={asset('/assets/images/hero_slide_3.webp')}
-                  alt="Deepak Enterprises Business Rooftop Solar 40 kW"
+                  alt="Raghunathpura PM-KUSUM 2 MWp Solar Project"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute top-3 left-3 bg-[#17231D]/90 text-brand-lime text-[11px] font-mono font-bold px-2.5 py-1 rounded-full">
-                  120 kWp Cold Storage
+                  2 MWp · PM-KUSUM
                 </div>
               </div>
               <div className="p-6 flex flex-col gap-2 flex-1 justify-between">
                 <div>
-                  <span className="text-[11px] font-mono text-[#4B6D00] uppercase">Jaipur, Rajasthan · Vikas Cold Storage</span>
+                  <span className="text-[11px] font-mono text-[#4B6D00] uppercase">Rajasthan · Rural Clean Grid</span>
                   <h4 className="font-heading font-bold text-lg text-[#1A1C19] mt-0.5">
-                    Deepak Enterprises — Business Rooftop 40 kW
+                    Raghunathpura PM-KUSUM — 2 MWp
                   </h4>
                   <p className="font-body text-xs text-[#3F4942] mt-1">
-                    Mitigating ammonia compressor peak charges; slashed monthly grid bill from ₹3.8L to ₹1.2L with 68% savings.
+                    Landmark PM-KUSUM feeder-level solar generation installation supporting rural energy infrastructure alongside 1.26 MWp Naredi Group industrial assets.
                   </p>
                 </div>
                 <div className="pt-3 border-t border-[#E8EAE3] flex items-center justify-between text-xs font-mono">
-                  <span className="text-brand-forest font-semibold">68% Bill Cut</span>
-                  <Link to="/projects/vikas-cold-storage" className="text-brand-forest font-bold hover:underline">
+                  <span className="text-brand-forest font-semibold">21+ MWp Commissioned Portfolio</span>
+                  <Link to="/projects/raghunathpura-pm-kusum" className="text-brand-forest font-bold hover:underline">
                     Read Case Study →
                   </Link>
                 </div>
               </div>
             </div>
 
-            {/* Bottom Card: EcoHeights Luxury Township */}
+            {/* Bottom Card: Naredi Group & Industrial Fleet */}
             <div className="rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow flex flex-col group flex-1">
               <div className="h-48 sm:h-56 relative overflow-hidden">
                 <img
                   src={asset('/assets/images/hero_slide_1.webp')}
-                  alt="Mr. Kapil Agrawal Residential Rooftop Solar 12 kW"
+                  alt="Naredi Group 1.26 MWp & Industrial EPC"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute top-3 left-3 bg-[#17231D]/90 text-brand-lime text-[11px] font-mono font-bold px-2.5 py-1 rounded-full">
-                  85 kWp Net-Metered
+                  1.26 MWp · 3 Industrial Projects
                 </div>
               </div>
               <div className="p-6 flex flex-col gap-2 flex-1 justify-between">
                 <div>
-                  <span className="text-[11px] font-mono text-[#4B6D00] uppercase">Jaipur, Rajasthan · Residential Rooftop</span>
+                  <span className="text-[11px] font-mono text-[#4B6D00] uppercase">Industrial &amp; Institutional Segments</span>
                   <h4 className="font-heading font-bold text-lg text-[#1A1C19] mt-0.5">
-                    Mr. Kapil Agrawal — Residential Rooftop 12 kW
+                    Naredi Group (1.26 MWp) &amp; EMGEE (500 kWp)
                   </h4>
                   <p className="font-body text-xs text-[#3F4942] mt-1">
-                    Multi-building residential community capturing PM Surya Ghar benefits with centralized SCADA monitoring.
+                    Industrial &amp; Manufacturing leads our portfolio at 12+ MWp, joined by Commercial (5+ MWp), Residential (4+ MWp), and Institutional campuses like Bhartiya Public School (228 kWp).
                   </p>
                 </div>
                 <div className="pt-3 border-t border-[#E8EAE3] flex items-center justify-between text-xs font-mono">
-                  <span className="text-brand-forest font-semibold">₹1.4L / mo Saved</span>
+                  <span className="text-brand-forest font-semibold">12+ MWp Industrial Track Record</span>
                   <Link to="/projects" className="text-brand-forest font-bold hover:underline">
-                    View Blueprint →
+                    Explore All Projects →
                   </Link>
                 </div>
               </div>
@@ -811,29 +811,29 @@ const SustainabilitySection: React.FC = () => (
     <div className="max-w-[1248px] mx-auto px-6 relative z-10">
       <div className="text-center max-w-2xl mx-auto mb-16">
         <span className="text-xs font-mono font-semibold text-brand-lime uppercase tracking-widest">
-          ECOLOGICAL METRICS
+          ESG &amp; SUSTAINABILITY
         </span>
         <h2 className="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-white mt-2">
-          Every Panel Makes a Difference.
+          Powering India&apos;s Clean Energy Transition
         </h2>
         <p className="font-body text-base text-[#A3B3AA] mt-3">
-          Our distributed solar installations generate quantifiable economic wealth and clean environmental sovereignty.
+          Jai Kisaan Solar contributes to India&apos;s renewable energy goals across residential, commercial, institutional, and community segments.
         </p>
       </div>
 
-      {/* 4 Big Metrics in a Row matching Figma Frame 1 */}
+      {/* 4 Real Metrics in a Row */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
         {[
-          { metric: '520+', label: 'MWp Solar Assets Engineered', sub: 'Across 4 States' },
-          { metric: '780+', label: 'Commercial & Cold Storage Sites', sub: 'Active Facilities' },
-          { metric: '640k+', label: 'Tonnes CO₂ Mitigated Annually', sub: 'Audited P50' },
-          { metric: '₹18Cr', label: 'Monthly Power Savings Delivered', sub: 'Client Retained Alpha' },
+          { metric: '21+ MWp', label: 'Commissioned Capacity', sub: '3.4+ MWp Under Execution' },
+          { metric: '819+', label: 'Projects Delivered', sub: '917+ Projects Booked' },
+          { metric: '80+', label: 'Under Construction', sub: 'Active Site Rollout' },
+          { metric: '4 States', label: 'RJ, UP, MP & Punjab', sub: 'Headquartered in Jaipur' },
         ].map((item) => (
           <div
-            key={item.metric}
+            key={item.label}
             className="p-8 rounded-2xl bg-[#1E2D26] border border-[#2B4234] text-center"
           >
-            <div className="font-heading font-extrabold text-4xl lg:text-5xl text-brand-lime">
+            <div className="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-brand-lime">
               {item.metric}
             </div>
             <div className="font-heading font-semibold text-sm text-white mt-2">{item.label}</div>
@@ -842,20 +842,25 @@ const SustainabilitySection: React.FC = () => (
         ))}
       </div>
 
-      {/* Ecological Equivalence Telemetry Bar */}
-      <div className="rounded-2xl p-6 bg-[#1A2820] border border-[#2B4234] flex flex-col md:flex-row items-center justify-between gap-6">
-        <div className="flex items-center gap-3">
-          <span className="w-3 h-3 rounded-full bg-brand-lime animate-pulse" />
-          <span className="font-heading font-bold text-sm text-white uppercase tracking-wider">
-            Ecological Equivalence Telemetry:
+      {/* Environmental · Social · Governance Telemetry Bar */}
+      <div className="rounded-2xl p-6 bg-[#1A2820] border border-[#2B4234] grid md:grid-cols-3 gap-6 text-xs font-body text-[#C8D9CF]">
+        <div>
+          <span className="font-mono font-bold text-brand-lime uppercase tracking-wider block mb-1.5">
+            ENVIRONMENTAL
           </span>
+          Accelerating renewable adoption, reducing grid dependence, and supporting India&apos;s net-zero objectives.
         </div>
-        <div className="flex flex-wrap items-center justify-center gap-6 text-xs font-mono text-[#A3B3AA]">
-          <span className="text-white">🌳 4.2M Trees Planted Equivalent</span>
-          <span>•</span>
-          <span className="text-white">🛢️ 820k Barrels Diesel Avoided</span>
-          <span>•</span>
-          <span className="text-white">💧 14.8M Litres Groundwater Conserved</span>
+        <div>
+          <span className="font-mono font-bold text-brand-lime uppercase tracking-wider block mb-1.5">
+            SOCIAL
+          </span>
+          Expanding affordable solar access, backing government rooftop schemes, and enabling franchise &amp; skill growth.
+        </div>
+        <div>
+          <span className="font-mono font-bold text-brand-lime uppercase tracking-wider block mb-1.5">
+            GOVERNANCE
+          </span>
+          Standardized engineering QA, digitized execution &amp; monitoring, and transparent customer reporting.
         </div>
       </div>
     </div>
