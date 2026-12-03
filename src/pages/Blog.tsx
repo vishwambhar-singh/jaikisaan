@@ -169,7 +169,7 @@ const Blog: React.FC = () => {
       {/* ─── 1. Header: Clean Energy Intelligence & Solar Engineering Insights ── */}
       <section className="bg-white pt-24 pb-12 md:pt-28 md:pb-14 border-b border-[#E8EAE3]">
         <div className="max-w-[1248px] mx-auto px-6">
-          <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-8 pb-10">
+          <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-8 pb-4">
             <div>
               <h1 className="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-[#17231D] tracking-tight leading-tight">
                 Clean Energy Intelligence &amp;<br />
@@ -198,38 +198,6 @@ const Blog: React.FC = () => {
                   AVG PR YIELD
                 </div>
               </div>
-            </div>
-          </div>
-
-          {/* Search + Filter Pills Row */}
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pt-6 border-t border-[#E8EAE3]">
-            {/* Search Input */}
-            <div className="relative flex-1 max-w-md w-full">
-              <Search size={14} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-[#6E776F]" />
-              <input
-                type="text"
-                placeholder="Search technical articles, DISCOM policies..."
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full h-10 pl-9 pr-4 rounded-xl border border-[#E8EAE3] bg-[#F9FAF4] text-xs font-body text-[#17231D] placeholder:text-[#9BA39B] focus:outline-none focus:border-[#005733]"
-              />
-            </div>
-
-            {/* Category Pills */}
-            <div className="flex gap-2 overflow-x-auto no-scrollbar pb-1 md:flex-wrap w-full md:w-auto">
-              {CATEGORIES.map((cat) => (
-                <button
-                  key={cat}
-                  onClick={() => setActiveCategory(cat)}
-                  className={`px-3.5 py-2 rounded-xl text-xs font-heading font-semibold transition-all border whitespace-nowrap flex-shrink-0 ${
-                    activeCategory === cat
-                      ? 'bg-[#005733] text-white border-[#005733] shadow-card'
-                      : 'bg-white text-[#4E564F] border-[#E8EAE3] hover:border-[#005733]'
-                  }`}
-                >
-                  {cat}
-                </button>
-              ))}
             </div>
           </div>
         </div>
@@ -308,9 +276,9 @@ const Blog: React.FC = () => {
       </section>
 
       {/* ─── 3. Technical Research & Regulatory Dispatches Grid ────────────────── */}
-      <section id="archive" className="bg-[#F9FAF4] py-16 md:py-20 border-b border-[#E8EAE3]">
+      <section id="archive" className="bg-[#F9FAF4] py-16 md:py-20 border-b border-[#E8EAE3] scroll-mt-24">
         <div className="max-w-[1248px] mx-auto px-6">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
             <div>
               <span className="text-[10px] font-mono font-semibold text-[#005733] uppercase tracking-widest bg-[#E8F5E9] px-2.5 py-0.5 rounded-full block w-fit mb-2">
                 ENGINEERING ARCHIVE
@@ -324,8 +292,58 @@ const Blog: React.FC = () => {
             </div>
           </div>
 
+          {/* Search + Filter Pills Row shifted below Spotlight Briefing */}
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10 pb-6 border-b border-[#E8EAE3]">
+            {/* Search Input */}
+            <div className="relative flex-1 max-w-md w-full">
+              <Search size={14} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-[#6E776F]" />
+              <input
+                type="text"
+                placeholder="Search technical articles, DISCOM policies..."
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                className="w-full h-10 pl-9 pr-4 rounded-xl border border-[#E8EAE3] bg-white text-xs font-body text-[#17231D] placeholder:text-[#9BA39B] focus:outline-none focus:border-[#005733]"
+              />
+            </div>
+
+            {/* Category Pills */}
+            <div className="flex gap-2 overflow-x-auto no-scrollbar pb-1 md:flex-wrap w-full md:w-auto">
+              {CATEGORIES.map((cat) => (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => setActiveCategory(cat)}
+                  className={`px-3.5 py-2 rounded-xl text-xs font-heading font-semibold transition-all border whitespace-nowrap flex-shrink-0 ${
+                    activeCategory === cat
+                      ? 'bg-[#005733] text-white border-[#005733] shadow-card'
+                      : 'bg-white text-[#4E564F] border-[#E8EAE3] hover:border-[#005733]'
+                  }`}
+                >
+                  {cat}
+                </button>
+              ))}
+            </div>
+          </div>
+
           {/* 3-Column Articles Grid */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {filtered.length === 0 ? (
+            <div className="rounded-3xl bg-white border border-[#E8EAE3] p-12 text-center shadow-card flex flex-col items-center gap-4">
+              <p className="font-heading font-bold text-lg text-[#17231D]">
+                No articles matched your filter criteria
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  setSearchQuery('');
+                  setActiveCategory('All Articles (11)');
+                }}
+                className="px-5 py-2.5 rounded-xl bg-[#005733] text-white text-xs font-heading font-semibold hover:bg-[#004729] transition-colors"
+              >
+                Reset Search &amp; Filters
+              </button>
+            </div>
+          ) : (
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {filtered.map((article) => (
               <article
                 key={article.title}
@@ -374,7 +392,8 @@ const Blog: React.FC = () => {
                 </div>
               </article>
             ))}
-          </div>
+            </div>
+          )}
         </div>
       </section>
 
