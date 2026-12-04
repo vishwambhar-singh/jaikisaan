@@ -16,7 +16,7 @@ interface Hub {
   phoneLabel: string;
   phone: string;
   email?: string;
-  state: 'Rajasthan' | 'Uttar Pradesh' | 'Madhya Pradesh' | 'Telangana' | 'Punjab & Delhi NCR';
+  state: 'Rajasthan' | 'Uttar Pradesh' | 'Madhya Pradesh' | 'Punjab' | 'Telangana' | 'Karnataka' | 'Delhi NCR';
 }
 
 const HUBS: Hub[] = [
@@ -100,11 +100,21 @@ const HUBS: Hub[] = [
   {
     badge: 'South India Hub',
     name: 'Hyderabad Office',
-    division: 'Industrial Rooftop & Green Hydrogen',
+    division: 'Telangana C&I & Green Hydrogen',
     address: 'Floor 3, Oyster Complex, Awfis Oyster Complex, Greenlands Road, Somajiguda, Hyderabad, Telangana – 500016',
-    phoneLabel: 'South India Desk:',
+    phoneLabel: 'Telangana Desk:',
     phone: '+91 7239992778',
     state: 'Telangana',
+  },
+  {
+    badge: 'Karnataka Regional Hub',
+    badgeStyle: 'bg-[#E8F5E9] text-[#005733]',
+    name: 'Bengaluru Office',
+    division: 'Karnataka C&I, Tech Parks & EV Microgrids',
+    address: 'HSR Layout Sector 2, 27th Main Road & Peenya Industrial Tech Corridor, Bengaluru, Karnataka – 560102',
+    phoneLabel: 'Karnataka Desk:',
+    phone: '+91 7239992778',
+    state: 'Karnataka',
   },
   {
     badge: 'North Agri-Grid Hub',
@@ -113,16 +123,17 @@ const HUBS: Hub[] = [
     address: 'Vrindavan Garden, Fateh Garh Churiya Road, Lane No. 2, Amritsar, Punjab',
     phoneLabel: 'Punjab Helpdesk:',
     phone: '+91 7239992778',
-    state: 'Punjab & Delhi NCR',
+    state: 'Punjab',
   },
   {
     badge: 'Capital Corridor Hub',
-    name: 'Surajmal Vihar - Delhi',
-    division: 'NCR Rooftop & Corporate Projects',
-    address: 'SF-25, 2nd Floor, Cross River Mall, Surajmal Vihar, Delhi – 110032',
-    phoneLabel: 'Delhi Liaison:',
+    badgeStyle: 'bg-[#E8F5E9] text-[#005733]',
+    name: 'Surajmal Vihar · Delhi Office',
+    division: 'Delhi NCR Rooftop & Corporate Projects',
+    address: 'SF-25, 2nd Floor, Cross River Mall, Surajmal Vihar, East Delhi, Delhi – 110032',
+    phoneLabel: 'Delhi NCR Desk:',
     phone: '+91 81309 60888',
-    state: 'Punjab & Delhi NCR',
+    state: 'Delhi NCR',
   },
   {
     badge: 'Associate Location',
@@ -154,16 +165,18 @@ const HUBS: Hub[] = [
 ];
 
 const FILTER_TABS = [
-  'All Hubs (14 Displayed)',
+  'All Hubs (15 Displayed)',
   'Rajasthan',
   'Uttar Pradesh',
   'Madhya Pradesh',
+  'Punjab',
   'Telangana',
-  'Punjab & Delhi NCR',
+  'Karnataka',
+  'Delhi NCR',
 ];
 
 const Contact: React.FC = () => {
-  const [activeFilter, setActiveFilter] = useState('All Hubs (14 Displayed)');
+  const [activeFilter, setActiveFilter] = useState('All Hubs (15 Displayed)');
   const [submitting, setSubmitting] = useState(false);
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
@@ -223,8 +236,8 @@ const Contact: React.FC = () => {
                 Get in Touch with<br />
                 <span className="text-[#C5F176]">Jai Kisaan Solar</span>
               </h1>
-              <p className="font-body text-sm md:text-base text-[#A3B3AA] mt-4 leading-relaxed max-w-xl">
-                Take the leap to sovereign clean energy. From decentralized farming microgrids to multi-megawatt commercial cold chains, our engineering teams across 14 regional hubs are ready to assist you.
+              <p className="font-body text-sm md:text-base text-[#A3B3AA] mt-4 leading-relaxed max-w-xl text-justify">
+                Take the leap to sovereign clean energy. From decentralized farming microgrids to multi-megawatt commercial cold chains, our engineering teams across 15 regional hubs spanning Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR are ready to assist you.
               </p>
             </div>
 
@@ -342,10 +355,11 @@ const Contact: React.FC = () => {
                         <option value="Lucknow">Lucknow (Central UP HQ)</option>
                         <option value="Kanpur">Kanpur (Industrial Belt)</option>
                         <option value="Agra">Agra (Braj Command)</option>
-                        <option value="Indore">Indore (Central India)</option>
-                        <option value="Hyderabad">Hyderabad (South India)</option>
+                        <option value="Indore">Indore (Madhya Pradesh)</option>
+                        <option value="Hyderabad">Hyderabad (Telangana Hub)</option>
+                        <option value="Bengaluru">Bengaluru (Karnataka Hub)</option>
                         <option value="Amritsar">Amritsar (Punjab Agri)</option>
-                        <option value="Delhi">Surajmal Vihar (Delhi NCR)</option>
+                        <option value="Delhi NCR">Surajmal Vihar (Delhi NCR Office)</option>
                       </select>
                     </div>
                   </div>
@@ -541,10 +555,10 @@ const Contact: React.FC = () => {
                 </span>
               </div>
               <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-[#17231D] tracking-tight">
-                Visit Us Across 14 Operational Hubs &amp; Regional Offices
+                Visit Us Across 15 Operational Hubs &amp; Regional Offices
               </h2>
-              <p className="font-body text-xs sm:text-sm text-[#4E564F] mt-2 max-w-2xl leading-relaxed">
-                Fully staffed project command centres, customer liaison lounges, and EPC logistics depots across sovereign states.
+              <p className="font-body text-xs sm:text-sm text-[#4E564F] mt-2 max-w-2xl leading-relaxed text-justify">
+                Fully staffed project command centres, customer liaison lounges, and EPC logistics depots across Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR.
               </p>
             </div>
           </div>
@@ -587,7 +601,7 @@ const Contact: React.FC = () => {
                   <div className="text-xs font-body text-[#005733] font-semibold mt-0.5">
                     {hub.division}
                   </div>
-                  <p className="text-xs font-body text-[#4E564F] mt-3 leading-relaxed">
+                  <p className="text-xs font-body text-[#4E564F] mt-3 leading-relaxed text-justify">
                     {hub.address}
                   </p>
                 </div>
@@ -683,7 +697,7 @@ const Contact: React.FC = () => {
                   <div className="text-[#C5F176] font-bold">UP/MVVNL</div>
                 </div>
                 <div className="relative z-10 px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-[#1E2D26] border border-white/15 text-[9px] sm:text-[10px] font-mono text-center">
-                  <div className="text-[#A3B3AA]">Hyderabad / TSD</div>
+                  <div className="text-[#A3B3AA]">Hyd / Blr / Delhi</div>
                 </div>
               </div>
 
@@ -698,7 +712,7 @@ const Contact: React.FC = () => {
               <h3 className="font-heading font-bold text-xl text-white">
                 Direct Field Mobilization
               </h3>
-              <p className="font-body text-xs text-[#A3B3AA] leading-relaxed">
+              <p className="font-body text-xs text-[#A3B3AA] leading-relaxed text-justify">
                 Every regional office is linked with mobile telemetry vans equipped with irradiance analyzers, IV-curve tracers, and thermal drone audit kits.
               </p>
 

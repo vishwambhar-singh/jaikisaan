@@ -24,7 +24,7 @@ const Footer: React.FC = () => {
                 </span>
               </div>
             </Link>
-            <p className="font-body text-sm text-[#A3B3AA] leading-relaxed max-w-sm">
+            <p className="font-body text-sm text-[#A3B3AA] leading-relaxed max-w-sm text-justify">
               Architecting next-generation clean energy, turnkey EPC, and high-efficiency utility infrastructure across residential, commercial, industrial, and agricultural domains nationwide.
             </p>
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#1A2921] border border-[#2B4234] text-[11px] font-mono text-brand-lime w-fit">
@@ -97,8 +97,8 @@ const Footer: React.FC = () => {
                   <a href="tel:+917239999277" className="hover:text-brand-lime text-white">+91 7239999277</a>
                 </div>
               </div>
-              <div className="text-[11px] text-[#7C8F83] pt-1 border-t border-[#23352B]">
-                <span className="text-white font-medium">Operational Offices:</span> Jaipur, Begun, Nawalgarh, Lucknow, Agra, Kanpur, Indore, Hyderabad, Amritsar, Delhi NCR, Udaipurwati
+              <div className="text-[11px] text-[#7C8F83] pt-1 border-t border-[#23352B] text-justify">
+                <span className="text-white font-medium">Operational Offices:</span> Jaipur, Begun, Nawalgarh, Udaipurwati, Lucknow, Agra, Kanpur, Indore, Hyderabad (Telangana), Bengaluru (Karnataka), Amritsar &amp; Delhi NCR
               </div>
             </div>
           </div>

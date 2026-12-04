@@ -254,7 +254,7 @@ const GreenBondsSection: React.FC = () => {
           <h2 className="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-[#1A1C19] mt-2 leading-tight">
             A Practical Guide to Understanding, Investing &amp; Evaluating Green Bonds
           </h2>
-          <p className="font-body text-sm sm:text-base text-[#3F4942] mt-3 leading-relaxed">
+          <p className="font-body text-sm sm:text-base text-[#3F4942] mt-3 leading-relaxed text-justify">
             Green bonds help channel capital towards projects designed to deliver environmental benefits, while offering investors a debt-investment opportunity.
           </p>
         </div>
@@ -266,10 +266,10 @@ const GreenBondsSection: React.FC = () => {
               <span className="text-[11px] font-mono font-bold text-[#4B6D00] uppercase tracking-widest">
                 WHAT IS A GREEN BOND?
               </span>
-              <p className="font-body text-sm sm:text-base text-[#1A1C19] leading-relaxed">
+              <p className="font-body text-sm sm:text-base text-[#1A1C19] leading-relaxed text-justify">
                 A green bond is a type of debt instrument issued by a government, company, bank or other eligible organisation to raise money for projects that are intended to provide environmental benefits. The money raised is committed to eligible green projects, such as renewable energy, clean transportation, energy efficiency, sustainable water management and pollution prevention.
               </p>
-              <p className="font-body text-xs sm:text-sm text-[#3F4942] leading-relaxed">
+              <p className="font-body text-xs sm:text-sm text-[#3F4942] leading-relaxed text-justify">
                 <strong>In simple terms:</strong> an investor lends money to the bond issuer. The issuer agrees to pay interest, if applicable, and repay the principal according to the bond’s terms. The funds raised are earmarked for eligible green purposes.
               </p>
             </div>
@@ -279,7 +279,7 @@ const GreenBondsSection: React.FC = () => {
                 <AlertTriangle size={14} />
                 KEY PRINCIPLE
               </div>
-              <p className="font-body text-xs sm:text-sm text-[#C8D9CF] leading-relaxed">
+              <p className="font-body text-xs sm:text-sm text-[#C8D9CF] leading-relaxed text-justify">
                 Green bonds are still bonds: their financial terms and risks depend on the issuer, structure and offering documents. The word &ldquo;green&rdquo; does not by itself mean that an investment is risk-free, government-guaranteed or more profitable.
               </p>
             </div>
@@ -327,7 +327,7 @@ const GreenBondsSection: React.FC = () => {
                       <Icon size={20} />
                     </div>
                     <h4 className="font-heading font-bold text-base text-[#1A1C19]">{area}</h4>
-                    <p className="font-body text-xs sm:text-sm text-[#3F4942] leading-relaxed">{examples}</p>
+                    <p className="font-body text-xs sm:text-sm text-[#3F4942] leading-relaxed text-justify">{examples}</p>
                   </div>
                 ))}
               </div>
@@ -339,7 +339,7 @@ const GreenBondsSection: React.FC = () => {
                 <h3 className="font-heading font-bold text-xl text-[#1A1C19]">
                   2. How do Green Bonds work?
                 </h3>
-                <p className="font-body text-xs sm:text-sm text-[#3F4942] mt-1.5 leading-relaxed">
+                <p className="font-body text-xs sm:text-sm text-[#3F4942] mt-1.5 leading-relaxed text-justify">
                   The issuer raises funds from investors and commits to use the proceeds for specified eligible green projects. Depending on the bond, investors may receive periodic interest payments or a return structured in another way. At maturity, the issuer repays principal in accordance with the terms.
                 </p>
               </div>
@@ -352,7 +352,7 @@ const GreenBondsSection: React.FC = () => {
                   >
                     <span className="text-xs font-mono font-bold text-brand-forest">STEP {item.step}</span>
                     <h4 className="font-heading font-bold text-sm text-[#1A1C19]">{item.title}</h4>
-                    <p className="font-body text-xs text-[#3F4942] leading-relaxed">{item.desc}</p>
+                    <p className="font-body text-xs text-[#3F4942] leading-relaxed text-justify">{item.desc}</p>
                   </div>
                 ))}
               </div>
@@ -371,7 +371,7 @@ const GreenBondsSection: React.FC = () => {
                   >
                     <CheckCircle size={16} className="text-brand-lime" />
                     <h4 className="font-heading font-bold text-sm text-white leading-snug">{b.title}</h4>
-                    <p className="font-body text-xs text-[#A3B3AA] leading-relaxed">{b.desc}</p>
+                    <p className="font-body text-xs text-[#A3B3AA] leading-relaxed text-justify">{b.desc}</p>
                   </div>
                 ))}
               </div>
@@ -388,7 +388,7 @@ const GreenBondsSection: React.FC = () => {
                 <h3 className="font-heading font-bold text-xl text-[#1A1C19]">
                   3. How can an investor invest in Green Bonds?
                 </h3>
-                <p className="font-body text-xs sm:text-sm text-[#3F4942] mt-1.5 leading-relaxed">
+                <p className="font-body text-xs sm:text-sm text-[#3F4942] mt-1.5 leading-relaxed text-justify">
                   The routes available depend on the specific bond, investor eligibility, issue size and applicable regulations. In India, investors may encounter the following channels:
                 </p>
               </div>
@@ -402,7 +402,7 @@ const GreenBondsSection: React.FC = () => {
                       <Landmark size={16} className="text-brand-forest flex-shrink-0" />
                       <h4 className="font-heading font-bold text-base text-[#1A1C19]">{ch.title}</h4>
                     </div>
-                    <p className="font-body text-xs sm:text-sm text-[#3F4942] leading-relaxed">{ch.desc}</p>
+                    <p className="font-body text-xs sm:text-sm text-[#3F4942] leading-relaxed text-justify">{ch.desc}</p>
                   </div>
                 ))}
               </div>
@@ -450,7 +450,7 @@ const GreenBondsSection: React.FC = () => {
                 <h3 className="font-heading font-bold text-xl text-[#1A1C19]">
                   7. How to move forward
                 </h3>
-                <p className="font-body text-xs sm:text-sm text-[#3F4942] mt-1.5">
+                <p className="font-body text-xs sm:text-sm text-[#3F4942] mt-1.5 text-justify">
                   A sensible approach is to start with learning and due diligence rather than choosing a bond solely because it carries a green label.
                 </p>
               </div>
@@ -459,7 +459,7 @@ const GreenBondsSection: React.FC = () => {
                   <div key={s.step} className="p-5 rounded-2xl bg-white border border-[#E8EAE3] shadow-card flex flex-col gap-1.5">
                     <span className="text-[11px] font-mono font-bold text-[#4B6D00] uppercase">{s.step}</span>
                     <h4 className="font-heading font-bold text-sm text-[#1A1C19]">{s.title}</h4>
-                    <p className="font-body text-xs text-[#3F4942] leading-relaxed">{s.desc}</p>
+                    <p className="font-body text-xs text-[#3F4942] leading-relaxed text-justify">{s.desc}</p>
                   </div>
                 ))}
               </div>
@@ -476,7 +476,7 @@ const GreenBondsSection: React.FC = () => {
                 <h3 className="font-heading font-bold text-xl text-[#1A1C19]">
                   5. Risks and important considerations
                 </h3>
-                <p className="font-body text-xs sm:text-sm text-[#3F4942] mt-1.5">
+                <p className="font-body text-xs sm:text-sm text-[#3F4942] mt-1.5 text-justify">
                   Green bonds carry risks similar to other bonds. Investors should understand these before committing money:
                 </p>
               </div>
@@ -487,14 +487,14 @@ const GreenBondsSection: React.FC = () => {
                     className="p-6 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3] flex flex-col gap-2"
                   >
                     <h4 className="font-heading font-bold text-base text-[#1A1C19]">{r.title}</h4>
-                    <p className="font-body text-xs sm:text-sm text-[#3F4942] leading-relaxed">{r.desc}</p>
+                    <p className="font-body text-xs sm:text-sm text-[#3F4942] leading-relaxed text-justify">{r.desc}</p>
                   </div>
                 ))}
               </div>
 
               <div className="mt-5 p-5 rounded-2xl bg-[#17231D] text-white border border-[#2B4234] flex items-start gap-3">
                 <AlertTriangle size={18} className="text-brand-lime flex-shrink-0 mt-0.5" />
-                <p className="font-body text-xs sm:text-sm text-[#C8D9CF] leading-relaxed">
+                <p className="font-body text-xs sm:text-sm text-[#C8D9CF] leading-relaxed text-justify">
                   <strong className="text-brand-lime">Important:</strong> Green bonds are not automatically risk-free, tax-free, government-backed or eligible for any special tax benefit. These features, if any, must be confirmed from the specific issue documents and applicable law.
                 </p>
               </div>
@@ -534,7 +534,7 @@ const GreenBondsSection: React.FC = () => {
                   </tbody>
                 </table>
               </div>
-              <p className="mt-3 text-xs font-body text-[#3F4942]">
+              <p className="mt-3 text-xs font-body text-[#3F4942] text-justify">
                 The main distinction is the intended use and tracking of proceeds. A green bond is not necessarily financially safer or higher-yielding than a conventional bond from the same issuer.
               </p>
             </div>
@@ -568,7 +568,7 @@ const GreenBondsSection: React.FC = () => {
                       )}
                     </button>
                     {isOpen && (
-                      <div className="px-5 pb-5 font-body text-xs sm:text-sm text-[#3F4942] leading-relaxed border-t border-[#E8EAE3]/70 pt-3 bg-white">
+                      <div className="px-5 pb-5 font-body text-xs sm:text-sm text-[#3F4942] leading-relaxed border-t border-[#E8EAE3]/70 pt-3 bg-white text-justify">
                         {item.a}
                       </div>
                     )}
@@ -584,10 +584,10 @@ const GreenBondsSection: React.FC = () => {
               <h4 className="font-heading font-extrabold text-2xl text-white leading-snug">
                 Balancing financial suitability &amp; credible environmental reporting.
               </h4>
-              <p className="font-body text-sm text-[#C8D9CF] leading-relaxed">
+              <p className="font-body text-sm text-[#C8D9CF] leading-relaxed text-justify">
                 Green bonds connect the debt capital market with environmental objectives. For investors, they can offer a way to participate in financing projects intended to support a more sustainable economy.
               </p>
-              <p className="font-body text-xs text-[#A3B3AA] leading-relaxed">
+              <p className="font-body text-xs text-[#A3B3AA] leading-relaxed text-justify">
                 The right investment decision should balance financial suitability, issuer quality, clear disclosures and credible environmental reporting.
               </p>
             </div>
@@ -595,7 +595,7 @@ const GreenBondsSection: React.FC = () => {
         )}
 
         {/* Always-Visible Disclaimer Footer */}
-        <div className="mt-10 p-5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3] text-[11px] sm:text-xs font-body text-[#4E564F] leading-relaxed">
+        <div className="mt-10 p-5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3] text-[11px] sm:text-xs font-body text-[#4E564F] leading-relaxed text-justify">
           <strong className="text-[#1A1C19] font-heading">Disclaimer:</strong> This guide is for general educational and informational purposes only. It is not investment, legal, tax or financial advice, and it is not an offer or solicitation to buy or sell any security. Availability, eligibility, regulations and tax treatment may change. Before investing, read the latest issue documents and consult a SEBI-registered investment adviser or other appropriately qualified professional.
         </div>
       </div>

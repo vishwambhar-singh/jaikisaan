@@ -24,7 +24,7 @@ const ARTICLES: Article[] = [
     title: 'How Much Can You Save With Solar Panels in Mohali Homes & Businesses?',
     excerpt: 'A comprehensive guide to evaluating residential and business solar savings, net-metering structures, and payback timelines for homes and offices.',
     category: 'Residential & Rooftop',
-    image: '/assets/images/8cf9afdfdade266942ddb840b554b0834187be15.jpg',
+    image: '/assets/images/041b0b41d4ba4d7cdb31074d9ef7d96101bca018.jpg',
   },
   {
     tag: 'C&I SOLAR',
@@ -78,7 +78,7 @@ const ARTICLES: Article[] = [
     title: 'Do Solar Panels Work on Cloudy Days or at Night?',
     excerpt: 'Exploring diffuse solar irradiance physics, micro-inverter low-light harvest, and lithium iron phosphate (LFP) battery energy storage for non-stop facility operation.',
     category: 'O&M & Tech Guide',
-    image: '/assets/images/d051cf5fc13615be3fba2903ec3803486f48d58e.jpg',
+    image: '/assets/images/2ba5b37e0810ec974b5748d0f289e3af76708d08.jpg',
   },
   {
     tag: 'SUBSIDY & POLICY',
@@ -96,7 +96,7 @@ const ARTICLES: Article[] = [
     title: 'Maintenance Tips After Solar Panel Installation',
     excerpt: 'Key thermal drone audit protocols and automated string monitoring strategies to protect PV cell lifecycle in semi-arid zones across North and West India.',
     category: 'O&M & Tech Guide',
-    image: '/assets/images/4bb4436fda7c0f69c46e53acc7f3be717b2b1624.jpg',
+    image: '/assets/images/f439653e2658caf4155cc9059936c76b64dfc801.jpg',
   },
   {
     tag: 'C&I DECARBONIZATION',
@@ -105,7 +105,7 @@ const ARTICLES: Article[] = [
     title: 'Solar Panel Installation in Factories: Save Electricity,...',
     excerpt: 'Mitigating midday peak demand charges and tapping 40% Section 32 IT depreciation for commercial manufacturing plants in industrial corridors.',
     category: 'Commercial & Industrial',
-    image: '/assets/images/aa80d82cedafbd1508c328b9e5f2754a3eb14919.jpg',
+    image: '/assets/images/0019f8090728c6f432e84cd7cf886ecf866928b6.jpg',
   },
   {
     tag: 'REGIONAL ECONOMICS',
@@ -114,7 +114,7 @@ const ARTICLES: Article[] = [
     title: 'How Much Can You Save With Solar Panels in Mohali Homes',
     excerpt: 'PSPCL tariff escalation analysis, payback modeling, and sovereign energy economics for Mohali and Punjab residential clusters.',
     category: 'Residential & Rooftop',
-    image: '/assets/images/eab97aa25e778902c8e5697219ec4b273879eb75.jpg',
+    image: '/assets/images/4b32d6572f27140e9aa913f6fb658bc5ccec5938.jpg',
   },
 ];
 
@@ -175,7 +175,7 @@ const Blog: React.FC = () => {
                 Clean Energy Intelligence &amp;<br />
                 Solar Engineering Insights
               </h1>
-              <p className="font-body text-xs sm:text-sm text-[#4E564F] mt-3 max-w-2xl leading-relaxed">
+              <p className="font-body text-xs sm:text-sm text-[#4E564F] mt-3 max-w-2xl leading-relaxed text-justify">
                 In-depth engineering analyses, PM Surya Ghar regulatory roadmaps, C&amp;I financial models, and operational maintenance playbooks curated by SunScope Group energy architects.
               </p>
             </div>
@@ -237,8 +237,8 @@ const Blog: React.FC = () => {
                     Solar Plants: A Game-Changer for Both Residential and Industrial Energy Needs
                   </h2>
 
-                  <p className="font-body text-xs sm:text-sm text-[#4E564F] mt-3 leading-relaxed">
-                    In an era where sustainability is not just an option but a necessity, innovations in renewable energy are transforming the way we live and power industries across Rajasthan and Western India.
+                  <p className="font-body text-xs sm:text-sm text-[#4E564F] mt-3 leading-relaxed text-justify">
+                    In an era where sustainability is not just an option but a necessity, innovations in renewable energy are transforming the way we live and power industries across Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR.
                   </p>
 
                   <div className="grid grid-cols-2 gap-4 py-4 sm:py-5 mt-4 border-t border-b border-[#E8EAE3]">
@@ -368,7 +368,7 @@ const Blog: React.FC = () => {
                     <h3 className="font-heading font-bold text-base text-[#17231D] leading-snug group-hover:text-[#005733] transition-colors">
                       {article.title}
                     </h3>
-                    <p className="font-body text-xs text-[#4E564F] mt-2.5 leading-relaxed line-clamp-3">
+                    <p className="font-body text-xs text-[#4E564F] mt-2.5 leading-relaxed line-clamp-3 text-justify">
                       {article.excerpt}
                     </p>
                   </div>
@@ -412,7 +412,7 @@ const Blog: React.FC = () => {
                 <h3 className="font-heading font-extrabold text-2xl sm:text-3xl text-white tracking-tight">
                   Subscribe to SunScope Solar Engineering Intelligence
                 </h3>
-                <p className="font-body text-xs sm:text-sm text-[#A3B3AA] leading-relaxed max-w-xl">
+                <p className="font-body text-xs sm:text-sm text-[#A3B3AA] leading-relaxed max-w-xl text-justify">
                   Join 14,000+ facility heads, agricultural producers, and residential solar pioneers receiving weekly DISCOM policy briefings, tariff updates, and technical guides.
                 </p>
               </div>

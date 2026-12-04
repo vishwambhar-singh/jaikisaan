@@ -80,7 +80,7 @@ const WHY_CHOOSE_JKS = [
   {
     icon: Award,
     title: 'Proven Execution (917+ Booked)',
-    desc: '819+ projects delivered and 917+ booked across Rajasthan, Uttar Pradesh, Madhya Pradesh, and Punjab, with 80+ projects under active construction.',
+    desc: '819+ projects delivered and 917+ booked across Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR, with 80+ projects under active construction.',
   },
   {
     icon: Cpu,
@@ -210,8 +210,8 @@ const About: React.FC = () => {
                 <span className="text-brand-forest">Green Hydrogen Future</span>
               </h1>
 
-              <p className="font-body text-base md:text-lg text-[#3F4942] leading-relaxed max-w-xl">
-                Founded with a resolute commitment to energy sovereignty, JaiKisaan Solar engineers institutional-grade clean energy infrastructure for North India&apos;s agricultural, commercial cold storage, and heavy industrial backbone.
+              <p className="font-body text-base md:text-lg text-[#3F4942] leading-relaxed max-w-xl text-justify">
+                Founded with a resolute commitment to energy sovereignty, JaiKisaan Solar engineers institutional-grade clean energy infrastructure across North, Central, and South India&apos;s agricultural, commercial cold storage, and heavy industrial backbone.
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 pt-2">
@@ -250,7 +250,7 @@ const About: React.FC = () => {
                     819+ Delivered · 21+ MWp Commissioned
                   </div>
                   <div className="text-xs font-mono text-gray-200 mt-1">
-                    Serving Rajasthan, Uttar Pradesh, Madhya Pradesh &amp; Punjab
+                    Serving RJ, UP, MP, Punjab, Telangana, Karnataka &amp; Delhi NCR
                   </div>
                 </div>
               </div>
@@ -270,8 +270,8 @@ const About: React.FC = () => {
               <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-[#1A1C19] leading-tight">
                 Engineering Renewable Sovereignty for India&apos;s Future
               </h2>
-              <p className="font-body text-base text-[#3F4942] leading-relaxed">
-                Established in 2022 and headquartered in Jaipur, Jai Kisaan Solar is a technology-enabled solar EPC company within the SunScope Group, focused on accelerating rooftop solar adoption across residential, agricultural, commercial, institutional, and utility sectors. Operating across Rajasthan, Uttar Pradesh, Madhya Pradesh, and Punjab, we bridge the gap between fragmented local installers and large utility EPCs with standardised digital execution.
+              <p className="font-body text-base text-[#3F4942] leading-relaxed text-justify">
+                Established in 2022 and headquartered in Jaipur, Jai Kisaan Solar is a technology-enabled solar EPC company within the SunScope Group, focused on accelerating rooftop solar adoption across residential, agricultural, commercial, institutional, and utility sectors. Operating across Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR, we bridge the gap between fragmented local installers and large utility EPCs with standardised digital execution.
               </p>
               <div className="flex flex-col gap-3 pt-2">
                 {[
@@ -307,9 +307,9 @@ const About: React.FC = () => {
                 <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">3.4+ MWp under execution</p>
               </div>
               <div className="p-4 sm:p-6 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">4 States</div>
-                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Core States Served</div>
-                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">Rajasthan, UP, MP &amp; Punjab</p>
+                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">7 States</div>
+                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Core Regions Served</div>
+                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">RJ, UP, MP, PB, Telangana, Karnataka &amp; Delhi NCR</p>
               </div>
             </div>
           </div>
@@ -354,7 +354,7 @@ const About: React.FC = () => {
                   <h3 className={`font-heading font-bold text-base leading-snug ${phase.isDark ? 'text-white' : 'text-[#1A1C19]'}`}>
                     {phase.title}
                   </h3>
-                  <p className={`font-body text-xs mt-3 leading-relaxed ${phase.isDark ? 'text-[#A3B3AA]' : 'text-[#3F4942]'}`}>
+                  <p className={`font-body text-xs mt-3 leading-relaxed text-justify ${phase.isDark ? 'text-[#A3B3AA]' : 'text-[#3F4942]'}`}>
                     {phase.desc}
                   </p>
                 </div>
@@ -392,7 +392,7 @@ const About: React.FC = () => {
                 <h3 className="font-heading font-extrabold text-2xl text-[#1A1C19] mt-2">
                   Accessible, Reliable &amp; Sustainable Clean Energy
                 </h3>
-                <p className="font-body text-base text-[#3F4942] leading-relaxed mt-4">
+                <p className="font-body text-base text-[#3F4942] leading-relaxed mt-4 text-justify">
                   Our mission is to empower individuals and communities by providing accessible, reliable, and sustainable green energy solutions right at their doorstep — reducing carbon footprints and fostering energy sovereignty.
                 </p>
               </div>
@@ -408,7 +408,7 @@ const About: React.FC = () => {
                 <h3 className="font-heading font-extrabold text-2xl text-white mt-2">
                   Vertically Integrated EPC Excellence
                 </h3>
-                <p className="font-body text-base text-[#A3B3AA] leading-relaxed mt-4">
+                <p className="font-body text-base text-[#A3B3AA] leading-relaxed mt-4 text-justify">
                   To establish ourselves as a vertically integrated EPC company renowned for delivering exceptional quality and excellence across all facets of our operations — from rooftop solar to utility plants and green hydrogen.
                 </p>
               </div>
@@ -420,7 +420,7 @@ const About: React.FC = () => {
             {[
               { label: 'Tier-1 BOS Hardware', sub: 'Waaree / Adani Bifacial' },
               { label: 'Bankable Financial Engineering', sub: 'Sec 32 40% Tax Alpha' },
-              { label: '48-Hour Rapid Regional O&M', sub: '13 Mobile Field Hubs' },
+              { label: '48-Hour Rapid Regional O&M', sub: '15 Mobile Field Hubs' },
               { label: 'Sovereign Grid Security', sub: 'CEA Anti-Islanding Standards' },
             ].map((p) => (
               <div key={p.label} className="p-4 rounded-xl bg-[#F3F4EE] border border-[#E8EAE3] text-center">
@@ -457,7 +457,7 @@ const About: React.FC = () => {
                   <Icon size={22} className="text-brand-forest" />
                 </div>
                 <h3 className="font-heading font-bold text-lg text-[#1A1C19]">{title}</h3>
-                <p className="font-body text-sm text-[#3F4942] leading-relaxed">{desc}</p>
+                <p className="font-body text-sm text-[#3F4942] leading-relaxed text-justify">{desc}</p>
               </div>
             ))}
             {/* 6th Card: Research Facility Preview */}
@@ -465,7 +465,7 @@ const About: React.FC = () => {
               <div>
                 <span className="text-xs font-mono text-brand-lime font-bold uppercase">18 Ha Pilot Plant</span>
                 <h3 className="font-heading font-bold text-lg text-white mt-2">Agri-PV &amp; Hydrogen Facility</h3>
-                <p className="font-body text-xs text-[#A3B3AA] mt-2 leading-relaxed">
+                <p className="font-body text-xs text-[#A3B3AA] mt-2 leading-relaxed text-justify">
                   1,200 kg/day H₂ production with 35,000 bifacial panels co-located with climate-controlled greenhouses in Western Rajasthan.
                 </p>
               </div>
@@ -502,7 +502,7 @@ const About: React.FC = () => {
                   <Icon size={22} className="text-brand-forest" />
                 </div>
                 <h3 className="font-heading font-bold text-lg text-[#1A1C19]">{title}</h3>
-                <p className="font-body text-sm text-[#3F4942] leading-relaxed">{desc}</p>
+                <p className="font-body text-sm text-[#3F4942] leading-relaxed text-justify">{desc}</p>
               </div>
             ))}
           </div>
@@ -535,7 +535,7 @@ const About: React.FC = () => {
                 <h2 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#1A1C19] leading-tight">
                   &ldquo;We believe in the power of innovation, sustainability, and collaboration to create a brighter future.&rdquo;
                 </h2>
-                <div className="flex flex-col gap-3.5 text-sm md:text-base font-body text-[#3F4942] leading-relaxed">
+                <div className="flex flex-col gap-3.5 text-sm md:text-base font-body text-[#3F4942] leading-relaxed text-justify">
                   <p>
                     At SunScope Group of Companies, our journey has been driven by a simple yet powerful vision—to bring clean energy, advanced technology, and financial empowerment to businesses and communities worldwide.
                   </p>
@@ -598,7 +598,7 @@ const About: React.FC = () => {
               Leadership &amp; State Heads Across Key Markets
             </h2>
             <p className="font-body text-base text-[#3F4942] mt-3">
-              Our experienced state heads lead regional operations across Jaipur, Lucknow, and Bhopal, ensuring localized expertise and strong execution.
+              Our experienced state heads and regional teams lead operations across Jaipur, Lucknow, Bhopal, Hyderabad, Bengaluru, and Delhi NCR, ensuring localized expertise and strong execution.
             </p>
           </div>
 
@@ -618,7 +618,7 @@ const About: React.FC = () => {
                 <div className="p-6 flex flex-col gap-2 flex-1">
                   <h3 className="font-heading font-bold text-base text-[#1A1C19]">{leader.name}</h3>
                   <div className="text-xs font-mono font-semibold text-brand-forest uppercase tracking-wider">{leader.role}</div>
-                  <p className="font-body text-xs text-[#3F4942] leading-relaxed mt-1 flex-1">{leader.bio}</p>
+                  <p className="font-body text-xs text-[#3F4942] leading-relaxed mt-1 flex-1 text-justify">{leader.bio}</p>
                 </div>
               </div>
             ))}
@@ -787,7 +787,7 @@ const About: React.FC = () => {
                 <h2 className="font-heading font-extrabold text-2xl sm:text-3xl md:text-4xl text-white leading-tight">
                   Ready to Transform Your Energy Infrastructure?
                 </h2>
-                <p className="font-body text-sm md:text-base text-[#A3B3AA] leading-relaxed max-w-2xl">
+                <p className="font-body text-sm md:text-base text-[#A3B3AA] leading-relaxed max-w-2xl text-justify">
                   Speak directly with our senior solar engineers. Get custom aerial yield simulations, net-metering ROI audits, and full subsidy assistance within 24 hours.
                 </p>
                 <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 pt-3 text-xs font-mono text-[#A3B3AA]">

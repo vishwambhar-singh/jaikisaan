@@ -132,7 +132,7 @@ const HeroSection: React.FC = () => {
             </h1>
 
             {/* Subhead from Jaikisaanfinal.txt */}
-            <p className="font-body text-sm sm:text-base md:text-lg text-[#C8D9CF] leading-relaxed max-w-xl">
+            <p className="font-body text-sm sm:text-base md:text-lg text-[#C8D9CF] leading-relaxed max-w-xl text-justify">
               Jai Kisaan Solar provides rooftop solar, engineering and renewable-energy solutions for homes, businesses and larger infrastructure. Explore your options, calculate potential savings and speak to our team.
             </p>
 
@@ -236,7 +236,7 @@ const HeroSection: React.FC = () => {
                   Est. 2022
                 </div>
                 <div className="text-[9px] sm:text-[11px] font-mono text-[#A3B3AA] uppercase mt-0.5 leading-tight">
-                  Jaipur HQ · 4 States
+                  Jaipur HQ · 7 States
                 </div>
               </div>
             </div>
@@ -271,7 +271,7 @@ const HeroSection: React.FC = () => {
                 <h3 className="font-heading font-extrabold text-xl sm:text-2xl text-white leading-tight">
                   {slide.title}
                 </h3>
-                <p className="font-body text-xs sm:text-sm text-[#C8D9CF] leading-relaxed">
+                <p className="font-body text-xs sm:text-sm text-[#C8D9CF] leading-relaxed text-justify">
                   {slide.desc}
                 </p>
 
@@ -439,15 +439,15 @@ const AboutSection: React.FC = () => (
               Not just panels. A partner in progress.
             </h2>
           </div>
-          <p className="font-body text-base text-[#3F4942] leading-relaxed">
-            Established in 2022 and headquartered in Jaipur, Jai Kisaan Solar is a technology-enabled solar EPC company within the SunScope Group. Operating across Rajasthan, Uttar Pradesh, Madhya Pradesh, and Punjab, we bridge the gap between fragmented local installers and large utility EPCs with standardized execution and transparent digital monitoring.
+          <p className="font-body text-base text-[#3F4942] leading-relaxed text-justify">
+            Established in 2022 and headquartered in Jaipur, Jai Kisaan Solar is a technology-enabled solar EPC company within the SunScope Group. Operating across Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR, we bridge the gap between fragmented local installers and large utility EPCs with standardized execution and transparent digital monitoring.
           </p>
 
           <div className="flex flex-col gap-3.5 pt-2">
             {[
               { title: 'Digital-First Operations', desc: 'End-to-end digital workflows, centralised project tracking, real-time monitoring, and live performance analytics.' },
               { title: 'Execution Excellence', desc: 'Standardised engineering practices, quality assurance framework, centralised procurement, and faster installation cycles.' },
-              { title: 'Scalable Multi-State Distribution', desc: 'Online customer acquisition, Solar Ambassador network, and franchise-led expansion across RJ, UP, MP, and Punjab.' },
+              { title: 'Scalable Multi-State Distribution', desc: 'Online customer acquisition, Solar Ambassador network, and regional hubs across RJ, UP, MP, Punjab, Telangana, Karnataka, and Delhi NCR.' },
               { title: 'SunScope Group Lineage', desc: 'Backed by the engineering capability and operational strength of SunScope Group across residential, commercial, industrial, and PM-KUSUM sectors.' },
             ].map((pillar) => (
               <div key={pillar.title} className="flex items-start gap-3.5 p-3 rounded-xl bg-white border border-[#E8EAE3]">
@@ -456,7 +456,7 @@ const AboutSection: React.FC = () => (
                 </div>
                 <div>
                   <h4 className="font-heading font-semibold text-sm text-[#1A1C19]">{pillar.title}</h4>
-                  <p className="font-body text-xs text-[#3F4942] mt-0.5 leading-relaxed">{pillar.desc}</p>
+                  <p className="font-body text-xs text-[#3F4942] mt-0.5 leading-relaxed text-justify">{pillar.desc}</p>
                 </div>
               </div>
             ))}
@@ -500,7 +500,7 @@ const SOLUTIONS_CARDS = [
     num: '03',
     eyebrow: 'HIGH-VOLTAGE TRANSMISSION & OPEN ACCESS',
     title: 'Utility-Scale Solar EPC',
-    desc: 'Ground-mount megawatt solar power plants engineered for captive open access, group captive wheeling, and high-voltage grid substation evacuation across Rajasthan, UP, and Gujarat. Fully bankable DPR documentation with guaranteed performance ratios.',
+    desc: 'Ground-mount megawatt solar power plants engineered for captive open access, group captive wheeling, and high-voltage grid substation evacuation across Rajasthan, UP, MP, Telangana, Karnataka, and Pan-India corridors. Fully bankable DPR documentation with guaranteed performance ratios.',
     bullets: ['33kV / 132kV Substation Interconnection', 'Group Captive & Third-Party Wheeling', 'Turnkey Land Acquisition & Fencing', 'P50/P90 Generation Modeling & 25-Yr O&M'],
     image: '/assets/images/final_utility.webp',
     tag: 'Project IRR: 21%+',
@@ -511,7 +511,7 @@ const SOLUTIONS_CARDS = [
     title: 'EV Charging & Smart Microgrids',
     desc: 'Bespoke solar canopy architectures integrated with dynamic fast EV chargers, Lithium-Iron-Phosphate (LFP) Battery Energy Storage Systems (BESS), and intelligent peak-shaving controllers for fleet operators, transit corridors, and green logistics hubs.',
     bullets: ['Solar Canopy & Highway Corridor EPC', 'Behind-the-Meter BESS Battery Buffer', 'Peak Demand Charge Mitigation', 'Cloud SCADA Telemetry & Billing Integration'],
-    image: '/assets/images/final_engineer.webp',
+    image: '/assets/images/6ccdbd44a5f0faac8c8df2e0e92602d653ab6e54.jpg',
     tag: 'Uptime: 99.8% Guarantee',
   },
 ];
@@ -566,7 +566,7 @@ const SolutionsSection: React.FC = () => (
                   <h3 className="font-heading font-extrabold text-2xl sm:text-3xl text-[#1A1C19]">
                     {item.title}
                   </h3>
-                  <p className="font-body text-sm md:text-base text-[#3F4942] leading-relaxed">
+                  <p className="font-body text-sm md:text-base text-[#3F4942] leading-relaxed text-justify">
                     {item.desc}
                   </p>
 
@@ -646,7 +646,7 @@ const WhyChooseUsSection: React.FC = () => (
           Built on Trust. Powered by Innovation.
         </h2>
         <p className="font-body text-base text-[#A3B3AA] mt-3">
-          Every component, weld, inverter, and interconnection is engineered to outlast the harshest ambient extremes of North India.
+          Every component, weld, inverter, and interconnection is engineered to outlast the harshest ambient extremes across India.
         </p>
       </div>
 
@@ -660,7 +660,7 @@ const WhyChooseUsSection: React.FC = () => (
               0{idx + 1}
             </div>
             <h3 className="font-heading font-bold text-lg text-white">{card.title}</h3>
-            <p className="font-body text-sm text-[#A3B3AA] leading-relaxed">{card.desc}</p>
+            <p className="font-body text-sm text-[#A3B3AA] leading-relaxed text-justify">{card.desc}</p>
           </div>
         ))}
       </div>
@@ -708,7 +708,7 @@ const ProjectShowcaseSection: React.FC = () => {
           <div className="lg:col-span-7 rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow flex flex-col group">
             <div className="h-80 sm:h-96 lg:h-[460px] relative overflow-hidden">
               <img
-                src={asset('/assets/images/final_utility.webp')}
+                src={asset('/assets/images/4b32d6572f27140e9aa913f6fb658bc5ccec5938.jpg')}
                 alt="UDB Harmony 100 kWp Residential Group Housing Society"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
@@ -719,7 +719,7 @@ const ProjectShowcaseSection: React.FC = () => {
               <div className="absolute bottom-6 left-6 right-6 text-white">
                 <span className="text-xs font-mono text-brand-lime uppercase">Jaipur, Rajasthan · Success Story</span>
                 <h3 className="font-heading font-extrabold text-2xl sm:text-3xl mt-1">UDB Harmony — Residential Group Housing</h3>
-                <p className="font-body text-xs sm:text-sm text-gray-200 mt-2 line-clamp-2">
+                <p className="font-body text-xs sm:text-sm text-gray-200 mt-2 line-clamp-2 text-justify">
                   132,853 units generated (₹9.37 Lakhs electricity value) and ₹18 Lakhs subsidy realized — recovering 62% of project cost (₹27.43L of ₹44L) in less than one year.
                 </p>
                 <div className="flex flex-wrap items-center gap-4 mt-4 pt-3 border-t border-white/20 text-xs font-mono">
@@ -741,8 +741,8 @@ const ProjectShowcaseSection: React.FC = () => {
             <div className="rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow flex flex-col group flex-1">
               <div className="h-48 sm:h-56 relative overflow-hidden">
                 <img
-                  src={asset('/assets/images/hero_slide_3.webp')}
-                  alt="Raghunathpura PM-KUSUM 2 MWp Solar Project"
+                  src={asset('/assets/images/86f4a949d08f6296a12f8e095d8f906c5f5481b1.jpg')}
+                  alt="Raghunathpura PM-KUSUM 2 MWp Ground-Mounted Solar Project"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute top-3 left-3 bg-[#17231D]/90 text-brand-lime text-[11px] font-mono font-bold px-2.5 py-1 rounded-full">
@@ -755,8 +755,8 @@ const ProjectShowcaseSection: React.FC = () => {
                   <h4 className="font-heading font-bold text-lg text-[#1A1C19] mt-0.5">
                     Raghunathpura PM-KUSUM — 2 MWp
                   </h4>
-                  <p className="font-body text-xs text-[#3F4942] mt-1">
-                    Landmark PM-KUSUM feeder-level solar generation installation supporting rural energy infrastructure alongside 1.26 MWp Naredi Group industrial assets.
+                  <p className="font-body text-xs text-[#3F4942] mt-1 text-justify">
+                    Landmark PM-KUSUM feeder-level ground-mounted solar generation installation supporting rural energy infrastructure alongside 1.26 MWp Naredi Group industrial assets.
                   </p>
                 </div>
                 <div className="pt-3 border-t border-[#E8EAE3] flex items-center justify-between text-xs font-mono">
@@ -772,8 +772,8 @@ const ProjectShowcaseSection: React.FC = () => {
             <div className="rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow flex flex-col group flex-1">
               <div className="h-48 sm:h-56 relative overflow-hidden">
                 <img
-                  src={asset('/assets/images/hero_slide_1.webp')}
-                  alt="Naredi Group 1.26 MWp & Industrial EPC"
+                  src={asset('/assets/images/8349f6c272bb152837fe32fc71728bde82a71960.jpg')}
+                  alt="Naredi Group 1.26 MWp & Industrial Factory Rooftop EPC"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute top-3 left-3 bg-[#17231D]/90 text-brand-lime text-[11px] font-mono font-bold px-2.5 py-1 rounded-full">
@@ -786,7 +786,7 @@ const ProjectShowcaseSection: React.FC = () => {
                   <h4 className="font-heading font-bold text-lg text-[#1A1C19] mt-0.5">
                     Naredi Group (1.26 MWp) &amp; EMGEE (500 kWp)
                   </h4>
-                  <p className="font-body text-xs text-[#3F4942] mt-1">
+                  <p className="font-body text-xs text-[#3F4942] mt-1 text-justify">
                     Industrial &amp; Manufacturing leads our portfolio at 12+ MWp, joined by Commercial (5+ MWp), Residential (4+ MWp), and Institutional campuses like Bhartiya Public School (228 kWp).
                   </p>
                 </div>
@@ -827,7 +827,7 @@ const SustainabilitySection: React.FC = () => (
           { metric: '21+ MWp', label: 'Commissioned Capacity', sub: '3.4+ MWp Under Execution' },
           { metric: '819+', label: 'Projects Delivered', sub: '917+ Projects Booked' },
           { metric: '80+', label: 'Under Construction', sub: 'Active Site Rollout' },
-          { metric: '4 States', label: 'RJ, UP, MP & Punjab', sub: 'Headquartered in Jaipur' },
+          { metric: '7 States', label: 'RJ, UP, MP, PB, TS, KA & Delhi', sub: '15 Regional Hubs Nationwide' },
         ].map((item) => (
           <div
             key={item.label}
@@ -874,7 +874,7 @@ const WHITEPAPERS = [
     date: '09 Jun 2026',
     title: 'How Much Can You Save With Solar Panels in Mohali Homes & Businesses?',
     desc: 'A comprehensive guide to evaluating residential and business solar savings, net-metering benefits, and payback periods.',
-    image: '/assets/images/8cf9afdfdade266942ddb840b554b0834187be15.jpg',
+    image: '/assets/images/041b0b41d4ba4d7cdb31074d9ef7d96101bca018.jpg',
   },
   {
     tag: 'INDUSTRIAL EPC',
@@ -937,7 +937,7 @@ const InsightsSection: React.FC = () => (
                 <h3 className="font-heading font-bold text-base text-[#1A1C19] mt-1 leading-snug group-hover:text-brand-forest transition-colors">
                   {wp.title}
                 </h3>
-                <p className="font-body text-xs text-[#3F4942] leading-relaxed mt-2">
+                <p className="font-body text-xs text-[#3F4942] leading-relaxed mt-2 text-justify">
                   {wp.desc}
                 </p>
               </div>
@@ -1018,7 +1018,7 @@ const TestimonialsSection: React.FC = () => (
                   ))}
                 </div>
               </div>
-              <p className="font-body text-sm text-[#3F4942] italic leading-relaxed">
+              <p className="font-body text-sm text-[#3F4942] italic leading-relaxed text-justify">
                 &ldquo;{t.quote}&rdquo;
               </p>
             </div>
@@ -1085,7 +1085,7 @@ const ConversionSection: React.FC = () => {
             <h2 className="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-white leading-tight">
               Ready to Make the Switch to Solar?
             </h2>
-            <p className="font-body text-sm md:text-base text-[#A3B3AA] leading-relaxed">
+            <p className="font-body text-sm md:text-base text-[#A3B3AA] leading-relaxed text-justify">
               Let&apos;s build a smarter, cleaner, and more sustainable energy future together. Request a comprehensive on-site solar irradiance analysis and tailored financial ROI projection today.
             </p>
 

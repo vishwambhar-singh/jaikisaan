@@ -57,7 +57,7 @@ const RELATED_PROJECTS = [
   {
     title: 'Sharda Flour Mills — Lucknow',
     capacity: '85 kWp',
-    image: '/assets/images/709f7acc5449a720085baaeae6b5d101de5ffa01.jpg',
+    image: '/assets/images/0019f8090728c6f432e84cd7cf886ecf866928b6.jpg',
     slug: 'sharda-flour-mills',
   },
 ];
@@ -70,6 +70,7 @@ const PROJECT_META: Record<string, {
   city: string;
   savings: string;
   discom: string;
+  image?: string;
 }> = {
   'vikas-cold-storage': {
     title: 'Mr. Vikas Data 220 kW Plant',
@@ -79,6 +80,7 @@ const PROJECT_META: Record<string, {
     city: 'Jaipur Industrial Area, Rajasthan',
     savings: '₹21.8 Lakh/yr',
     discom: 'JVVNL Net-Metered & Commissioned',
+    image: '/assets/images/aa80d82cedafbd1508c328b9e5f2754a3eb14919.jpg',
   },
   'sharda-flour-mills': {
     title: 'Sharda Enterprises Commercial Rooftop',
@@ -88,6 +90,7 @@ const PROJECT_META: Record<string, {
     city: 'Lucknow, Uttar Pradesh',
     savings: '₹14.4 Lakh/yr',
     discom: 'MVVNL Net-Metered & Commissioned',
+    image: '/assets/images/0019f8090728c6f432e84cd7cf886ecf866928b6.jpg',
   },
   'kisan-agro-barabanki': {
     title: 'Rajasthan Premium Farm Pumping Cluster',
@@ -97,6 +100,7 @@ const PROJECT_META: Record<string, {
     city: 'Barabanki & Churu',
     savings: '₹54.0 Lakh/yr',
     discom: 'PM-KUSUM Feeder Synchronized',
+    image: '/assets/images/8cf9afdfdade266942ddb840b554b0834187be15.jpg',
   },
   'rajputana-warehousing': {
     title: 'Rajputana Warehousing & Logistics Hub',
@@ -106,6 +110,7 @@ const PROJECT_META: Record<string, {
     city: 'Jodhpur, Rajasthan',
     savings: '₹19.2 Lakh/yr',
     discom: 'JdVNL Net-Metered & Commissioned',
+    image: '/assets/images/8d3210a274b9a82f6bc7b88ce3706382e20c9bb7.jpg',
   },
   'soormights-luxury-township': {
     title: 'Soormights Luxury Township Array',
@@ -115,6 +120,7 @@ const PROJECT_META: Record<string, {
     city: 'Lucknow, UP',
     savings: '₹10.8 Lakh/yr',
     discom: 'MVVNL Net-Metered & Commissioned',
+    image: '/assets/images/hero_slide_4.webp',
   },
   'awadh-cold-chain': {
     title: 'Awadh Cold Chain Agro Logistics',
@@ -124,6 +130,7 @@ const PROJECT_META: Record<string, {
     city: 'Varanasi, UP',
     savings: '₹16.5 Lakh/yr',
     discom: 'PuVVNL Net-Metered & Commissioned',
+    image: '/assets/images/aa80d82cedafbd1508c328b9e5f2754a3eb14919.jpg',
   },
   'udb-harmony': {
     title: 'UDB Harmony — Residential Society Solar',
@@ -133,6 +140,7 @@ const PROJECT_META: Record<string, {
     city: 'Jaipur, Rajasthan',
     savings: '₹9.37 Lakh Power + ₹18L Subsidy (62% Cost Recovered < 1 Yr)',
     discom: 'JVVNL Net-Metered · 110.6% Performance Ratio',
+    image: '/assets/images/hero_slide_1.webp',
   },
   'raghunathpura-pm-kusum': {
     title: 'Raghunathpura PM-KUSUM Solar Plant',
@@ -142,6 +150,7 @@ const PROJECT_META: Record<string, {
     city: 'Rajasthan',
     savings: 'Agricultural Daytime Feeder Energy',
     discom: 'PM-KUSUM Feeder Synchronized',
+    image: '/assets/images/86f4a949d08f6296a12f8e095d8f906c5f5481b1.jpg',
   },
   'naredi-group': {
     title: 'Naredi Group — 3 Industrial Solar Plants',
@@ -151,6 +160,7 @@ const PROJECT_META: Record<string, {
     city: 'Rajasthan',
     savings: 'Captive Industrial Power Optimization',
     discom: 'HT Grid Net-Metered & Commissioned',
+    image: '/assets/images/4bb4436fda7c0f69c46e53acc7f3be717b2b1624.jpg',
   },
   'emgee-industries': {
     title: 'EMGEE Industries Industrial Solar Array',
@@ -160,6 +170,7 @@ const PROJECT_META: Record<string, {
     city: 'Rajasthan',
     savings: '₹62+ Lakh/yr Est.',
     discom: 'DISCOM Net-Metered & Commissioned',
+    image: '/assets/images/hero_slide_3.webp',
   },
   'hakimi-rope': {
     title: 'Hakimi Rope Manufacturing Solar Plant',
@@ -169,6 +180,7 @@ const PROJECT_META: Record<string, {
     city: 'Rajasthan',
     savings: '₹60+ Lakh/yr Est.',
     discom: 'DISCOM Net-Metered & Commissioned',
+    image: '/assets/images/5be129ff0eab27a57ee6c861001a327d9c19cd89.jpg',
   },
   'shakambari-minerals': {
     title: 'Shakambari Minerals Industrial Plant',
@@ -178,6 +190,7 @@ const PROJECT_META: Record<string, {
     city: 'Rajasthan',
     savings: '₹52+ Lakh/yr Est.',
     discom: 'DISCOM Net-Metered & Commissioned',
+    image: '/assets/images/8d3210a274b9a82f6bc7b88ce3706382e20c9bb7.jpg',
   },
   'marudhar-minerals': {
     title: 'Marudhar Minerals Industrial Plant',
@@ -187,6 +200,7 @@ const PROJECT_META: Record<string, {
     city: 'Rajasthan',
     savings: '₹52+ Lakh/yr Est.',
     discom: 'DISCOM Net-Metered & Commissioned',
+    image: '/assets/images/91fff17c130fbfe7684a3e0e7fe83e3d5ca439c3.jpg',
   },
   'bhartiya-public-school-sikar': {
     title: 'Bhartiya Public School Institutional Solar',
@@ -196,6 +210,7 @@ const PROJECT_META: Record<string, {
     city: 'Sikar, Rajasthan',
     savings: '₹27+ Lakh/yr Est.',
     discom: 'AVVNL Net-Metered & Commissioned',
+    image: '/assets/images/hero_slide_2.webp',
   },
   'bhartiya-engineering-college-sikar': {
     title: 'Bhartiya Engineering College Solar Campus',
@@ -205,6 +220,7 @@ const PROJECT_META: Record<string, {
     city: 'Sikar, Rajasthan',
     savings: '₹22+ Lakh/yr Est.',
     discom: 'AVVNL Net-Metered & Commissioned',
+    image: '/assets/images/709f7acc5449a720085baaeae6b5d101de5ffa01.jpg',
   },
   'bhartiya-public-school-laxmangarh': {
     title: 'Bhartiya Public School Laxmangarh Solar',
@@ -214,6 +230,7 @@ const PROJECT_META: Record<string, {
     city: 'Laxmangarh, Rajasthan',
     savings: '₹21+ Lakh/yr Est.',
     discom: 'AVVNL Net-Metered & Commissioned',
+    image: '/assets/images/final_commercial.webp',
   },
   'shri-om-alloys': {
     title: 'Shri Om Alloys Industrial Rooftop',
@@ -223,6 +240,7 @@ const PROJECT_META: Record<string, {
     city: 'Rajasthan',
     savings: '₹12.6+ Lakh/yr Est.',
     discom: 'DISCOM Net-Metered & Commissioned',
+    image: '/assets/images/0019f8090728c6f432e84cd7cf886ecf866928b6.jpg',
   },
   'bundelkhand-irrigation': {
     title: 'Bundelkhand Solar Feeder Irrigation',
@@ -232,6 +250,7 @@ const PROJECT_META: Record<string, {
     city: 'Gorakhpur & Jhansi',
     savings: '₹28.0 Lakh/yr',
     discom: 'PM-KUSUM Component C Dedicated',
+    image: '/assets/images/d051cf5fc13615be3fba2903ec3803486f48d58e.jpg',
   },
   'sardarshahar-agri-park': {
     title: 'Sardarshahar Agri-Photovoltaic Facility',
@@ -241,6 +260,7 @@ const PROJECT_META: Record<string, {
     city: 'Churu, Rajasthan',
     savings: '₹13.2 Lakh/yr',
     discom: 'JdVNL Net-Metered & Commissioned',
+    image: '/assets/images/eb57feb6758b7ceae7f59bfdbdb688bdafb6b005.jpg',
   },
   'hyderabad-agri-pv': {
     title: 'Awfis Oyster Complex Decarbonization Array',
@@ -250,6 +270,7 @@ const PROJECT_META: Record<string, {
     city: 'Hyderabad, Telangana',
     savings: '₹22.5 Lakh/yr',
     discom: 'TSSPDCL Net-Metered & Commissioned',
+    image: '/assets/images/709f7acc5449a720085baaeae6b5d101de5ffa01.jpg',
   },
   'panki-industrial-rooftop': {
     title: 'Panki Industrial Corridor Heavy Manufacturing',
@@ -259,6 +280,7 @@ const PROJECT_META: Record<string, {
     city: 'Kanpur, UP',
     savings: '₹38.4 Lakh/yr',
     discom: 'KESCO Net-Metered & Commissioned',
+    image: '/assets/images/8349f6c272bb152837fe32fc71728bde82a71960.jpg',
   },
 };
 
@@ -308,7 +330,7 @@ const CaseStudy: React.FC = () => {
                 Turnkey Decarbonization &amp; Engineering:
                 <span className="block text-[#005733]">{currentProject.title}</span>
               </h1>
-              <p className="font-body text-sm md:text-base text-[#4E564F] leading-relaxed max-w-2xl">
+              <p className="font-body text-sm md:text-base text-[#4E564F] leading-relaxed max-w-2xl text-justify">
                 How an energy-intensive {currentProject.facilityType.toLowerCase()} facility for {currentProject.client} in {currentProject.city} eliminated midday diesel reliance, generated {currentProject.savings} in energy savings, and accelerated capital payback through high-precision bifacial solar engineering.
               </p>
             </div>
@@ -431,8 +453,8 @@ const CaseStudy: React.FC = () => {
         <div className="max-w-[1248px] mx-auto px-6 py-8">
           <div className="relative rounded-2xl overflow-hidden h-72 md:h-[460px] border border-[#E8EAE3] shadow-card">
             <img
-              src={asset('/assets/images/aa80d82cedafbd1508c328b9e5f2754a3eb14919.jpg')}
-              alt="Mr. Vikas Data 220 kW Plant Aerial"
+              src={asset(currentProject.image || '/assets/images/aa80d82cedafbd1508c328b9e5f2754a3eb14919.jpg')}
+              alt={currentProject.title}
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
@@ -456,7 +478,7 @@ const CaseStudy: React.FC = () => {
             <div className="p-8 rounded-2xl bg-surface-card border border-border-card flex flex-col gap-4">
               <span className="text-xs font-mono font-semibold text-text-eyebrow uppercase">Operating Context</span>
               <h2 className="font-heading font-bold text-2xl text-text-primary">Facility Background</h2>
-              <p className="font-body text-sm text-text-secondary leading-relaxed">
+              <p className="font-body text-sm text-text-secondary leading-relaxed text-justify">
                 Vikas Enterprises operates a 2,500 MT state-of-the-art agricultural cold storage along the Jaipur-Delhi highway corridor. With 15 ammonia chilling compressors operating around the clock, base connected electrical load stood at 350 kVA.
               </p>
               <div className="p-4 rounded-xl bg-white border border-border-light text-xs font-mono text-text-secondary flex flex-col gap-1">
@@ -469,7 +491,7 @@ const CaseStudy: React.FC = () => {
             <div className="p-8 rounded-2xl bg-surface-card border border-border-card flex flex-col gap-4">
               <span className="text-xs font-mono font-semibold text-brand-forest uppercase">Execution Blueprint</span>
               <h2 className="font-heading font-bold text-2xl text-text-primary">EPC Scope &amp; Turnkey Execution</h2>
-              <p className="font-body text-sm text-text-secondary leading-relaxed">
+              <p className="font-body text-sm text-text-secondary leading-relaxed text-justify">
                 JaiKisaan Solar engineered a high-elevation bifacial array over the cold store roof deck. By raising panel mounts 2.4 meters above the roof surface, ambient airflow reduced cell operating temperatures while allowing full roof maintenance access.
               </p>
               <div className="p-4 rounded-xl bg-white border border-border-light text-xs font-mono text-text-secondary flex flex-col gap-1">
@@ -700,8 +722,8 @@ const CaseStudy: React.FC = () => {
               <div className="flex flex-col rounded-2xl overflow-hidden bg-surface-card border border-border-card shadow-card">
                 <div className="h-56 overflow-hidden">
                   <img
-                    src={asset('/assets/images/f6c2c108dd52dc2c204bdca8c39b34e0a10f7816.jpg')}
-                    alt="Solar Single-Line Diagram (SLD)"
+                    src={asset('/assets/images/22659c4b4684ed18a50d07654986da143dc5175c.jpg')}
+                    alt="Industrial LT Synchronization & Control Switchgear"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -720,7 +742,7 @@ const CaseStudy: React.FC = () => {
                 <Star key={i} size={18} fill="currentColor" />
               ))}
             </div>
-            <p className="font-body text-base md:text-lg text-text-primary italic leading-relaxed">
+            <p className="font-body text-base md:text-lg text-text-primary italic leading-relaxed text-justify">
               &ldquo;JaiKisaan Solar delivered our 220 kW turnkey cold storage installation in Jaipur without interrupting 24/7 refrigeration operations. Our monthly power bill dropped by ₹2.58 Lakhs immediately upon JVVNL bi-directional meter synchronization.&rdquo;
             </p>
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mt-6 pt-6 border-t border-border-light">

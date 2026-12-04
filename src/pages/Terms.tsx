@@ -35,7 +35,7 @@ const Terms: React.FC = () => {
               </div>
             </div>
 
-            <div className="flex flex-col gap-4 font-body text-sm md:text-base text-[#3F4942] leading-relaxed border-t border-[#E8EAE3] pt-6">
+            <div className="flex flex-col gap-4 font-body text-sm md:text-base text-[#3F4942] leading-relaxed border-t border-[#E8EAE3] pt-6 text-justify">
               <p>
                 Website information is general and indicative. Solar performance projections, technical specifications, government subsidies, financial calculations, project details, and service availability require independent confirmation and site-specific engineering evaluation.
               </p>

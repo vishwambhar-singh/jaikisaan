@@ -58,7 +58,7 @@ const Careers: React.FC = () => {
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#1A1C19] mt-2">
               Two profiles from the former careers page.
             </h2>
-            <p className="font-body text-sm md:text-base text-[#3F4942] mt-2 max-w-2xl">
+            <p className="font-body text-sm md:text-base text-[#3F4942] mt-2 max-w-2xl text-justify">
               Details are preserved in summary form to support the recruitment team.
             </p>
           </div>
@@ -102,7 +102,7 @@ const Careers: React.FC = () => {
                     <strong className="text-xs font-mono text-[#1A1C19] uppercase tracking-wider block mb-1">
                       Candidate profile:
                     </strong>
-                    <p className="font-body text-xs text-[#3F4942] leading-relaxed">
+                    <p className="font-body text-xs text-[#3F4942] leading-relaxed text-justify">
                       {role.qualification}
                     </p>
                   </div>
@@ -127,7 +127,7 @@ const Careers: React.FC = () => {
               <h3 className="font-heading font-extrabold text-xl sm:text-2xl text-white mt-1">
                 Interested in working with Jai Kisaan Solar?
               </h3>
-              <p className="font-body text-sm text-[#A3B3AA] mt-2 leading-relaxed">
+              <p className="font-body text-sm text-[#A3B3AA] mt-2 leading-relaxed text-justify">
                 Tell the team which previously published role interests you and ask for current vacancy details.
               </p>
             </div>

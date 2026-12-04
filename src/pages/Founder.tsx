@@ -100,7 +100,7 @@ const Founder: React.FC = () => (
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#1A1C19] leading-tight">
               &ldquo;At SunScope Group of Companies, we believe in the power of innovation, sustainability, and collaboration to create a brighter future.&rdquo;
             </h2>
-            <div className="flex flex-col gap-3.5 text-sm md:text-base font-body text-[#3F4942] leading-relaxed">
+            <div className="flex flex-col gap-3.5 text-sm md:text-base font-body text-[#3F4942] leading-relaxed text-justify">
               <p>
                 Our journey has been driven by a simple yet powerful vision—to bring clean energy, advanced technology, and financial empowerment to businesses and communities worldwide. Each of our group companies plays a key role: Jaikisaan Solar delivers EPC services for solar projects of all scales, eSunScope leads go-to-market strategy, and CityScene Global drives digital transformation.
               </p>
@@ -143,7 +143,7 @@ const Founder: React.FC = () => (
             >
               <span className="text-3xl">{p.emoji}</span>
               <h3 className="font-heading font-bold text-base text-[#1A1C19]">{p.title}</h3>
-              <p className="font-body text-sm text-[#3F4942] leading-relaxed">{p.desc}</p>
+              <p className="font-body text-sm text-[#3F4942] leading-relaxed text-justify">{p.desc}</p>
             </div>
           ))}
         </div>
@@ -166,7 +166,7 @@ const Founder: React.FC = () => (
           </p>
 
           {/* Body */}
-          <div className="flex flex-col gap-5 font-body text-base text-[#3F4942] leading-relaxed">
+          <div className="flex flex-col gap-5 font-body text-base text-[#3F4942] leading-relaxed text-justify">
             <p>
               At <strong>SunScope Group of Companies</strong>, we believe in the power of innovation, sustainability,
               and collaboration to create a brighter future. Our journey has been guided by a vision to provide clean

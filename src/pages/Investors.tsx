@@ -26,7 +26,7 @@ const Investors: React.FC = () => {
             Building for the{' '}
             <span className="text-brand-lime">energy transition.</span>
           </h1>
-          <p className="mt-5 font-body text-base md:text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
+          <p className="mt-5 font-body text-base md:text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed text-justify">
             Explore our renewable-energy business, strategy and potential areas of collaboration.
           </p>
         </div>
@@ -43,7 +43,7 @@ const Investors: React.FC = () => {
               <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-white">
                 Green bonds &amp; future financing initiatives.
               </h2>
-              <p className="font-body text-sm md:text-base text-[#A3B3AA] leading-relaxed">
+              <p className="font-body text-sm md:text-base text-[#A3B3AA] leading-relaxed text-justify">
                 The requirements mention green bonds under R&amp;D and three investors onboarded. Neither a bond offering nor investor count is represented here as verified. No subscription, returns or offer terms are available on this preview.
               </p>
             </div>
@@ -64,7 +64,7 @@ const Investors: React.FC = () => {
               <h3 className="font-heading font-extrabold text-2xl sm:text-3xl text-[#1A1C19] mt-1">
                 Investor Information Directory
               </h3>
-              <p className="font-body text-sm text-[#3F4942] mt-1">
+              <p className="font-body text-sm text-[#3F4942] mt-1 text-justify">
                 Financial, regulatory, investment and forward-looking claims require management and legal approval.
               </p>
             </div>
@@ -82,7 +82,7 @@ const Investors: React.FC = () => {
                         {isBond ? <ShieldCheck size={20} /> : <TrendingUp size={20} />}
                       </div>
                       <h4 className="font-heading font-bold text-lg text-[#1A1C19]">{item}</h4>
-                      <p className="font-body text-xs text-[#3F4942] mt-2 leading-relaxed">
+                      <p className="font-body text-xs text-[#3F4942] mt-2 leading-relaxed text-justify">
                         {isBond
                           ? 'Under review. Not an invitation to invest.'
                           : 'Company-approved materials and data will be published here.'}

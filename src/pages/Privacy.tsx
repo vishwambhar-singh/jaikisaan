@@ -35,7 +35,7 @@ const Privacy: React.FC = () => {
               </div>
             </div>
 
-            <div className="flex flex-col gap-4 font-body text-sm md:text-base text-[#3F4942] leading-relaxed border-t border-[#E8EAE3] pt-6">
+            <div className="flex flex-col gap-4 font-body text-sm md:text-base text-[#3F4942] leading-relaxed border-t border-[#E8EAE3] pt-6 text-justify">
               <p>
                 In this static preview, customer information entered into enquiry forms is used to prefill a WhatsApp message on the visitor’s device. The website itself does not save, forward or store those submissions. Sending the WhatsApp message is a separate user action.
               </p>

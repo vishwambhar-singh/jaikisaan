@@ -100,7 +100,7 @@ const ALL_PROJECTS = [
     client: 'Bhartiya Public School',
     city: 'Sikar, Rajasthan',
     monthlySavings: '₹2.3+ Lakh',
-    image: '/assets/images/final_commercial.webp',
+    image: '/assets/images/hero_slide_2.webp',
     slug: 'bhartiya-public-school-sikar',
     segment: 'Institutional',
     uptime: '99.6%',
@@ -114,7 +114,7 @@ const ALL_PROJECTS = [
     client: 'Mr. Vikas Data',
     city: 'Jaipur, Rajasthan',
     monthlySavings: '₹1.83 Lakh',
-    image: '/assets/images/final_utility.webp',
+    image: '/assets/images/aa80d82cedafbd1508c328b9e5f2754a3eb14919.jpg',
     slug: 'vikas-cold-storage',
     segment: 'Commercial',
     uptime: '99.8%',
@@ -128,7 +128,7 @@ const ALL_PROJECTS = [
     client: 'Bhartiya Engineering College',
     city: 'Sikar, Rajasthan',
     monthlySavings: '₹1.85 Lakh',
-    image: '/assets/images/eab97aa25e778902c8e5697219ec4b273879eb75.jpg',
+    image: '/assets/images/709f7acc5449a720085baaeae6b5d101de5ffa01.jpg',
     slug: 'bhartiya-engineering-college-sikar',
     segment: 'Institutional',
     uptime: '99.5%',
@@ -142,7 +142,7 @@ const ALL_PROJECTS = [
     client: 'Bhartiya Public School',
     city: 'Laxmangarh, Rajasthan',
     monthlySavings: '₹1.75 Lakh',
-    image: '/assets/images/3712df8d0ed3a730f764212b2da268c26dd7890b.jpg',
+    image: '/assets/images/final_commercial.webp',
     slug: 'bhartiya-public-school-laxmangarh',
     segment: 'Institutional',
     uptime: '99.5%',
@@ -170,7 +170,7 @@ const ALL_PROJECTS = [
     client: 'Shri Om Alloys',
     city: 'Rajasthan',
     monthlySavings: '₹1.05 Lakh',
-    image: '/assets/images/709f7acc5449a720085baaeae6b5d101de5ffa01.jpg',
+    image: '/assets/images/0019f8090728c6f432e84cd7cf886ecf866928b6.jpg',
     slug: 'shri-om-alloys',
     segment: 'Industrial',
     uptime: '99.3%',
@@ -184,7 +184,7 @@ const ALL_PROJECTS = [
     client: 'Deepak Enterprises',
     city: 'Rajasthan',
     monthlySavings: '₹55,000',
-    image: '/assets/images/b3252ac1cb2738f4b6f03681f95eeb8d49ac4836.jpg',
+    image: '/assets/images/8349f6c272bb152837fe32fc71728bde82a71960.jpg',
     slug: 'deepak-enterprises',
     segment: 'Commercial',
     uptime: '99.5%',
@@ -198,7 +198,7 @@ const ALL_PROJECTS = [
     client: 'Hotel The Grand Manmuralidhar',
     city: 'Rajasthan',
     monthlySavings: '₹28,000',
-    image: '/assets/images/d051cf5fc13615be3fba2903ec3803486f48d58e.jpg',
+    image: '/assets/images/hero_slide_4.webp',
     slug: 'sharad-purohit-hotel',
     segment: 'Commercial',
     uptime: '99.4%',
@@ -212,7 +212,7 @@ const ALL_PROJECTS = [
     client: 'Mr. Kapil Agrawal',
     city: 'Jaipur, Rajasthan',
     monthlySavings: '₹18,500',
-    image: '/assets/images/f70e46246c0eadb339a0759c440e95b373112a57.jpg',
+    image: '/assets/images/final_residential.webp',
     slug: 'kapil-agrawal-rooftop',
     segment: 'Residential',
     uptime: '99.2%',
@@ -240,7 +240,7 @@ const ALL_PROJECTS = [
     client: 'Mr. M. K. Goyal',
     city: 'Rajasthan',
     monthlySavings: '₹11,500',
-    image: '/assets/images/75399722b175abd96556879da5a72a00b092ea5b.jpg',
+    image: '/assets/images/3712df8d0ed3a730f764212b2da268c26dd7890b.jpg',
     slug: 'mk-goyal-solar',
     segment: 'Residential',
     uptime: '99.0%',
@@ -271,16 +271,16 @@ const PORTFOLIO_SEGMENTS = [
 ];
 
 const GIS_REGIONS = [
-  { state: 'All States (RJ, UP, MP, PB)', mw: '21+ MWp', underExec: '3.4+ MWp', sites: '819+ Delivered', booked: '917+ Booked · 80+ Under Construction' },
-  { state: 'Rajasthan & Punjab', mw: '16+ MWp', underExec: '2.2+ MWp', sites: '620+ Delivered', booked: 'Headquarters: Jaipur · State Head: Ravi Tiwari' },
-  { state: 'Uttar Pradesh', mw: '3.5+ MWp', underExec: '0.8+ MWp', sites: '140+ Delivered', booked: 'Headquarters: Lucknow · State Head: Arpit Choudhary' },
-  { state: 'Madhya Pradesh', mw: '1.5+ MWp', underExec: '0.4+ MWp', sites: '60+ Delivered', booked: 'Headquarters: Bhopal · State Head: Somendra Bhadoria' },
+  { state: 'All 7 Regions', mw: '21+ MWp', underExec: '3.4+ MWp', sites: '819+ Delivered', booked: '917+ Booked · RJ, UP, MP, PB, Telangana, Karnataka & Delhi NCR' },
+  { state: 'Rajasthan & Punjab', mw: '16+ MWp', underExec: '2.2+ MWp', sites: '620+ Delivered', booked: 'Jaipur HQ · Begun · Nawalgarh · Udaipurwati · Amritsar Hub' },
+  { state: 'UP, MP & Delhi NCR', mw: '3.5+ MWp', underExec: '0.8+ MWp', sites: '140+ Delivered', booked: 'Lucknow HQ · Agra · Kanpur · Indore · Surajmal Vihar Delhi Office' },
+  { state: 'Telangana & Karnataka', mw: '1.5+ MWp', underExec: '0.4+ MWp', sites: '60+ Delivered', booked: 'Hyderabad (Somajiguda) & Bengaluru (HSR Layout / Peenya) Tech Hubs' },
 ];
 
 const Projects: React.FC = () => {
   const [activeSegment, setActiveSegment] = useState('All Projects');
   const [searchQuery, setSearchQuery] = useState('');
-  const [activeGIS, setActiveGIS] = useState('All States (RJ, UP, MP, PB)');
+  const [activeGIS, setActiveGIS] = useState('All 7 Regions');
   const { activeCity, cityData } = useCity();
 
   const filtered = ALL_PROJECTS.filter((p) => {
@@ -319,8 +319,8 @@ const Projects: React.FC = () => {
                 <span className="text-brand-forest">Our Project Portfolio</span>
               </h1>
 
-              <p className="font-body text-base md:text-lg text-[#3F4942] leading-relaxed max-w-xl">
-                Delivering standardised, digital-first solar assets across Rajasthan, Uttar Pradesh, Madhya Pradesh, and Punjab — spanning Industrial, Commercial, Institutional, Residential, and PM-KUSUM installations.
+              <p className="font-body text-base md:text-lg text-[#3F4942] leading-relaxed max-w-xl text-justify">
+                Delivering standardised, digital-first solar assets across Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR — spanning Industrial, Commercial, Institutional, Residential, and PM-KUSUM installations.
               </p>
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -426,7 +426,7 @@ const Projects: React.FC = () => {
               <div key={seg.label} className="p-4 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
                 <div className="font-heading font-extrabold text-xl text-brand-forest">{seg.mw}</div>
                 <div className="font-heading font-bold text-xs text-[#1A1C19] mt-1">{seg.label}</div>
-                <p className="font-body text-[11px] text-[#3F4942] mt-0.5 leading-snug">{seg.desc}</p>
+                <p className="font-body text-[11px] text-[#3F4942] mt-0.5 leading-snug text-justify">{seg.desc}</p>
               </div>
             ))}
           </div>
@@ -452,7 +452,7 @@ const Projects: React.FC = () => {
                   UDB Harmony – Residential Group Housing Society:
                   <span className="block text-[#005733] mt-1">62% Cost Recovered in Less Than One Year</span>
                 </h2>
-                <p className="font-body text-sm md:text-base text-[#4E564F] mt-3.5 max-w-2xl leading-relaxed">
+                <p className="font-body text-sm md:text-base text-[#4E564F] mt-3.5 max-w-2xl leading-relaxed text-justify">
                   &ldquo;Demonstrating how residential communities can unlock long-term savings and sustainability through professionally managed solar infrastructure.&rdquo; (₹27.43 Lakhs recovered against ₹44 Lakhs project cost).
                 </p>
               </div>
@@ -524,7 +524,7 @@ const Projects: React.FC = () => {
                 <div className="text-xs font-mono font-bold tracking-wider text-[#005733] uppercase">
                   PROJECT DETAILS
                 </div>
-                <p className="font-body text-xs sm:text-sm text-[#4E564F] leading-relaxed">
+                <p className="font-body text-xs sm:text-sm text-[#4E564F] leading-relaxed text-justify">
                   <strong>Segment:</strong> Residential Group Housing Society<br />
                   <strong>System Capacity:</strong> 100 kWp<br />
                   <strong>Capital Economics:</strong> ₹27.43 Lakhs recovered (₹18L subsidy + ₹9.37L power value) in under 12 months.
@@ -714,7 +714,7 @@ const Projects: React.FC = () => {
                 Institutional Audit &amp; Testimonial Feed
               </h2>
             </div>
-            <p className="font-body text-xs md:text-sm text-[#4E564F] max-w-md leading-relaxed">
+            <p className="font-body text-xs md:text-sm text-[#4E564F] max-w-md leading-relaxed text-justify">
               JaiKisaan Solar enforces strict data governance. Client project quotes and testimonials undergo formal regional KYC and NDA verification prior to public release.
             </p>
           </div>
@@ -729,7 +729,7 @@ const Projects: React.FC = () => {
                 <h3 className="font-heading font-bold text-sm md:text-base text-[#17231D] leading-snug">
                   Testimonial Slot 01: [Awaiting Regional KYC Client Verification]
                 </h3>
-                <p className="font-body text-xs sm:text-sm text-[#6E776F] italic leading-relaxed mt-3">
+                <p className="font-body text-xs sm:text-sm text-[#6E776F] italic leading-relaxed mt-3 text-justify">
                   Verification protocol active. Enterprise commissioning certificate and client authorization undergoing compliance review.
                 </p>
               </div>
@@ -748,7 +748,7 @@ const Projects: React.FC = () => {
                 <h3 className="font-heading font-bold text-sm md:text-base text-[#17231D] leading-snug">
                   Testimonial Slot 02: [Awaiting Client Verification]
                 </h3>
-                <p className="font-body text-xs sm:text-sm text-[#6E776F] italic leading-relaxed mt-3">
+                <p className="font-body text-xs sm:text-sm text-[#6E776F] italic leading-relaxed mt-3 text-justify">
                   Verification protocol active. Enterprise commissioning certificate and client authorization undergoing compliance review.
                 </p>
               </div>
@@ -763,7 +763,7 @@ const Projects: React.FC = () => {
                 <h3 className="font-heading font-bold text-sm md:text-base text-[#17231D] leading-snug">
                   Testimonial Slot 03: [Awaiting Client Verification]
                 </h3>
-                <p className="font-body text-xs sm:text-sm text-[#6E776F] italic leading-relaxed mt-3">
+                <p className="font-body text-xs sm:text-sm text-[#6E776F] italic leading-relaxed mt-3 text-justify">
                   Verification protocol active. Enterprise commissioning certificate and client authorization undergoing compliance review.
                 </p>
               </div>
@@ -788,7 +788,7 @@ const Projects: React.FC = () => {
                 <h2 className="font-heading font-extrabold text-3xl md:text-4xl text-white leading-tight">
                   Have a Commercial, Industrial, or PM Surya Ghar Residential Project in Mind?
                 </h2>
-                <p className="font-body text-sm md:text-base text-[#A3B3AA] max-w-xl leading-relaxed">
+                <p className="font-body text-sm md:text-base text-[#A3B3AA] max-w-xl leading-relaxed text-justify">
                   Our regional engineering desk in <strong className="text-white">{activeCity}</strong> ({cityData.office}) provides on-site shadow analysis, {cityData.discom} net-metering approvals, and custom DPR generation.
                 </p>
                 <div className="flex flex-wrap items-center gap-6 pt-2 text-xs font-mono text-[#A3B3AA]">

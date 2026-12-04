@@ -17,7 +17,7 @@ const SOLUTIONS = [
     title: 'Rooftop Solar Installation',
     subtitle: 'Customized on-grid net-metered rooftop systems for homes, factories, and commercial institutions.',
     desc: 'At JaiKisaan Solar, we take pride in being one of the most trusted solar installers and EPC providers. We offer comprehensive rooftop solar solutions for residential, commercial, and industrial sectors, ensuring sustainable energy, lower electricity bills, and seamless net metering approvals under PM Surya Ghar and state DISCOM regulations.',
-    image: '/assets/images/709f7acc5449a720085baaeae6b5d101de5ffa01.jpg',
+    image: '/assets/images/5646a8061d9fc24e1f2e7653ea3d0e6b9eff6a2e.jpg',
     icon: HomeIcon,
     stats: [
       { metric: 'Up to ₹78,000', label: 'Central DBT Subsidy' },
@@ -28,7 +28,7 @@ const SOLUTIONS = [
       'Site assessment, shadow analysis & customized solar design',
       'Grid connection & government subsidy assistance (PM Surya Ghar)',
       'Waaree & Adani high-efficiency TOPCon / Mono-PERC bifacial modules',
-      'Net metering synchronization with DISCOM (UPPCL, JVVNL, MVVNL)',
+      'Net metering synchronization with DISCOM (UPPCL, JVVNL, MVVNL, TGSPDCL, BESCOM, BSES)',
       'Heavy hot-dip galvanized mounting structures (160 km/h wind shear)',
       'Turnkey EPC with 5-year comprehensive AMC & SCADA monitoring',
     ],
@@ -63,7 +63,7 @@ const SOLUTIONS = [
     title: 'Transmission Line Services',
     subtitle: 'Reliable energy evacuation through expertly engineered transmission lines and efficient substations.',
     desc: 'We specialize in the seamless execution of transmission line projects and the establishment of high-efficiency substations. Our comprehensive approach ensures optimal transmission routes, right-of-way clearances, tower erection, conductor stringing, and precision testing for dependable energy distribution connecting solar plants to the central grid.',
-    image: '/assets/images/91fff17c130fbfe7684a3e0e7fe83e3d5ca439c3.jpg',
+    image: '/assets/images/ad2109f3fa924c8005928370fcdb405acc02b91d.jpg',
     icon: Zap,
     stats: [
       { metric: '11kV–132kV', label: 'Voltage Evacuation Range' },
@@ -109,7 +109,7 @@ const SOLUTIONS = [
     title: 'Solar Street Lights',
     subtitle: 'Illuminating streets, pathways, and public spaces with eco-friendly and cost-effective solar illumination.',
     desc: 'Jaikisaan Solar is committed to illuminating public spaces, highways, industrial corridors, and rural village pathways with durable, weather-proof solar street lights. Featuring dusk-to-dawn automatic sensors, high-efficiency LEDs, and smart lithium battery storage, our systems guarantee uninterrupted nighttime illumination with zero electricity bills.',
-    image: '/assets/images/d051cf5fc13615be3fba2903ec3803486f48d58e.jpg',
+    image: '/assets/images/hero_slide_4.webp',
     icon: Sun,
     stats: [
       { metric: '100%', label: 'Solar-Powered (Zero Grid Cost)' },
@@ -130,7 +130,7 @@ const SOLUTIONS = [
     id: 'agri-pumps',
     eyebrow: 'PM-KUSUM Component B & C',
     title: 'Solar Agricultural Pumps',
-    subtitle: 'Subsidized solar pumping & rural energy infrastructure under PM-KUSUM across Rajasthan, UP, MP & Punjab.',
+    subtitle: 'Subsidized solar pumping & rural energy infrastructure under PM-KUSUM across Rajasthan, UP, MP, Punjab, Telangana & Karnataka.',
     desc: 'Empaneled under PM-KUSUM and state renewable agencies, JaiKisaan Solar delivers 3 kW to 15 kW standalone (Component B) and grid-connected (Component C) solar agricultural pumps alongside large-scale PM-KUSUM feeder installations like our 2 MWp Raghunathpura plant.',
     image: '/assets/images/8cf9afdfdade266942ddb840b554b0834187be15.jpg',
     icon: Droplets,
@@ -326,7 +326,7 @@ const Solutions: React.FC = () => {
             Engineered for High-Yield Performance.
             <span className="block text-brand-lime font-bold mt-1">From 3 kW to 21+ MWp.</span>
           </h1>
-          <p className="font-body text-xs sm:text-sm md:text-base text-text-onDarkMuted mt-3 max-w-2xl mx-auto leading-relaxed">
+          <p className="font-body text-xs sm:text-sm md:text-base text-text-onDarkMuted mt-3 max-w-2xl mx-auto leading-relaxed text-justify">
             Bankable solar architecture designed for extreme heat, verified generation, and regulatory compliance under PM Surya Ghar and PM-KUSUM.
           </p>
         </div>
@@ -442,7 +442,7 @@ const Solutions: React.FC = () => {
               { metric: '21+ MWp', label: 'Commissioned Capacity (3.4+ MWp Exec.)' },
               { metric: '819+', label: 'Projects Delivered (917+ Booked)' },
               { metric: 'Est. 2022', label: 'Jaipur HQ · SunScope Group' },
-              { metric: '4 States', label: 'RJ, UP, MP & Punjab Active' },
+              { metric: '7 States', label: 'RJ, UP, MP, PB, TS, KA & Delhi NCR' },
             ].map((s) => (
               <div key={s.metric} className="text-center">
                 <div className="font-heading font-bold text-xl sm:text-2xl text-brand-lime">{s.metric}</div>
@@ -502,7 +502,7 @@ const Solutions: React.FC = () => {
                 <h2 className={`font-heading font-semibold text-3xl md:text-4xl leading-tight ${isEven ? 'text-text-primary' : 'text-text-onDark'}`}>
                   {sol.title}
                 </h2>
-                <p className={`font-body text-base leading-relaxed ${isEven ? 'text-text-secondary' : 'text-text-onDarkMuted'}`}>
+                <p className={`font-body text-base leading-relaxed text-justify ${isEven ? 'text-text-secondary' : 'text-text-onDarkMuted'}`}>
                   {sol.desc}
                 </p>
 
@@ -566,7 +566,7 @@ const Solutions: React.FC = () => {
                 {step.step}
               </div>
               <h3 className="font-heading font-semibold text-sm text-text-primary">{step.title}</h3>
-              <p className="font-body text-xs text-text-secondary leading-relaxed">{step.desc}</p>
+              <p className="font-body text-xs text-text-secondary leading-relaxed text-justify">{step.desc}</p>
             </div>
           ))}
         </div>
@@ -584,7 +584,7 @@ const Solutions: React.FC = () => {
               dark
               className="mb-6"
             />
-            <p className="font-body text-sm text-text-onDarkMuted leading-relaxed">
+            <p className="font-body text-sm text-text-onDarkMuted leading-relaxed text-justify">
               Have questions regarding system sizing, net metering, subsidy documentation or commercial payback? Our engineering team is also available directly on WhatsApp.
             </p>
             <div className="flex flex-col gap-2 mt-6">
@@ -632,7 +632,7 @@ const Solutions: React.FC = () => {
     <section className="bg-brand-forest py-16">
       <div className="max-w-container mx-auto px-6 text-center flex flex-col items-center gap-6">
         <h2 className="font-heading font-bold text-3xl text-white">Ready to Go Solar?</h2>
-        <p className="font-body text-white/70 max-w-lg">
+        <p className="font-body text-white/70 max-w-lg text-justify">
           Get a free, no-obligation feasibility report from our engineers — with exact subsidy calculations for your location.
         </p>
         <div className="flex flex-wrap gap-3 justify-center">

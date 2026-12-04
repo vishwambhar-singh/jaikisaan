@@ -8,13 +8,16 @@ export const CITIES = [
   'Varanasi',
   'Gorakhpur',
   'Udaipur',
+  'Hyderabad',
+  'Bengaluru',
+  'Delhi NCR',
 ] as const;
 
 export type City = (typeof CITIES)[number];
 
 export interface CityMetadata {
   city: City;
-  state: 'Uttar Pradesh' | 'Rajasthan';
+  state: 'Uttar Pradesh' | 'Rajasthan' | 'Telangana' | 'Karnataka' | 'Delhi NCR';
   discom: string;
   irradiance: string;
   sunnyDays: string;
@@ -109,6 +112,42 @@ export const CITY_DETAILS: Record<City, CityMetadata> = {
     office: 'Sukher Industrial Area, Udaipur — 313 001',
     phone: '+91 72399 92778',
     highlight: 'Mineral & Textile Processing Solar EPC',
+  },
+  Hyderabad: {
+    city: 'Hyderabad',
+    state: 'Telangana',
+    discom: 'TGSPDCL / TGNPDCL (Telangana Discom)',
+    irradiance: '5.5 kWh/m²/day',
+    sunnyDays: '305 Days',
+    subsidyCap: 'PM Surya Ghar Central DBT + Telangana Green Industrial Rebate',
+    peakTariff: '₹8.60 / kWh (Industrial & IT Park HT)',
+    office: 'Floor 3, Oyster Complex, Awfis Oyster Complex, Greenlands Road, Somajiguda, Hyderabad, Telangana – 500016',
+    phone: '+91 72399 92778',
+    highlight: 'South India Industrial Rooftop & Green Hydrogen Hub',
+  },
+  Bengaluru: {
+    city: 'Bengaluru',
+    state: 'Karnataka',
+    discom: 'BESCOM / KREDL (Karnataka Renewable)',
+    irradiance: '5.4 kWh/m²/day',
+    sunnyDays: '295 Days',
+    subsidyCap: 'BESCOM Gross/Net Metering + C&I Open Access Banking',
+    peakTariff: '₹8.90 / kWh (Tech Park & Commercial HT)',
+    office: 'HSR Layout Sector 2 & Peenya Industrial Tech Desk, Bengaluru, Karnataka – 560102',
+    phone: '+91 72399 92778',
+    highlight: 'Karnataka C&I Tech Campus & EV Microgrid Hub',
+  },
+  'Delhi NCR': {
+    city: 'Delhi NCR',
+    state: 'Delhi NCR',
+    discom: 'BSES Rajdhani / Yamuna / TPDDL (DERC)',
+    irradiance: '5.3 kWh/m²/day',
+    sunnyDays: '300 Days',
+    subsidyCap: 'Delhi Solar Policy GBI Incentive + PM Surya Ghar Top-Up',
+    peakTariff: '₹9.20 / kWh (Commercial & Group Housing)',
+    office: 'SF-25, 2nd Floor, Cross River Mall, Surajmal Vihar, Delhi – 110032',
+    phone: '+91 81309 60888',
+    highlight: 'National Capital Corridor & Corporate RWA Desk',
   },
 };
 

@@ -15,7 +15,7 @@ const Partners: React.FC = () => {
             Collaboration across the{' '}
             <span className="text-brand-lime">clean-energy journey.</span>
           </h1>
-          <p className="mt-5 font-body text-base md:text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
+          <p className="mt-5 font-body text-base md:text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed text-justify">
             Relationship descriptions sourced from the earlier company website; all logos, contracts and partner statuses await approval.
           </p>
         </div>
@@ -31,7 +31,7 @@ const Partners: React.FC = () => {
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#1A1C19] mt-2">
               Connected capabilities.
             </h2>
-            <p className="font-body text-sm md:text-base text-[#3F4942] mt-2 max-w-2xl">
+            <p className="font-body text-sm md:text-base text-[#3F4942] mt-2 max-w-2xl text-justify">
               The previous website identifies these group relationships; this page does not assert current contractual or operational status.
             </p>
           </div>
@@ -47,7 +47,7 @@ const Partners: React.FC = () => {
                   SOLAR EPC
                 </span>
                 <h3 className="font-heading font-extrabold text-2xl text-[#1A1C19]">Jai Kisaan Solar</h3>
-                <p className="font-body text-sm text-[#3F4942] leading-relaxed">
+                <p className="font-body text-sm text-[#3F4942] leading-relaxed text-justify">
                   Renewable-energy project engineering, procurement, construction and support across rooftop, commercial, and utility-scale installations.
                 </p>
               </div>
@@ -69,7 +69,7 @@ const Partners: React.FC = () => {
                   PUBLISHED SALES &amp; MARKETING PARTNER
                 </span>
                 <h3 className="font-heading font-extrabold text-2xl text-[#1A1C19]">eSunScope</h3>
-                <p className="font-body text-sm text-[#3F4942] leading-relaxed">
+                <p className="font-body text-sm text-[#3F4942] leading-relaxed text-justify">
                   Named on the former homepage as the company’s Indian sales and marketing partner, driving digital customer aggregation and soft-cost reduction.
                 </p>
               </div>
@@ -93,7 +93,7 @@ const Partners: React.FC = () => {
                   GROUP MEMBER MENTIONED
                 </span>
                 <h3 className="font-heading font-extrabold text-2xl text-[#1A1C19]">CityScene Global</h3>
-                <p className="font-body text-sm text-[#3F4942] leading-relaxed">
+                <p className="font-body text-sm text-[#3F4942] leading-relaxed text-justify">
                   Included in the previous site’s description of a group spanning clean energy, transmission infrastructure, and digital transformation services.
                 </p>
               </div>
@@ -112,7 +112,7 @@ const Partners: React.FC = () => {
               <h3 className="font-heading font-extrabold text-xl sm:text-2xl text-white">
                 Local associates and operating relationships
               </h3>
-              <p className="font-body text-sm text-[#A3B3AA] mt-2 leading-relaxed">
+              <p className="font-body text-sm text-[#A3B3AA] mt-2 leading-relaxed text-justify">
                 The older contact directory names RK Electricals, SunOrient, Sunrise Solar, Sungrid Solar and Satnaara Solar. These locations are presented on Contact Us as <strong>previously listed associates</strong>, not independently verified current branches.
               </p>
             </div>
