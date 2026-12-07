@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  ArrowRight, CheckCircle, Zap, Sun, Battery, Droplets, Building2, 
-  Home as HomeIcon, MessageCircle, Shield, Award 
+import {
+  ArrowRight, CheckCircle, Zap, Sun, Battery, Droplets, Building2,
+  Home as HomeIcon, MessageCircle, Shield, Award
 } from 'lucide-react';
 import { asset } from '../lib/assets';
 import SectionHeading from '../components/SectionHeading';
@@ -63,7 +63,7 @@ const SOLUTIONS = [
     title: 'Transmission Line Services',
     subtitle: 'Reliable energy evacuation through expertly engineered transmission lines and efficient substations.',
     desc: 'We specialize in the seamless execution of transmission line projects and the establishment of high-efficiency substations. Our comprehensive approach ensures optimal transmission routes, right-of-way clearances, tower erection, conductor stringing, and precision testing for dependable energy distribution connecting solar plants to the central grid.',
-    image: '/assets/images/ad2109f3fa924c8005928370fcdb405acc02b91d.jpg',
+    image: '/assets/images/ac967a322b0196b6b20ad68acd24ab8e58c871f5.jpg',
     icon: Zap,
     stats: [
       { metric: '11kV–132kV', label: 'Voltage Evacuation Range' },
@@ -109,7 +109,7 @@ const SOLUTIONS = [
     title: 'Solar Street Lights',
     subtitle: 'Illuminating streets, pathways, and public spaces with eco-friendly and cost-effective solar illumination.',
     desc: 'Jaikisaan Solar is committed to illuminating public spaces, highways, industrial corridors, and rural village pathways with durable, weather-proof solar street lights. Featuring dusk-to-dawn automatic sensors, high-efficiency LEDs, and smart lithium battery storage, our systems guarantee uninterrupted nighttime illumination with zero electricity bills.',
-    image: '/assets/images/hero_slide_4.webp',
+    image: '/assets/images/006dc4a7d01d558da41280e17cac141a2f7bf38d.jpg',
     icon: Sun,
     stats: [
       { metric: '100%', label: 'Solar-Powered (Zero Grid Cost)' },
@@ -298,363 +298,361 @@ const Solutions: React.FC = () => {
   });
 
   return (
-  <>
-    {/* Distinct Solutions Hero Banner (100vh) */}
-    <div className="relative bg-surface-dark min-h-[calc(100vh-52px)] min-h-[calc(100dvh-52px)] flex flex-col justify-between overflow-hidden">
-      {/* Background with panoramic solar array and ambient lighting */}
-      <div className="absolute inset-0 opacity-25">
-        <img
-          src={asset('/assets/images/eb57feb6758b7ceae7f59bfdbdb688bdafb6b005.jpg')}
-          alt="Solar farm panorama"
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-surface-dark/70 via-surface-dark/85 to-surface-dark" />
+    <>
+      {/* Distinct Solutions Hero Banner (100vh) */}
+      <div className="relative bg-surface-dark min-h-[calc(100vh-52px)] min-h-[calc(100dvh-52px)] flex flex-col justify-between overflow-hidden">
+        {/* Background with panoramic solar array and ambient lighting */}
+        <div className="absolute inset-0 opacity-25">
+          <img
+            src={asset('/assets/images/eb57feb6758b7ceae7f59bfdbdb688bdafb6b005.jpg')}
+            alt="Solar farm panorama"
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-surface-dark/70 via-surface-dark/85 to-surface-dark" />
+        </div>
+
+        {/* Decorative clean energy ambient glow */}
+        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-brand-lime/5 rounded-full blur-[120px] pointer-events-none" />
+
+        {/* Main Hero Content */}
+        <section className="relative z-10 max-w-[1248px] mx-auto px-4 sm:px-6 w-full pt-28 sm:pt-32 pb-6 my-auto">
+          {/* Header Block */}
+          <div className="text-center max-w-3xl mx-auto mb-7 sm:mb-8">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-lime/10 border border-brand-lime/25 text-brand-lime text-[11px] font-mono font-semibold uppercase tracking-widest mb-3.5">
+              <span className="w-1.5 h-1.5 rounded-full bg-brand-lime animate-pulse" />
+              MNRE Empaneled · Turnkey EPC Solutions
+            </div>
+            <h1 className="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl text-white tracking-tight leading-tight">
+              Engineered for High-Yield Performance.
+              <span className="block text-brand-lime font-bold mt-1">From 3 kW to 500MW+ Across 3 Continents.</span>
+            </h1>
+            <p className="font-body text-xs sm:text-sm md:text-base text-text-onDarkMuted mt-3 max-w-2xl mx-auto leading-relaxed text-justify">
+              Bankable solar architecture designed for extreme heat, verified generation, and regulatory compliance under PM Surya Ghar and PM-KUSUM.
+            </p>
+          </div>
+
+          {/* 6 Interactive Solution Sector Cards (Distinct 3x2 / 6-col Grid) */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-3.5 mb-6">
+            {[
+              {
+                id: 'rooftop',
+                icon: HomeIcon,
+                title: 'Rooftop Solar',
+                tag: 'Res & C&I',
+                highlight: 'Up to ₹78k Subsidy',
+              },
+              {
+                id: 'utility',
+                icon: Building2,
+                title: 'Utility-Scale',
+                tag: 'MW Solar Parks',
+                highlight: '21%+ Project IRR',
+              },
+              {
+                id: 'transmission',
+                icon: Zap,
+                title: 'Substations',
+                tag: '11kV / 33kV Lines',
+                highlight: 'CEIG Approved',
+              },
+              {
+                id: 'ev-charging',
+                icon: Battery,
+                title: 'EV Charging',
+                tag: 'Commercial Depots',
+                highlight: 'Solar-Coupled DC',
+              },
+              {
+                id: 'street-lights',
+                icon: Sun,
+                title: 'Street Lighting',
+                tag: 'Smart All-in-One',
+                highlight: 'LiFePO4 Storage',
+              },
+              {
+                id: 'agri-pumps',
+                icon: Droplets,
+                title: 'Agri Pumps',
+                tag: 'PM-KUSUM B & C',
+                highlight: 'Up to 60% DBT',
+              },
+            ].map((item) => {
+              const Icon = item.icon;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => {
+                    const el = document.getElementById(item.id);
+                    if (el) {
+                      const yOffset = -100;
+                      const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                      window.scrollTo({ top: y, behavior: 'smooth' });
+                    }
+                  }}
+                  className="group p-3.5 sm:p-4 rounded-2xl bg-[#1E2D26]/80 hover:bg-[#253930] border border-[#2B4234] hover:border-brand-lime/60 transition-all duration-300 text-left flex flex-col justify-between shadow-card hover:shadow-glow-lime/20"
+                >
+                  <div>
+                    <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-brand-forest/60 group-hover:bg-brand-lime group-hover:text-[#17231D] text-brand-lime flex items-center justify-center transition-colors mb-2.5">
+                      <Icon size={17} />
+                    </div>
+                    <div className="font-heading font-bold text-xs sm:text-sm text-white group-hover:text-brand-lime transition-colors leading-snug">
+                      {item.title}
+                    </div>
+                    <div className="font-body text-[11px] text-text-onDarkMuted mt-0.5">
+                      {item.tag}
+                    </div>
+                  </div>
+                  <div className="mt-3 pt-2.5 border-t border-white/5 flex items-center justify-between">
+                    <span className="text-[10px] font-mono font-medium text-brand-lime/90 group-hover:text-brand-lime">
+                      {item.highlight}
+                    </span>
+                    <ArrowRight size={11} className="text-[#A3B3AA] group-hover:text-brand-lime group-hover:translate-x-0.5 transition-all" />
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Action Buttons */}
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Link
+              to="/contact"
+              className="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-xl bg-brand-lime text-text-primary font-heading font-bold text-xs uppercase tracking-wider hover:bg-brand-limeHover transition-all shadow-glow-lime"
+            >
+              Request Technical Feasibility <ArrowRight size={14} />
+            </Link>
+            <a
+              href="https://wa.me/917239992778"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-xl bg-white/10 hover:bg-white/15 text-white font-heading font-semibold text-xs uppercase tracking-wider transition-colors border border-white/15"
+            >
+              <MessageCircle size={14} />
+              Instant WhatsApp Helpline
+            </a>
+          </div>
+        </section>
+
+        {/* Stats bar anchored at bottom of banner */}
+        <section className="relative z-10 bg-black/30 backdrop-blur-md border-t border-border-darkSubtle py-4 sm:py-5">
+          <div className="max-w-container mx-auto px-6">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+              {[
+                { metric: '500MW+', label: 'Across 3 Continents' },
+                { metric: '5000+', label: 'Residential Projects on Digital Platform' },
+                { metric: '1500+', label: 'Projects Booked' },
+                { metric: '1400+', label: 'Projects Completed' },
+              ].map((s) => (
+                <div key={s.metric} className="text-center">
+                  <div className="font-heading font-bold text-xl sm:text-2xl text-brand-lime">{s.metric}</div>
+                  <div className="font-body text-[11px] sm:text-xs text-text-onDarkMuted mt-0.5">{s.label}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
       </div>
 
-      {/* Decorative clean energy ambient glow */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-brand-lime/5 rounded-full blur-[120px] pointer-events-none" />
-
-      {/* Main Hero Content */}
-      <section className="relative z-10 max-w-[1248px] mx-auto px-4 sm:px-6 w-full pt-28 sm:pt-32 pb-6 my-auto">
-        {/* Header Block */}
-        <div className="text-center max-w-3xl mx-auto mb-7 sm:mb-8">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-lime/10 border border-brand-lime/25 text-brand-lime text-[11px] font-mono font-semibold uppercase tracking-widest mb-3.5">
-            <span className="w-1.5 h-1.5 rounded-full bg-brand-lime animate-pulse" />
-            MNRE Empaneled · Turnkey EPC Solutions
-          </div>
-          <h1 className="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl text-white tracking-tight leading-tight">
-            Engineered for High-Yield Performance.
-            <span className="block text-brand-lime font-bold mt-1">From 3 kW to 21+ MWp.</span>
-          </h1>
-          <p className="font-body text-xs sm:text-sm md:text-base text-text-onDarkMuted mt-3 max-w-2xl mx-auto leading-relaxed text-justify">
-            Bankable solar architecture designed for extreme heat, verified generation, and regulatory compliance under PM Surya Ghar and PM-KUSUM.
-          </p>
+      {/* Quick Service Anchor Navigation */}
+      <nav className="sticky top-16 sm:top-20 z-30 bg-[#17231D]/95 backdrop-blur-md border-t border-b border-border-darkSubtle py-2.5 px-6 shadow-md">
+        <div className="max-w-container mx-auto flex items-center justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar">
+          {SOLUTIONS.map((s) => (
+            <button
+              key={s.id}
+              type="button"
+              onClick={() => {
+                const el = document.getElementById(s.id);
+                if (el) {
+                  const yOffset = -100;
+                  const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                  window.scrollTo({ top: y, behavior: 'smooth' });
+                }
+              }}
+              className="px-3.5 py-1.5 rounded-full text-xs font-heading font-medium text-text-onDark hover:text-brand-lime hover:bg-white/10 transition-colors whitespace-nowrap flex-shrink-0"
+            >
+              {s.title}
+            </button>
+          ))}
         </div>
+      </nav>
 
-        {/* 6 Interactive Solution Sector Cards (Distinct 3x2 / 6-col Grid) */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-3.5 mb-6">
-          {[
-            {
-              id: 'rooftop',
-              icon: HomeIcon,
-              title: 'Rooftop Solar',
-              tag: 'Res & C&I',
-              highlight: 'Up to ₹78k Subsidy',
-            },
-            {
-              id: 'utility',
-              icon: Building2,
-              title: 'Utility-Scale',
-              tag: 'MW Solar Parks',
-              highlight: '21%+ Project IRR',
-            },
-            {
-              id: 'transmission',
-              icon: Zap,
-              title: 'Substations',
-              tag: '11kV / 33kV Lines',
-              highlight: 'CEIG Approved',
-            },
-            {
-              id: 'ev-charging',
-              icon: Battery,
-              title: 'EV Charging',
-              tag: 'Commercial Depots',
-              highlight: 'Solar-Coupled DC',
-            },
-            {
-              id: 'street-lights',
-              icon: Sun,
-              title: 'Street Lighting',
-              tag: 'Smart All-in-One',
-              highlight: 'LiFePO4 Storage',
-            },
-            {
-              id: 'agri-pumps',
-              icon: Droplets,
-              title: 'Agri Pumps',
-              tag: 'PM-KUSUM B & C',
-              highlight: 'Up to 60% DBT',
-            },
-          ].map((item) => {
-            const Icon = item.icon;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => {
-                  const el = document.getElementById(item.id);
-                  if (el) {
-                    const yOffset = -100;
-                    const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
-                    window.scrollTo({ top: y, behavior: 'smooth' });
-                  }
-                }}
-                className="group p-3.5 sm:p-4 rounded-2xl bg-[#1E2D26]/80 hover:bg-[#253930] border border-[#2B4234] hover:border-brand-lime/60 transition-all duration-300 text-left flex flex-col justify-between shadow-card hover:shadow-glow-lime/20"
-              >
-                <div>
-                  <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-brand-forest/60 group-hover:bg-brand-lime group-hover:text-[#17231D] text-brand-lime flex items-center justify-center transition-colors mb-2.5">
-                    <Icon size={17} />
+      {/* Solutions detail sections */}
+      {SOLUTIONS.map((sol, idx) => {
+        const isEven = idx % 2 === 0;
+        const Icon = sol.icon;
+        return (
+          <section
+            key={sol.id}
+            id={sol.id}
+            className={`py-20 md:py-28 ${isEven ? 'bg-surface-page' : 'bg-surface-dark'}`}
+          >
+            <div className="max-w-container mx-auto px-6">
+              <div className={`grid lg:grid-cols-2 gap-12 lg:gap-16 items-center ${!isEven ? 'lg:flex-row-reverse' : ''}`}>
+                {/* Text side */}
+                <div className={`flex flex-col gap-6 ${!isEven ? 'lg:order-2' : ''}`}>
+                  <div className="flex items-center gap-3">
+                    <div className={`w-10 h-10 rounded-xl flex items-center justify-center ${isEven ? 'bg-brand-forest/10' : 'bg-brand-lime/15'}`}>
+                      <Icon size={18} className={isEven ? 'text-brand-forest' : 'text-brand-lime'} />
+                    </div>
+                    <span className={`text-xs font-body font-semibold uppercase tracking-widest ${isEven ? 'text-text-eyebrow' : 'text-brand-lime'}`}>
+                      {sol.eyebrow}
+                    </span>
                   </div>
-                  <div className="font-heading font-bold text-xs sm:text-sm text-white group-hover:text-brand-lime transition-colors leading-snug">
-                    {item.title}
+                  <h2 className={`font-heading font-semibold text-3xl md:text-4xl leading-tight ${isEven ? 'text-text-primary' : 'text-text-onDark'}`}>
+                    {sol.title}
+                  </h2>
+                  <p className={`font-body text-base leading-relaxed text-justify ${isEven ? 'text-text-secondary' : 'text-text-onDarkMuted'}`}>
+                    {sol.desc}
+                  </p>
+
+                  {/* Features checklist */}
+                  <div className="flex flex-col gap-2.5">
+                    {sol.features.map((f) => (
+                      <div key={f} className="flex items-start gap-3">
+                        <CheckCircle size={15} className={`flex-shrink-0 mt-0.5 ${isEven ? 'text-brand-forest' : 'text-brand-lime'}`} />
+                        <span className={`font-body text-sm ${isEven ? 'text-text-secondary' : 'text-text-onDarkMuted'}`}>{f}</span>
+                      </div>
+                    ))}
                   </div>
-                  <div className="font-body text-[11px] text-text-onDarkMuted mt-0.5">
-                    {item.tag}
+
+                  <Link
+                    to="/contact"
+                    className={`mt-2 inline-flex items-center justify-center gap-2 h-12 px-6 rounded-xl font-body font-semibold text-sm transition-colors w-full sm:w-auto self-start ${isEven
+                        ? 'bg-brand-forest text-white hover:bg-brand-forestLight border border-brand-forest'
+                        : 'bg-brand-lime text-text-primary hover:bg-brand-limeHover'
+                      }`}
+                  >
+                    {sol.ctaLabel} <ArrowRight size={14} />
+                  </Link>
+                </div>
+
+                {/* Image + stats side */}
+                <div className={`flex flex-col gap-4 ${!isEven ? 'lg:order-1' : ''}`}>
+                  <div className="rounded-2xl overflow-hidden h-60 sm:h-72 md:h-96">
+                    <img
+                      src={asset(sol.image)}
+                      alt={sol.title}
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div className="grid grid-cols-3 gap-2 sm:gap-3">
+                    {sol.stats.map((s) => (
+                      <StatTile key={s.label} metric={s.metric} label={s.label} dark={!isEven} />
+                    ))}
                   </div>
                 </div>
-                <div className="mt-3 pt-2.5 border-t border-white/5 flex items-center justify-between">
-                  <span className="text-[10px] font-mono font-medium text-brand-lime/90 group-hover:text-brand-lime">
-                    {item.highlight}
-                  </span>
-                  <ArrowRight size={11} className="text-[#A3B3AA] group-hover:text-brand-lime group-hover:translate-x-0.5 transition-all" />
-                </div>
-              </button>
-            );
-          })}
-        </div>
+              </div>
+            </div>
+          </section>
+        );
+      })}
 
-        {/* Action Buttons */}
-        <div className="flex flex-wrap items-center justify-center gap-3">
-          <Link
-            to="/contact"
-            className="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-xl bg-brand-lime text-text-primary font-heading font-bold text-xs uppercase tracking-wider hover:bg-brand-limeHover transition-all shadow-glow-lime"
-          >
-            Request Technical Feasibility <ArrowRight size={14} />
-          </Link>
-          <a
-            href="https://wa.me/917239992778"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-xl bg-white/10 hover:bg-white/15 text-white font-heading font-semibold text-xs uppercase tracking-wider transition-colors border border-white/15"
-          >
-            <MessageCircle size={14} />
-            Instant WhatsApp Helpline
-          </a>
-        </div>
-      </section>
-
-      {/* Stats bar anchored at bottom of banner */}
-      <section className="relative z-10 bg-black/30 backdrop-blur-md border-t border-border-darkSubtle py-4 sm:py-5">
+      {/* Process section */}
+      <section className="bg-surface-page py-20 md:py-28">
         <div className="max-w-container mx-auto px-6">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
-            {[
-              { metric: '21+ MWp', label: 'Commissioned Capacity (3.4+ MWp Exec.)' },
-              { metric: '819+', label: 'Projects Delivered (917+ Booked)' },
-              { metric: 'Est. 2022', label: 'Jaipur HQ · SunScope Group' },
-              { metric: '7 States', label: 'RJ, UP, MP, PB, TS, KA & Delhi NCR' },
-            ].map((s) => (
-              <div key={s.metric} className="text-center">
-                <div className="font-heading font-bold text-xl sm:text-2xl text-brand-lime">{s.metric}</div>
-                <div className="font-body text-[11px] sm:text-xs text-text-onDarkMuted mt-0.5">{s.label}</div>
+          <SectionHeading
+            eyebrow="Our Process"
+            title="From Survey to Solar in 5 Steps"
+            subtitle="A streamlined, transparent process designed for maximum subsidy capture and zero downtime."
+            align="center"
+            className="mb-14"
+          />
+          <div className="grid md:grid-cols-5 gap-6">
+            {PROCESS_STEPS.map((step) => (
+              <div key={step.step} className="flex flex-col gap-3 text-center">
+                <div className="w-12 h-12 rounded-full bg-brand-forest text-white font-heading font-bold text-sm flex items-center justify-center mx-auto">
+                  {step.step}
+                </div>
+                <h3 className="font-heading font-semibold text-sm text-text-primary">{step.title}</h3>
+                <p className="font-body text-xs text-text-secondary leading-relaxed text-justify">{step.desc}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
-    </div>
 
-    {/* Quick Service Anchor Navigation */}
-    <nav className="sticky top-16 sm:top-20 z-30 bg-[#17231D]/95 backdrop-blur-md border-t border-b border-border-darkSubtle py-2.5 px-6 shadow-md">
-      <div className="max-w-container mx-auto flex items-center justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar">
-        {SOLUTIONS.map((s) => (
-          <button
-            key={s.id}
-            type="button"
-            onClick={() => {
-              const el = document.getElementById(s.id);
-              if (el) {
-                const yOffset = -100;
-                const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
-                window.scrollTo({ top: y, behavior: 'smooth' });
-              }
-            }}
-            className="px-3.5 py-1.5 rounded-full text-xs font-heading font-medium text-text-onDark hover:text-brand-lime hover:bg-white/10 transition-colors whitespace-nowrap flex-shrink-0"
-          >
-            {s.title}
-          </button>
-        ))}
-      </div>
-    </nav>
-
-    {/* Solutions detail sections */}
-    {SOLUTIONS.map((sol, idx) => {
-      const isEven = idx % 2 === 0;
-      const Icon = sol.icon;
-      return (
-        <section
-          key={sol.id}
-          id={sol.id}
-          className={`py-20 md:py-28 ${isEven ? 'bg-surface-page' : 'bg-surface-dark'}`}
-        >
-          <div className="max-w-container mx-auto px-6">
-            <div className={`grid lg:grid-cols-2 gap-12 lg:gap-16 items-center ${!isEven ? 'lg:flex-row-reverse' : ''}`}>
-              {/* Text side */}
-              <div className={`flex flex-col gap-6 ${!isEven ? 'lg:order-2' : ''}`}>
-                <div className="flex items-center gap-3">
-                  <div className={`w-10 h-10 rounded-xl flex items-center justify-center ${isEven ? 'bg-brand-forest/10' : 'bg-brand-lime/15'}`}>
-                    <Icon size={18} className={isEven ? 'text-brand-forest' : 'text-brand-lime'} />
-                  </div>
-                  <span className={`text-xs font-body font-semibold uppercase tracking-widest ${isEven ? 'text-text-eyebrow' : 'text-brand-lime'}`}>
-                    {sol.eyebrow}
-                  </span>
-                </div>
-                <h2 className={`font-heading font-semibold text-3xl md:text-4xl leading-tight ${isEven ? 'text-text-primary' : 'text-text-onDark'}`}>
-                  {sol.title}
-                </h2>
-                <p className={`font-body text-base leading-relaxed text-justify ${isEven ? 'text-text-secondary' : 'text-text-onDarkMuted'}`}>
-                  {sol.desc}
-                </p>
-
-                {/* Features checklist */}
-                <div className="flex flex-col gap-2.5">
-                  {sol.features.map((f) => (
-                    <div key={f} className="flex items-start gap-3">
-                      <CheckCircle size={15} className={`flex-shrink-0 mt-0.5 ${isEven ? 'text-brand-forest' : 'text-brand-lime'}`} />
-                      <span className={`font-body text-sm ${isEven ? 'text-text-secondary' : 'text-text-onDarkMuted'}`}>{f}</span>
-                    </div>
+      {/* FAQ section */}
+      <section id="solar-faq" className="bg-surface-dark py-20 md:py-28">
+        <div className="max-w-container mx-auto px-6">
+          <div className="grid lg:grid-cols-12 gap-12 items-start">
+            <div className="lg:col-span-5">
+              <SectionHeading
+                eyebrow="Frequently Asked Questions"
+                title="Common Questions About Solar"
+                dark
+                className="mb-6"
+              />
+              <p className="font-body text-sm text-text-onDarkMuted leading-relaxed text-justify">
+                Have questions regarding system sizing, net metering, subsidy documentation or commercial payback? Our engineering team is also available directly on WhatsApp.
+              </p>
+              <div className="flex flex-col gap-2 mt-6">
+                <span className="text-xs font-mono text-brand-lime font-bold uppercase tracking-wider">
+                  Filter by Category:
+                </span>
+                <div className="flex flex-wrap gap-2 pt-1">
+                  {FAQ_CATEGORIES.map((cat) => (
+                    <button
+                      key={cat}
+                      type="button"
+                      onClick={() => setActiveFaqCategory(cat)}
+                      className={`text-xs px-3 py-1.5 rounded-lg font-heading transition-colors ${activeFaqCategory === cat
+                          ? 'bg-brand-lime text-text-primary font-bold'
+                          : 'bg-white/10 hover:bg-white/20 text-white/80'
+                        }`}
+                    >
+                      {cat}
+                    </button>
                   ))}
                 </div>
+              </div>
 
-                <Link
-                  to="/contact"
-                  className={`mt-2 inline-flex items-center justify-center gap-2 h-12 px-6 rounded-xl font-body font-semibold text-sm transition-colors w-full sm:w-auto self-start ${
-                    isEven
-                      ? 'bg-brand-forest text-white hover:bg-brand-forestLight border border-brand-forest'
-                      : 'bg-brand-lime text-text-primary hover:bg-brand-limeHover'
-                  }`}
+              <div className="pt-6">
+                <a
+                  href="https://wa.me/917239992778"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 h-11 px-5 rounded-xl bg-brand-lime text-text-primary font-body font-semibold text-sm hover:bg-brand-limeHover transition-colors shadow-glow-lime"
                 >
-                  {sol.ctaLabel} <ArrowRight size={14} />
-                </Link>
+                  <MessageCircle size={14} />
+                  Ask Engineers on WhatsApp
+                </a>
               </div>
-
-              {/* Image + stats side */}
-              <div className={`flex flex-col gap-4 ${!isEven ? 'lg:order-1' : ''}`}>
-                <div className="rounded-2xl overflow-hidden h-60 sm:h-72 md:h-96">
-                  <img
-                    src={asset(sol.image)}
-                    alt={sol.title}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <div className="grid grid-cols-3 gap-2 sm:gap-3">
-                  {sol.stats.map((s) => (
-                    <StatTile key={s.label} metric={s.metric} label={s.label} dark={!isEven} />
-                  ))}
-                </div>
-              </div>
+            </div>
+            <div className="lg:col-span-7">
+              <FAQAccordion items={filteredFaqs} dark />
             </div>
           </div>
-        </section>
-      );
-    })}
-
-    {/* Process section */}
-    <section className="bg-surface-page py-20 md:py-28">
-      <div className="max-w-container mx-auto px-6">
-        <SectionHeading
-          eyebrow="Our Process"
-          title="From Survey to Solar in 5 Steps"
-          subtitle="A streamlined, transparent process designed for maximum subsidy capture and zero downtime."
-          align="center"
-          className="mb-14"
-        />
-        <div className="grid md:grid-cols-5 gap-6">
-          {PROCESS_STEPS.map((step) => (
-            <div key={step.step} className="flex flex-col gap-3 text-center">
-              <div className="w-12 h-12 rounded-full bg-brand-forest text-white font-heading font-bold text-sm flex items-center justify-center mx-auto">
-                {step.step}
-              </div>
-              <h3 className="font-heading font-semibold text-sm text-text-primary">{step.title}</h3>
-              <p className="font-body text-xs text-text-secondary leading-relaxed text-justify">{step.desc}</p>
-            </div>
-          ))}
         </div>
-      </div>
-    </section>
+      </section>
 
-    {/* FAQ section */}
-    <section id="solar-faq" className="bg-surface-dark py-20 md:py-28">
-      <div className="max-w-container mx-auto px-6">
-        <div className="grid lg:grid-cols-12 gap-12 items-start">
-          <div className="lg:col-span-5">
-            <SectionHeading
-              eyebrow="Frequently Asked Questions"
-              title="Common Questions About Solar"
-              dark
-              className="mb-6"
-            />
-            <p className="font-body text-sm text-text-onDarkMuted leading-relaxed text-justify">
-              Have questions regarding system sizing, net metering, subsidy documentation or commercial payback? Our engineering team is also available directly on WhatsApp.
-            </p>
-            <div className="flex flex-col gap-2 mt-6">
-              <span className="text-xs font-mono text-brand-lime font-bold uppercase tracking-wider">
-                Filter by Category:
-              </span>
-              <div className="flex flex-wrap gap-2 pt-1">
-                {FAQ_CATEGORIES.map((cat) => (
-                  <button
-                    key={cat}
-                    type="button"
-                    onClick={() => setActiveFaqCategory(cat)}
-                    className={`text-xs px-3 py-1.5 rounded-lg font-heading transition-colors ${
-                      activeFaqCategory === cat
-                        ? 'bg-brand-lime text-text-primary font-bold'
-                        : 'bg-white/10 hover:bg-white/20 text-white/80'
-                    }`}
-                  >
-                    {cat}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            <div className="pt-6">
-              <a
-                href="https://wa.me/917239992778"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 h-11 px-5 rounded-xl bg-brand-lime text-text-primary font-body font-semibold text-sm hover:bg-brand-limeHover transition-colors shadow-glow-lime"
-              >
-                <MessageCircle size={14} />
-                Ask Engineers on WhatsApp
-              </a>
-            </div>
-          </div>
-          <div className="lg:col-span-7">
-            <FAQAccordion items={filteredFaqs} dark />
+      {/* CTA */}
+      <section className="bg-brand-forest py-16">
+        <div className="max-w-container mx-auto px-6 text-center flex flex-col items-center gap-6">
+          <h2 className="font-heading font-bold text-3xl text-white">Ready to Go Solar?</h2>
+          <p className="font-body text-white/70 max-w-lg text-justify">
+            Get a free, no-obligation feasibility report from our engineers — with exact subsidy calculations for your location.
+          </p>
+          <div className="flex flex-wrap gap-3 justify-center">
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-2 h-12 px-8 rounded-xl bg-white text-brand-forest font-body font-semibold text-sm hover:bg-brand-lime transition-colors"
+            >
+              Get Free Feasibility Report <ArrowRight size={15} />
+            </Link>
+            <a
+              href="https://wa.me/917239992778"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 h-12 px-8 rounded-xl bg-brand-lime text-text-primary font-body font-semibold text-sm hover:bg-brand-limeHover transition-colors"
+            >
+              <MessageCircle size={15} />
+              WhatsApp Us
+            </a>
           </div>
         </div>
-      </div>
-    </section>
-
-    {/* CTA */}
-    <section className="bg-brand-forest py-16">
-      <div className="max-w-container mx-auto px-6 text-center flex flex-col items-center gap-6">
-        <h2 className="font-heading font-bold text-3xl text-white">Ready to Go Solar?</h2>
-        <p className="font-body text-white/70 max-w-lg text-justify">
-          Get a free, no-obligation feasibility report from our engineers — with exact subsidy calculations for your location.
-        </p>
-        <div className="flex flex-wrap gap-3 justify-center">
-          <Link
-            to="/contact"
-            className="inline-flex items-center gap-2 h-12 px-8 rounded-xl bg-white text-brand-forest font-body font-semibold text-sm hover:bg-brand-lime transition-colors"
-          >
-            Get Free Feasibility Report <ArrowRight size={15} />
-          </Link>
-          <a
-            href="https://wa.me/917239992778"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 h-12 px-8 rounded-xl bg-brand-lime text-text-primary font-body font-semibold text-sm hover:bg-brand-limeHover transition-colors"
-          >
-            <MessageCircle size={15} />
-            WhatsApp Us
-          </a>
-        </div>
-      </div>
-    </section>
-  </>
+      </section>
+    </>
   );
 };
 

@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { asset } from '../lib/assets';
 import { submitInquiryToEmail } from '../lib/mail';
-import { 
-  Search, ArrowRight, Clock, Shield, CheckCircle, 
+import {
+  Search, ArrowRight, Clock, Shield, CheckCircle,
   Phone, MessageCircle, TrendingUp, Sparkles, Zap
 } from 'lucide-react';
 
@@ -313,11 +313,10 @@ const Blog: React.FC = () => {
                   key={cat}
                   type="button"
                   onClick={() => setActiveCategory(cat)}
-                  className={`px-3.5 py-2 rounded-xl text-xs font-heading font-semibold transition-all border whitespace-nowrap flex-shrink-0 ${
-                    activeCategory === cat
+                  className={`px-3.5 py-2 rounded-xl text-xs font-heading font-semibold transition-all border whitespace-nowrap flex-shrink-0 ${activeCategory === cat
                       ? 'bg-[#005733] text-white border-[#005733] shadow-card'
                       : 'bg-white text-[#4E564F] border-[#E8EAE3] hover:border-[#005733]'
-                  }`}
+                    }`}
                 >
                   {cat}
                 </button>
@@ -344,54 +343,54 @@ const Blog: React.FC = () => {
             </div>
           ) : (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {filtered.map((article) => (
-              <article
-                key={article.title}
-                className="bg-white rounded-3xl border border-[#E8EAE3] overflow-hidden shadow-card hover:shadow-elevated transition-shadow flex flex-col justify-between group"
-              >
-                <div>
-                  <div className="h-48 overflow-hidden relative bg-[#E8EAE3]">
-                    <img
-                      src={asset(article.image)}
-                      alt={article.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <div className="absolute top-3 left-3 bg-[#17231D]/90 text-[#C5F176] text-[10px] font-mono font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider">
-                      {article.tag}
+              {filtered.map((article) => (
+                <article
+                  key={article.title}
+                  className="bg-white rounded-3xl border border-[#E8EAE3] overflow-hidden shadow-card hover:shadow-elevated transition-shadow flex flex-col justify-between group"
+                >
+                  <div>
+                    <div className="h-48 overflow-hidden relative bg-[#E8EAE3]">
+                      <img
+                        src={asset(article.image)}
+                        alt={article.title}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      />
+                      <div className="absolute top-3 left-3 bg-[#17231D]/90 text-[#C5F176] text-[10px] font-mono font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+                        {article.tag}
+                      </div>
+                      <div className="absolute bottom-3 right-3 bg-black/60 backdrop-blur-sm text-white text-[10px] font-mono px-2 py-0.5 rounded">
+                        {article.date}
+                      </div>
                     </div>
-                    <div className="absolute bottom-3 right-3 bg-black/60 backdrop-blur-sm text-white text-[10px] font-mono px-2 py-0.5 rounded">
-                      {article.date}
+
+                    <div className="p-6">
+                      <h3 className="font-heading font-bold text-base text-[#17231D] leading-snug group-hover:text-[#005733] transition-colors">
+                        {article.title}
+                      </h3>
+                      <p className="font-body text-xs text-[#4E564F] mt-2.5 leading-relaxed line-clamp-3 text-justify">
+                        {article.excerpt}
+                      </p>
                     </div>
                   </div>
 
-                  <div className="p-6">
-                    <h3 className="font-heading font-bold text-base text-[#17231D] leading-snug group-hover:text-[#005733] transition-colors">
-                      {article.title}
-                    </h3>
-                    <p className="font-body text-xs text-[#4E564F] mt-2.5 leading-relaxed line-clamp-3 text-justify">
-                      {article.excerpt}
-                    </p>
+                  <div className="px-6 pb-6 pt-3 border-t border-[#F0F2EB] flex items-center justify-between text-xs font-mono">
+                    <span className="text-[#6E776F] flex items-center gap-1">
+                      <Clock size={11} />
+                      {article.readTime}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        document.getElementById('archive')?.scrollIntoView({ behavior: 'smooth' });
+                      }}
+                      className="text-[#005733] font-bold hover:underline flex items-center gap-1"
+                    >
+                      <span>Explore More</span>
+                      <span>↗</span>
+                    </button>
                   </div>
-                </div>
-
-                <div className="px-6 pb-6 pt-3 border-t border-[#F0F2EB] flex items-center justify-between text-xs font-mono">
-                  <span className="text-[#6E776F] flex items-center gap-1">
-                    <Clock size={11} />
-                    {article.readTime}
-                  </span>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      document.getElementById('archive')?.scrollIntoView({ behavior: 'smooth' });
-                    }}
-                    className="text-[#005733] font-bold hover:underline flex items-center gap-1"
-                  >
-                    <span>Explore More</span>
-                    <span>↗</span>
-                  </button>
-                </div>
-              </article>
-            ))}
+                </article>
+              ))}
             </div>
           )}
         </div>

@@ -161,10 +161,10 @@ interface CityContextValue {
 
 const CityContext = createContext<CityContextValue>({
   activeCity: 'Lucknow',
-  setActiveCity: () => {},
+  setActiveCity: () => { },
   cityData: CITY_DETAILS.Lucknow,
   modalOpen: false,
-  setModalOpen: () => {},
+  setModalOpen: () => { },
 });
 
 export const CityProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {

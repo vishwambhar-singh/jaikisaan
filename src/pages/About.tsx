@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { asset } from '../lib/assets';
-import { 
-  ArrowRight, Award, Shield, TrendingUp, Users, Sun, CheckCircle, Zap, Leaf, 
+import {
+  ArrowRight, Award, Shield, TrendingUp, Users, Sun, CheckCircle, Zap, Leaf,
   Atom, Gauge, Wrench, Factory, Cpu, Phone, Mail, MapPin, MessageCircle, Star,
   ChevronLeft, ChevronRight
 } from 'lucide-react';
@@ -79,8 +79,8 @@ const HYDROGEN_CARDS = [
 const WHY_CHOOSE_JKS = [
   {
     icon: Award,
-    title: 'Proven Execution (917+ Booked)',
-    desc: '819+ projects delivered and 917+ booked across Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR, with 80+ projects under active construction.',
+    title: 'Proven Execution (1500+ Booked)',
+    desc: '1400+ projects completed, 1500+ projects booked, 5000+ residential projects on our digital platform, and 500MW+ across 3 continents spanning Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR.',
   },
   {
     icon: Cpu,
@@ -247,7 +247,7 @@ const About: React.FC = () => {
                     SunScope Group · Est. 2022 · Jaipur
                   </span>
                   <div className="font-heading font-extrabold text-xl mt-2">
-                    819+ Delivered · 21+ MWp Commissioned
+                    1400+ Completed · 500MW+ Across 3 Continents
                   </div>
                   <div className="text-xs font-mono text-gray-200 mt-1">
                     Serving RJ, UP, MP, Punjab, Telangana, Karnataka &amp; Delhi NCR
@@ -292,24 +292,24 @@ const About: React.FC = () => {
             {/* 4 Verified Corporate Execution Stats */}
             <div className="lg:col-span-5 grid grid-cols-2 gap-3 sm:gap-4">
               <div className="p-4 sm:p-6 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">2022</div>
-                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Year Established</div>
-                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">Jaipur HQ · SunScope Group</p>
+                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">500MW+</div>
+                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Across 3 Continents</div>
+                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">SunScope Group global solar portfolio</p>
               </div>
               <div className="p-4 sm:p-6 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">819+</div>
-                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Projects Delivered</div>
-                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">917+ booked · 80+ active</p>
+                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">5000+</div>
+                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Residential Projects</div>
+                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">Managed on digital platform</p>
               </div>
               <div className="p-4 sm:p-6 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">21+ MWp</div>
-                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Commissioned Scale</div>
-                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">3.4+ MWp under execution</p>
+                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">1500+</div>
+                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Projects Booked</div>
+                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">RJ, UP, MP, PB, TS, KA &amp; Delhi NCR</p>
               </div>
               <div className="p-4 sm:p-6 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">7 States</div>
-                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Core Regions Served</div>
-                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">RJ, UP, MP, PB, Telangana, Karnataka &amp; Delhi NCR</p>
+                <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">1400+</div>
+                <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Projects Completed</div>
+                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">15 Operational Hubs · Est. 2022</p>
               </div>
             </div>
           </div>
@@ -336,11 +336,10 @@ const About: React.FC = () => {
             {EVOLUTION_PHASES.map((phase) => (
               <div
                 key={phase.year}
-                className={`p-5 sm:p-6 rounded-2xl sm:rounded-3xl flex flex-col justify-between transition-all duration-300 ${
-                  phase.isDark
+                className={`p-5 sm:p-6 rounded-2xl sm:rounded-3xl flex flex-col justify-between transition-all duration-300 ${phase.isDark
                     ? 'bg-[#17231D] text-white border border-[#2B4234] shadow-elevated'
                     : 'bg-white text-[#1A1C19] border border-[#E8EAE3] shadow-card hover:shadow-elevated'
-                }`}
+                  }`}
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
@@ -631,7 +630,7 @@ const About: React.FC = () => {
         <div className="max-w-[1248px] mx-auto px-6">
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Left: Team Photo Slider */}
-            <div 
+            <div
               className="lg:col-span-7 relative rounded-3xl overflow-hidden shadow-elevated border border-[#E8EAE3] bg-neutral-900 aspect-[4/3] group"
               onMouseEnter={() => setIsTeamPaused(true)}
               onMouseLeave={() => setIsTeamPaused(false)}
@@ -639,9 +638,8 @@ const About: React.FC = () => {
               {TEAM_MOMENTS.map((item, idx) => (
                 <div
                   key={item.title}
-                  className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${
-                    idx === teamSlide ? 'opacity-100 z-10' : 'opacity-0 z-0 pointer-events-none'
-                  }`}
+                  className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${idx === teamSlide ? 'opacity-100 z-10' : 'opacity-0 z-0 pointer-events-none'
+                    }`}
                 >
                   <img
                     src={asset(item.image)}
@@ -679,9 +677,8 @@ const About: React.FC = () => {
                       key={i}
                       type="button"
                       onClick={() => setTeamSlide(i)}
-                      className={`h-2 rounded-full transition-all duration-300 ${
-                        i === teamSlide ? 'w-6 bg-brand-lime' : 'w-2 bg-white/40 hover:bg-white/70'
-                      }`}
+                      className={`h-2 rounded-full transition-all duration-300 ${i === teamSlide ? 'w-6 bg-brand-lime' : 'w-2 bg-white/40 hover:bg-white/70'
+                        }`}
                       aria-label={`Go to slide ${i + 1}`}
                     />
                   ))}
@@ -778,7 +775,7 @@ const About: React.FC = () => {
         <div className="max-w-[1248px] mx-auto px-6">
           <div className="rounded-3xl bg-[#1E2D26] border border-[#2B4234] p-6 sm:p-8 md:p-14 relative overflow-hidden shadow-elevated">
             <div className="absolute top-0 right-0 w-80 h-80 bg-brand-lime/10 rounded-full blur-3xl pointer-events-none" />
-            
+
             <div className="grid lg:grid-cols-12 gap-8 items-center relative z-10">
               <div className="lg:col-span-8 flex flex-col gap-4">
                 <span className="text-xs font-mono font-semibold text-brand-lime uppercase tracking-widest">

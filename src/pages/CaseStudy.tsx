@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { 
-  CheckCircle, ArrowLeft, Zap, TrendingUp, Shield, BarChart2, Cpu, 
+import {
+  CheckCircle, ArrowLeft, Zap, TrendingUp, Shield, BarChart2, Cpu,
   MapPin, Phone, Building2, Sliders, AlertTriangle, ArrowRight, Star,
   Download, Calendar, Share2, Leaf, DollarSign
 } from 'lucide-react';
@@ -140,7 +140,7 @@ const PROJECT_META: Record<string, {
     city: 'Jaipur, Rajasthan',
     savings: '₹9.37 Lakh Power + ₹18L Subsidy (62% Cost Recovered < 1 Yr)',
     discom: 'JVVNL Net-Metered · 110.6% Performance Ratio',
-    image: '/assets/images/hero_slide_1.webp',
+    image: '/assets/images/5db45a4e1ad928206d57e0afc7e7917f3d641b92.jpg',
   },
   'raghunathpura-pm-kusum': {
     title: 'Raghunathpura PM-KUSUM Solar Plant',
@@ -170,7 +170,7 @@ const PROJECT_META: Record<string, {
     city: 'Rajasthan',
     savings: '₹62+ Lakh/yr Est.',
     discom: 'DISCOM Net-Metered & Commissioned',
-    image: '/assets/images/hero_slide_3.webp',
+    image: '/assets/images/3536b27373790bd7e3ddb998a06a4773cb36f160.jpg',
   },
   'hakimi-rope': {
     title: 'Hakimi Rope Manufacturing Solar Plant',
@@ -190,7 +190,7 @@ const PROJECT_META: Record<string, {
     city: 'Rajasthan',
     savings: '₹52+ Lakh/yr Est.',
     discom: 'DISCOM Net-Metered & Commissioned',
-    image: '/assets/images/8d3210a274b9a82f6bc7b88ce3706382e20c9bb7.jpg',
+    image: '/assets/images/d8f6e6db860f855061af7ffb3ea2b93e772c633c.jpg',
   },
   'marudhar-minerals': {
     title: 'Marudhar Minerals Industrial Plant',
@@ -200,7 +200,7 @@ const PROJECT_META: Record<string, {
     city: 'Rajasthan',
     savings: '₹52+ Lakh/yr Est.',
     discom: 'DISCOM Net-Metered & Commissioned',
-    image: '/assets/images/91fff17c130fbfe7684a3e0e7fe83e3d5ca439c3.jpg',
+    image: '/assets/images/473edd850635f5188ef73d455ef3fc48ae0f9c5d.jpg',
   },
   'bhartiya-public-school-sikar': {
     title: 'Bhartiya Public School Institutional Solar',
@@ -210,7 +210,7 @@ const PROJECT_META: Record<string, {
     city: 'Sikar, Rajasthan',
     savings: '₹27+ Lakh/yr Est.',
     discom: 'AVVNL Net-Metered & Commissioned',
-    image: '/assets/images/hero_slide_2.webp',
+    image: '/assets/images/bhartiya-school-sikar.jpg',
   },
   'bhartiya-engineering-college-sikar': {
     title: 'Bhartiya Engineering College Solar Campus',
@@ -220,7 +220,7 @@ const PROJECT_META: Record<string, {
     city: 'Sikar, Rajasthan',
     savings: '₹22+ Lakh/yr Est.',
     discom: 'AVVNL Net-Metered & Commissioned',
-    image: '/assets/images/709f7acc5449a720085baaeae6b5d101de5ffa01.jpg',
+    image: '/assets/images/bhartiya-college-sikar.jpg',
   },
   'bhartiya-public-school-laxmangarh': {
     title: 'Bhartiya Public School Laxmangarh Solar',
@@ -230,7 +230,7 @@ const PROJECT_META: Record<string, {
     city: 'Laxmangarh, Rajasthan',
     savings: '₹21+ Lakh/yr Est.',
     discom: 'AVVNL Net-Metered & Commissioned',
-    image: '/assets/images/final_commercial.webp',
+    image: '/assets/images/bhartiya-school-laxmangarh.jpg',
   },
   'shri-om-alloys': {
     title: 'Shri Om Alloys Industrial Rooftop',
@@ -281,6 +281,56 @@ const PROJECT_META: Record<string, {
     savings: '₹38.4 Lakh/yr',
     discom: 'KESCO Net-Metered & Commissioned',
     image: '/assets/images/8349f6c272bb152837fe32fc71728bde82a71960.jpg',
+  },
+  'deepak-enterprises': {
+    title: 'Deepak Enterprises Business Rooftop',
+    capacity: '40 kWp',
+    facilityType: 'Commercial & Retail',
+    client: 'Deepak Enterprises',
+    city: 'Rajasthan',
+    savings: '₹6.6 Lakh/yr Est.',
+    discom: 'DISCOM Net-Metered & Commissioned',
+    image: '/assets/images/709f7acc5449a720085baaeae6b5d101de5ffa01.jpg',
+  },
+  'sharad-purohit-hotel': {
+    title: 'Mr. Sharad Purohit Hospitality Solar Installation',
+    capacity: '20 kWp',
+    facilityType: 'Hospitality & Commercial',
+    client: 'Hotel The Grand Manmuralidhar',
+    city: 'Rajasthan',
+    savings: '₹3.36 Lakh/yr Est.',
+    discom: 'DISCOM Net-Metered & Commissioned',
+    image: '/assets/images/766e70fb79bc4f528d51955d28ba5eb5847f85b2.jpg',
+  },
+  'kapil-agrawal-rooftop': {
+    title: 'Mr. Kapil Agrawal Residential Rooftop',
+    capacity: '12 kWp',
+    facilityType: 'Residential Rooftop',
+    client: 'Mr. Kapil Agrawal',
+    city: 'Jaipur, Rajasthan',
+    savings: '₹2.22 Lakh/yr Est.',
+    discom: 'JVVNL Net-Metered & Commissioned',
+    image: '/assets/images/93afca6b07cac7330b2afb02d1260e46dcc0c19d.jpg',
+  },
+  'rajesh-chopra-solar': {
+    title: 'Mr. Rajesh Chopra Rooftop Solar',
+    capacity: '10 kWp',
+    facilityType: 'Residential Rooftop',
+    client: 'Mr. Rajesh Chopra',
+    city: 'Rajasthan',
+    savings: '₹1.68 Lakh/yr Est.',
+    discom: 'DISCOM Net-Metered & Commissioned',
+    image: '/assets/images/041b0b41d4ba4d7cdb31074d9ef7d96101bca018.jpg',
+  },
+  'mk-goyal-solar': {
+    title: 'Mr. M. K. Goyal Rooftop Solar',
+    capacity: '8 kWp',
+    facilityType: 'Residential Rooftop',
+    client: 'Mr. M. K. Goyal',
+    city: 'Rajasthan',
+    savings: '₹1.38 Lakh/yr Est.',
+    discom: 'DISCOM Net-Metered & Commissioned',
+    image: '/assets/images/3712df8d0ed3a730f764212b2da268c26dd7890b.jpg',
   },
 };
 
@@ -354,10 +404,10 @@ const CaseStudy: React.FC = () => {
                 <Calendar size={14} />
                 Schedule Plant Walkthrough
               </Link>
-              <button 
+              <button
                 onClick={() => {
                   if (navigator.share) {
-                    navigator.share({ title: currentProject.title, url: window.location.href }).catch(() => {});
+                    navigator.share({ title: currentProject.title, url: window.location.href }).catch(() => { });
                   } else {
                     navigator.clipboard.writeText(window.location.href);
                     alert('Project link copied to clipboard!');
@@ -406,11 +456,9 @@ const CaseStudy: React.FC = () => {
             ].map((m, i) => (
               <div
                 key={m.eyebrow}
-                className={`p-4 sm:p-6 flex flex-col gap-1 sm:gap-1.5 ${
-                  i % 2 === 0 ? 'border-r border-[#E8EAE3]' : 'lg:border-r lg:border-[#E8EAE3]'
-                } ${i < 2 ? 'border-b lg:border-b-0 border-[#E8EAE3]' : ''} ${
-                  i === 2 ? 'lg:border-r border-[#E8EAE3]' : ''
-                }`}
+                className={`p-4 sm:p-6 flex flex-col gap-1 sm:gap-1.5 ${i % 2 === 0 ? 'border-r border-[#E8EAE3]' : 'lg:border-r lg:border-[#E8EAE3]'
+                  } ${i < 2 ? 'border-b lg:border-b-0 border-[#E8EAE3]' : ''} ${i === 2 ? 'lg:border-r border-[#E8EAE3]' : ''
+                  }`}
               >
                 <div className="text-[9px] sm:text-[10px] font-mono font-semibold text-[#6E776F] uppercase tracking-wider truncate">
                   {m.eyebrow}
@@ -434,11 +482,10 @@ const CaseStudy: React.FC = () => {
                 <button
                   key={tab.id}
                   onClick={() => setActiveTab(tab.id)}
-                  className={`flex-shrink-0 px-3.5 sm:px-4 py-3 sm:py-3.5 text-[11px] sm:text-xs font-heading font-semibold border-b-2 transition-all whitespace-nowrap ${
-                    activeTab === tab.id
+                  className={`flex-shrink-0 px-3.5 sm:px-4 py-3 sm:py-3.5 text-[11px] sm:text-xs font-heading font-semibold border-b-2 transition-all whitespace-nowrap ${activeTab === tab.id
                       ? 'border-[#005733] text-[#005733]'
                       : 'border-transparent text-[#4E564F] hover:text-[#17231D] hover:border-[#C8D0C3]'
-                  }`}
+                    }`}
                 >
                   {tab.label}
                 </button>

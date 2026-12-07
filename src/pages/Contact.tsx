@@ -570,8 +570,8 @@ const Contact: React.FC = () => {
                 key={tab}
                 onClick={() => setActiveFilter(tab)}
                 className={`px-4 py-2 rounded-xl text-xs font-heading font-semibold transition-all border whitespace-nowrap flex-shrink-0 ${activeFilter === tab
-                    ? 'bg-[#005733] text-white border-[#005733] shadow-card'
-                    : 'bg-white text-[#4E564F] border-[#E8EAE3] hover:border-[#005733]'
+                  ? 'bg-[#005733] text-white border-[#005733] shadow-card'
+                  : 'bg-white text-[#4E564F] border-[#E8EAE3] hover:border-[#005733]'
                   }`}
               >
                 {tab}

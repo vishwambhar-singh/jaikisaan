@@ -97,9 +97,8 @@ const HeroSection: React.FC = () => {
         {HERO_SLIDES.map((s, idx) => (
           <div
             key={s.id}
-            className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
-              idx === currentSlide ? 'opacity-35 scale-100' : 'opacity-0 scale-105 pointer-events-none'
-            } transform transition-transform duration-[6000ms]`}
+            className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${idx === currentSlide ? 'opacity-35 scale-100' : 'opacity-0 scale-105 pointer-events-none'
+              } transform transition-transform duration-[6000ms]`}
           >
             <img
               src={asset(s.image)}
@@ -200,9 +199,8 @@ const HeroSection: React.FC = () => {
                     type="button"
                     onClick={() => setCurrentSlide(idx)}
                     aria-label={`Go to slide ${idx + 1}`}
-                    className={`h-2 rounded-full transition-all duration-300 ${
-                      idx === currentSlide ? 'w-8 bg-brand-lime' : 'w-2 bg-white/20 hover:bg-white/40'
-                    }`}
+                    className={`h-2 rounded-full transition-all duration-300 ${idx === currentSlide ? 'w-8 bg-brand-lime' : 'w-2 bg-white/20 hover:bg-white/40'
+                      }`}
                   />
                 ))}
               </div>
@@ -213,30 +211,38 @@ const HeroSection: React.FC = () => {
               </span>
             </div>
 
-            {/* Telemetry quick metrics strip from Verified Company Data */}
-            <div className="grid grid-cols-3 gap-2 sm:gap-3 pt-4 border-t border-white/10 max-w-lg">
+            {/* Telemetry quick metrics strip */}
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-white/10 max-w-2xl">
               <div>
                 <div className="font-heading font-bold text-xl sm:text-2xl text-white">
-                  21+ MWp
+                  500MW+
                 </div>
-                <div className="text-[9px] sm:text-[11px] font-mono text-[#A3B3AA] uppercase mt-0.5 leading-tight">
-                  Commissioned Capacity
+                <div className="text-[9px] sm:text-[10px] font-mono text-[#A3B3AA] uppercase mt-0.5 leading-tight">
+                  Across 3 Continents
                 </div>
               </div>
               <div>
                 <div className="font-heading font-bold text-xl sm:text-2xl text-brand-lime">
-                  819+
+                  5000+
                 </div>
-                <div className="text-[9px] sm:text-[11px] font-mono text-[#A3B3AA] uppercase mt-0.5 leading-tight">
-                  Projects Delivered
+                <div className="text-[9px] sm:text-[10px] font-mono text-[#A3B3AA] uppercase mt-0.5 leading-tight">
+                  Residential Projects on Digital Platform
                 </div>
               </div>
               <div>
                 <div className="font-heading font-bold text-xl sm:text-2xl text-white">
-                  Est. 2022
+                  1500+
                 </div>
-                <div className="text-[9px] sm:text-[11px] font-mono text-[#A3B3AA] uppercase mt-0.5 leading-tight">
-                  Jaipur HQ · 7 States
+                <div className="text-[9px] sm:text-[10px] font-mono text-[#A3B3AA] uppercase mt-0.5 leading-tight">
+                  Projects Booked
+                </div>
+              </div>
+              <div>
+                <div className="font-heading font-bold text-xl sm:text-2xl text-brand-lime">
+                  1400+
+                </div>
+                <div className="text-[9px] sm:text-[10px] font-mono text-[#A3B3AA] uppercase mt-0.5 leading-tight">
+                  Projects Completed
                 </div>
               </div>
             </div>
@@ -252,9 +258,8 @@ const HeroSection: React.FC = () => {
                     key={s.id}
                     src={asset(s.image)}
                     alt={s.alt}
-                    className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-in-out ${
-                      idx === currentSlide ? 'opacity-100 scale-100' : 'opacity-0 scale-105 pointer-events-none'
-                    }`}
+                    className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-in-out ${idx === currentSlide ? 'opacity-100 scale-100' : 'opacity-0 scale-105 pointer-events-none'
+                      }`}
                   />
                 ))}
                 <div className="absolute inset-0 bg-gradient-to-t from-[#1A2820] via-black/20 to-transparent" />
@@ -611,7 +616,7 @@ const SolutionsSection: React.FC = () => (
 const WHY_US_CARDS = [
   {
     title: 'Proven Execution',
-    desc: '819+ projects delivered and 917+ booked (with 80+ under construction) and 21+ MWp commissioned across our growing multi-state presence.',
+    desc: '1400+ projects completed, 1500+ projects booked, 5000+ residential projects on our digital platform, and 500MW+ delivered across 3 continents.',
   },
   {
     title: 'Technology Enabled',
@@ -692,8 +697,8 @@ const ProjectShowcaseSection: React.FC = () => {
                 key={item}
                 onClick={() => setFilter(item)}
                 className={`px-4 py-2 rounded-xl text-xs font-heading font-semibold transition-colors whitespace-nowrap flex-shrink-0 ${filter === item
-                    ? 'bg-brand-forest text-white'
-                    : 'bg-white text-[#3F4942] border border-[#E8EAE3] hover:border-brand-forest'
+                  ? 'bg-brand-forest text-white'
+                  : 'bg-white text-[#3F4942] border border-[#E8EAE3] hover:border-brand-forest'
                   }`}
               >
                 {item}
@@ -708,7 +713,7 @@ const ProjectShowcaseSection: React.FC = () => {
           <div className="lg:col-span-7 rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow flex flex-col group">
             <div className="h-80 sm:h-96 lg:h-[460px] relative overflow-hidden">
               <img
-                src={asset('/assets/images/4b32d6572f27140e9aa913f6fb658bc5ccec5938.jpg')}
+                src={asset('/assets/images/5db45a4e1ad928206d57e0afc7e7917f3d641b92.jpg')}
                 alt="UDB Harmony 100 kWp Residential Group Housing Society"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
@@ -821,13 +826,13 @@ const SustainabilitySection: React.FC = () => (
         </p>
       </div>
 
-      {/* 4 Real Metrics in a Row */}
+      {/* 4 Metrics in a Row */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
         {[
-          { metric: '21+ MWp', label: 'Commissioned Capacity', sub: '3.4+ MWp Under Execution' },
-          { metric: '819+', label: 'Projects Delivered', sub: '917+ Projects Booked' },
-          { metric: '80+', label: 'Under Construction', sub: 'Active Site Rollout' },
-          { metric: '7 States', label: 'RJ, UP, MP, PB, TS, KA & Delhi', sub: '15 Regional Hubs Nationwide' },
+          { metric: '500MW+', label: 'Across 3 Continents', sub: 'SunScope Global Solar Scale' },
+          { metric: '5000+', label: 'Residential Projects', sub: 'On Digital Platform' },
+          { metric: '1500+', label: 'Projects Booked', sub: 'Across 7 Indian States & NCR' },
+          { metric: '1400+', label: 'Projects Completed', sub: 'Active Site Rollout & Telemetry' },
         ].map((item) => (
           <div
             key={item.label}

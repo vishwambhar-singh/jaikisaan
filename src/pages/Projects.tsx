@@ -1,13 +1,39 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  ArrowRight, MapPin, Zap, Building2, Search, X, Phone, CheckCircle, 
-  Star, Award, Shield, Compass, Radio, Droplets, Sun, Layers 
+import {
+  ArrowRight, MapPin, Zap, Building2, Search, X, Phone, CheckCircle,
+  Star, Award, Shield, Compass, Radio, Droplets, Sun, Layers
 } from 'lucide-react';
 import { useCity } from '../context/CityContext';
 import { asset } from '../lib/assets';
 
-// ─── Verified Commissioned Projects & Flagship Portfolio (21+ MWp Total) ──────
+// ─── Helper: Format Commissioning Date & Calculate Total Lifetime Savings ──────
+const REFERENCE_TODAY = new Date();
+
+function formatCommissionDate(iso: string): string {
+  return new Date(iso).toLocaleDateString('en-IN', {
+    day: '2-digit',
+    month: 'short',
+    year: 'numeric',
+  });
+}
+
+function calculateTotalSavings(monthlyRateLakhs: number, commissionedISO: string): string {
+  const start = new Date(commissionedISO);
+  const diffDays = Math.max(30, (REFERENCE_TODAY.getTime() - start.getTime()) / (1000 * 60 * 60 * 24));
+  const months = diffDays / 30.4375;
+  const totalLakhs = monthlyRateLakhs * months;
+  if (totalLakhs >= 100) {
+    return `₹${(totalLakhs / 100).toFixed(2)} Cr`;
+  }
+  if (totalLakhs >= 1) {
+    return `₹${totalLakhs.toFixed(1)} Lakh`;
+  }
+  const rupees = Math.round((totalLakhs * 100000) / 100) * 100;
+  return `₹${rupees.toLocaleString('en-IN')}`;
+}
+
+// ─── Commissioned Projects & Flagship Portfolio ───────────────────────────────
 const ALL_PROJECTS = [
   {
     title: 'Raghunathpura PM-KUSUM Solar Plant',
@@ -15,13 +41,12 @@ const ALL_PROJECTS = [
     facilityType: 'PM-KUSUM Feeder Project',
     client: 'PM-KUSUM Agricultural Cluster',
     city: 'Rajasthan',
-    monthlySavings: 'Clean Feeder Power',
+    monthlyRateLakhs: 21.0,
     image: '/assets/images/86f4a949d08f6296a12f8e095d8f906c5f5481b1.jpg',
     slug: 'raghunathpura-pm-kusum',
     segment: 'PM-KUSUM',
-    uptime: '100%',
-    irr: 'Flagship',
-    payback: 'Feeder Grid',
+    cuf: '16.8%',
+    commissioningDate: '2024-04-18',
   },
   {
     title: 'Naredi Group (3 Industrial Projects)',
@@ -29,13 +54,12 @@ const ALL_PROJECTS = [
     facilityType: 'Industrial',
     client: 'Naredi Group',
     city: 'Rajasthan',
-    monthlySavings: 'Industrial Yield',
+    monthlyRateLakhs: 13.2,
     image: '/assets/images/4bb4436fda7c0f69c46e53acc7f3be717b2b1624.jpg',
     slug: 'naredi-group',
     segment: 'Industrial',
-    uptime: '99.6%',
-    irr: '21.8%',
-    payback: '3.2 yrs',
+    cuf: '16.5%',
+    commissioningDate: '2024-06-11',
   },
   {
     title: 'EMGEE Industries Solar Plant',
@@ -43,13 +67,12 @@ const ALL_PROJECTS = [
     facilityType: 'Industrial',
     client: 'EMGEE Industries',
     city: 'Rajasthan',
-    monthlySavings: '₹5.2+ Lakh',
-    image: '/assets/images/hero_slide_3.webp',
+    monthlyRateLakhs: 5.2,
+    image: '/assets/images/3536b27373790bd7e3ddb998a06a4773cb36f160.jpg',
     slug: 'emgee-industries',
     segment: 'Industrial',
-    uptime: '99.5%',
-    irr: '21.2%',
-    payback: '3.3 yrs',
+    cuf: '16.4%',
+    commissioningDate: '2024-08-22',
   },
   {
     title: 'Hakimi Rope Industrial Rooftop',
@@ -57,13 +80,12 @@ const ALL_PROJECTS = [
     facilityType: 'Industrial',
     client: 'Hakimi Rope',
     city: 'Rajasthan',
-    monthlySavings: '₹5.0+ Lakh',
+    monthlyRateLakhs: 5.0,
     image: '/assets/images/5be129ff0eab27a57ee6c861001a327d9c19cd89.jpg',
     slug: 'hakimi-rope',
     segment: 'Industrial',
-    uptime: '99.5%',
-    irr: '21.0%',
-    payback: '3.3 yrs',
+    cuf: '16.2%',
+    commissioningDate: '2024-10-09',
   },
   {
     title: 'Shakambari Minerals Solar EPC',
@@ -71,13 +93,12 @@ const ALL_PROJECTS = [
     facilityType: 'Industrial',
     client: 'Shakambari Minerals',
     city: 'Rajasthan',
-    monthlySavings: '₹4.4+ Lakh',
-    image: '/assets/images/8d3210a274b9a82f6bc7b88ce3706382e20c9bb7.jpg',
+    monthlyRateLakhs: 4.4,
+    image: '/assets/images/d8f6e6db860f855061af7ffb3ea2b93e772c633c.jpg',
     slug: 'shakambari-minerals',
     segment: 'Industrial',
-    uptime: '99.4%',
-    irr: '20.8%',
-    payback: '3.4 yrs',
+    cuf: '15.9%',
+    commissioningDate: '2024-11-27',
   },
   {
     title: 'Marudhar Minerals Solar Array',
@@ -85,13 +106,12 @@ const ALL_PROJECTS = [
     facilityType: 'Industrial',
     client: 'Marudhar Minerals',
     city: 'Rajasthan',
-    monthlySavings: '₹4.4+ Lakh',
-    image: '/assets/images/91fff17c130fbfe7684a3e0e7fe83e3d5ca439c3.jpg',
+    monthlyRateLakhs: 4.4,
+    image: '/assets/images/473edd850635f5188ef73d455ef3fc48ae0f9c5d.jpg',
     slug: 'marudhar-minerals',
     segment: 'Industrial',
-    uptime: '99.4%',
-    irr: '20.8%',
-    payback: '3.4 yrs',
+    cuf: '16.1%',
+    commissioningDate: '2025-01-16',
   },
   {
     title: 'Bhartiya Public School, Sikar',
@@ -99,13 +119,12 @@ const ALL_PROJECTS = [
     facilityType: 'Institutional / Education',
     client: 'Bhartiya Public School',
     city: 'Sikar, Rajasthan',
-    monthlySavings: '₹2.3+ Lakh',
-    image: '/assets/images/hero_slide_2.webp',
+    monthlyRateLakhs: 2.3,
+    image: '/assets/images/bhartiya-school-sikar.jpg',
     slug: 'bhartiya-public-school-sikar',
     segment: 'Institutional',
-    uptime: '99.6%',
-    irr: '20.4%',
-    payback: '3.4 yrs',
+    cuf: '15.8%',
+    commissioningDate: '2025-03-08',
   },
   {
     title: 'Mr. Vikas Data Large Rooftop Solar',
@@ -113,13 +132,12 @@ const ALL_PROJECTS = [
     facilityType: 'Commercial & Cold Chain',
     client: 'Mr. Vikas Data',
     city: 'Jaipur, Rajasthan',
-    monthlySavings: '₹1.83 Lakh',
+    monthlyRateLakhs: 1.83,
     image: '/assets/images/aa80d82cedafbd1508c328b9e5f2754a3eb14919.jpg',
     slug: 'vikas-cold-storage',
     segment: 'Commercial',
-    uptime: '99.8%',
-    irr: '21.4%',
-    payback: '3.2 yrs',
+    cuf: '16.7%',
+    commissioningDate: '2024-05-19',
   },
   {
     title: 'Bhartiya Engineering College, Sikar',
@@ -127,13 +145,12 @@ const ALL_PROJECTS = [
     facilityType: 'Institutional / Education',
     client: 'Bhartiya Engineering College',
     city: 'Sikar, Rajasthan',
-    monthlySavings: '₹1.85 Lakh',
-    image: '/assets/images/709f7acc5449a720085baaeae6b5d101de5ffa01.jpg',
+    monthlyRateLakhs: 1.85,
+    image: '/assets/images/bhartiya-college-sikar.jpg',
     slug: 'bhartiya-engineering-college-sikar',
     segment: 'Institutional',
-    uptime: '99.5%',
-    irr: '20.0%',
-    payback: '3.5 yrs',
+    cuf: '15.6%',
+    commissioningDate: '2025-05-24',
   },
   {
     title: 'Bhartiya Public School, Laxmangarh',
@@ -141,13 +158,12 @@ const ALL_PROJECTS = [
     facilityType: 'Institutional / Education',
     client: 'Bhartiya Public School',
     city: 'Laxmangarh, Rajasthan',
-    monthlySavings: '₹1.75 Lakh',
-    image: '/assets/images/final_commercial.webp',
+    monthlyRateLakhs: 1.75,
+    image: '/assets/images/bhartiya-school-laxmangarh.jpg',
     slug: 'bhartiya-public-school-laxmangarh',
     segment: 'Institutional',
-    uptime: '99.5%',
-    irr: '19.9%',
-    payback: '3.5 yrs',
+    cuf: '15.5%',
+    commissioningDate: '2025-07-12',
   },
   {
     title: 'UDB Harmony Residential Society',
@@ -155,13 +171,12 @@ const ALL_PROJECTS = [
     facilityType: 'Residential Group Housing',
     client: 'UDB Harmony Society',
     city: 'Jaipur, Rajasthan',
-    monthlySavings: '₹9.37 Lakh Value',
-    image: '/assets/images/hero_slide_1.webp',
+    monthlyRateLakhs: 0.94,
+    image: '/assets/images/5db45a4e1ad928206d57e0afc7e7917f3d641b92.jpg',
     slug: 'udb-harmony',
     segment: 'Residential',
-    uptime: '110.6% PR',
-    irr: '62% <1 Yr',
-    payback: '< 1.6 yrs',
+    cuf: '16.9%',
+    commissioningDate: '2025-02-14',
   },
   {
     title: 'Shri Om Alloys Industrial Rooftop',
@@ -169,13 +184,12 @@ const ALL_PROJECTS = [
     facilityType: 'Industrial',
     client: 'Shri Om Alloys',
     city: 'Rajasthan',
-    monthlySavings: '₹1.05 Lakh',
+    monthlyRateLakhs: 1.05,
     image: '/assets/images/0019f8090728c6f432e84cd7cf886ecf866928b6.jpg',
     slug: 'shri-om-alloys',
     segment: 'Industrial',
-    uptime: '99.3%',
-    irr: '19.5%',
-    payback: '3.6 yrs',
+    cuf: '15.7%',
+    commissioningDate: '2025-09-05',
   },
   {
     title: 'Deepak Enterprises Business Rooftop',
@@ -183,13 +197,12 @@ const ALL_PROJECTS = [
     facilityType: 'Commercial',
     client: 'Deepak Enterprises',
     city: 'Rajasthan',
-    monthlySavings: '₹55,000',
-    image: '/assets/images/8349f6c272bb152837fe32fc71728bde82a71960.jpg',
+    monthlyRateLakhs: 0.55,
+    image: '/assets/images/709f7acc5449a720085baaeae6b5d101de5ffa01.jpg',
     slug: 'deepak-enterprises',
     segment: 'Commercial',
-    uptime: '99.5%',
-    irr: '20.2%',
-    payback: '3.4 yrs',
+    cuf: '16.0%',
+    commissioningDate: '2025-11-18',
   },
   {
     title: 'Mr. Sharad Purohit Solar Installation',
@@ -197,13 +210,12 @@ const ALL_PROJECTS = [
     facilityType: 'Commercial',
     client: 'Hotel The Grand Manmuralidhar',
     city: 'Rajasthan',
-    monthlySavings: '₹28,000',
-    image: '/assets/images/hero_slide_4.webp',
+    monthlyRateLakhs: 0.28,
+    image: '/assets/images/766e70fb79bc4f528d51955d28ba5eb5847f85b2.jpg',
     slug: 'sharad-purohit-hotel',
     segment: 'Commercial',
-    uptime: '99.4%',
-    irr: '19.8%',
-    payback: '3.5 yrs',
+    cuf: '15.4%',
+    commissioningDate: '2026-01-25',
   },
   {
     title: 'Mr. Kapil Agrawal Residential Rooftop',
@@ -211,13 +223,12 @@ const ALL_PROJECTS = [
     facilityType: 'Residential Rooftop',
     client: 'Mr. Kapil Agrawal',
     city: 'Jaipur, Rajasthan',
-    monthlySavings: '₹18,500',
-    image: '/assets/images/final_residential.webp',
+    monthlyRateLakhs: 0.185,
+    image: '/assets/images/93afca6b07cac7330b2afb02d1260e46dcc0c19d.jpg',
     slug: 'kapil-agrawal-rooftop',
     segment: 'Residential',
-    uptime: '99.2%',
-    irr: '18.6%',
-    payback: '3.8 yrs',
+    cuf: '16.3%',
+    commissioningDate: '2026-03-14',
   },
   {
     title: 'Mr. Rajesh Chopra Rooftop Solar',
@@ -225,13 +236,12 @@ const ALL_PROJECTS = [
     facilityType: 'Residential Rooftop',
     client: 'Mr. Rajesh Chopra',
     city: 'Rajasthan',
-    monthlySavings: '₹14,000',
+    monthlyRateLakhs: 0.14,
     image: '/assets/images/041b0b41d4ba4d7cdb31074d9ef7d96101bca018.jpg',
     slug: 'rajesh-chopra-solar',
     segment: 'Residential',
-    uptime: '99.1%',
-    irr: '18.2%',
-    payback: '3.9 yrs',
+    cuf: '15.3%',
+    commissioningDate: '2026-06-22',
   },
   {
     title: 'Mr. M. K. Goyal Rooftop Solar',
@@ -239,13 +249,12 @@ const ALL_PROJECTS = [
     facilityType: 'Residential Rooftop',
     client: 'Mr. M. K. Goyal',
     city: 'Rajasthan',
-    monthlySavings: '₹11,500',
+    monthlyRateLakhs: 0.115,
     image: '/assets/images/3712df8d0ed3a730f764212b2da268c26dd7890b.jpg',
     slug: 'mk-goyal-solar',
     segment: 'Residential',
-    uptime: '99.0%',
-    irr: '17.9%',
-    payback: '4.0 yrs',
+    cuf: '15.9%',
+    commissioningDate: '2026-09-10',
   },
 ];
 
@@ -271,10 +280,54 @@ const PORTFOLIO_SEGMENTS = [
 ];
 
 const GIS_REGIONS = [
-  { state: 'All 7 Regions', mw: '21+ MWp', underExec: '3.4+ MWp', sites: '819+ Delivered', booked: '917+ Booked · RJ, UP, MP, PB, Telangana, Karnataka & Delhi NCR' },
-  { state: 'Rajasthan & Punjab', mw: '16+ MWp', underExec: '2.2+ MWp', sites: '620+ Delivered', booked: 'Jaipur HQ · Begun · Nawalgarh · Udaipurwati · Amritsar Hub' },
-  { state: 'UP, MP & Delhi NCR', mw: '3.5+ MWp', underExec: '0.8+ MWp', sites: '140+ Delivered', booked: 'Lucknow HQ · Agra · Kanpur · Indore · Surajmal Vihar Delhi Office' },
-  { state: 'Telangana & Karnataka', mw: '1.5+ MWp', underExec: '0.4+ MWp', sites: '60+ Delivered', booked: 'Hyderabad (Somajiguda) & Bengaluru (HSR Layout / Peenya) Tech Hubs' },
+  {
+    state: 'All 7 Regions',
+    stat1Val: '500MW+',
+    stat1Label: 'Across 3 Continents',
+    stat2Val: '5000+',
+    stat2Label: 'Residential Projects on Digital Platform',
+    stat3Val: '1500+',
+    stat3Label: 'Projects Booked',
+    stat4Val: '1400+',
+    stat4Label: 'Projects Completed',
+    booked: 'RJ, UP, MP, PB, Telangana, Karnataka & Delhi NCR · 15 Operational Hubs',
+  },
+  {
+    state: 'Rajasthan & Punjab',
+    stat1Val: '16+ MWp',
+    stat1Label: 'Regional Commissioned',
+    stat2Val: '2.2+ MWp',
+    stat2Label: 'Under Execution',
+    stat3Val: '620+',
+    stat3Label: 'Site Installations',
+    stat4Val: 'Est. 2022',
+    stat4Label: 'Jaipur HQ · SunScope Group',
+    booked: 'Jaipur HQ · Begun · Nawalgarh · Udaipurwati · Amritsar Hub',
+  },
+  {
+    state: 'UP, MP & Delhi NCR',
+    stat1Val: '3.5+ MWp',
+    stat1Label: 'Regional Commissioned',
+    stat2Val: '0.8+ MWp',
+    stat2Label: 'Under Execution',
+    stat3Val: '140+',
+    stat3Label: 'Site Installations',
+    stat4Val: '5 Hubs',
+    stat4Label: 'Regional Operational Centres',
+    booked: 'Lucknow HQ · Agra · Kanpur · Indore · Surajmal Vihar Delhi Office',
+  },
+  {
+    state: 'Telangana & Karnataka',
+    stat1Val: '1.5+ MWp',
+    stat1Label: 'South Corridor Capacity',
+    stat2Val: '0.4+ MWp',
+    stat2Label: 'Under Execution',
+    stat3Val: '60+',
+    stat3Label: 'C&I Deployments',
+    stat4Val: '2 Hubs',
+    stat4Label: 'Hyderabad & Bengaluru',
+    booked: 'Hyderabad (Somajiguda) & Bengaluru (HSR Layout / Peenya) Tech Hubs',
+  },
 ];
 
 const Projects: React.FC = () => {
@@ -309,7 +362,7 @@ const Projects: React.FC = () => {
             <div className="lg:col-span-7 flex flex-col gap-6">
               <div className="flex items-center gap-2">
                 <span className="text-[11px] font-mono font-semibold text-[#4B6D00] uppercase tracking-widest bg-brand-forest/10 px-3 py-1 rounded-full">
-                  819+ DELIVERED · 917+ BOOKED · 21+ MWp
+                  1400+ COMPLETED · 1500+ BOOKED · 500MW+ ACROSS 3 CONTINENTS
                 </span>
               </div>
 
@@ -359,7 +412,7 @@ const Projects: React.FC = () => {
                     2 MWp Raghunathpura PM-KUSUM
                   </div>
                   <div className="text-xs font-mono text-gray-200 mt-1">
-                    Leading a 21+ MWp Commissioned Fleet (3.4+ MWp Under Execution)
+                    500MW+ Across 3 Continents · 5000+ Residential Digital Platform
                   </div>
                 </div>
               </div>
@@ -385,11 +438,10 @@ const Projects: React.FC = () => {
                 <button
                   key={g.state}
                   onClick={() => setActiveGIS(g.state)}
-                  className={`px-4 py-1.5 rounded-xl text-xs font-mono font-bold transition-all ${
-                    activeGIS === g.state
+                  className={`px-4 py-1.5 rounded-xl text-xs font-mono font-bold transition-all ${activeGIS === g.state
                       ? 'bg-brand-forest text-white shadow-card'
                       : 'text-[#3F4942] hover:text-[#1A1C19]'
-                  }`}
+                    }`}
                 >
                   {g.state}
                 </button>
@@ -399,20 +451,20 @@ const Projects: React.FC = () => {
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
             <div className="p-5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-              <div className="font-heading font-extrabold text-3xl sm:text-4xl text-brand-forest">{selectedGIS.mw}</div>
-              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">Commissioned Capacity</div>
+              <div className="font-heading font-extrabold text-3xl sm:text-4xl text-brand-forest">{selectedGIS.stat1Val}</div>
+              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">{selectedGIS.stat1Label}</div>
             </div>
             <div className="p-5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-              <div className="font-heading font-extrabold text-3xl sm:text-4xl text-brand-forest">{selectedGIS.underExec}</div>
-              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">Under Execution</div>
+              <div className="font-heading font-extrabold text-3xl sm:text-4xl text-brand-forest">{selectedGIS.stat2Val}</div>
+              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">{selectedGIS.stat2Label}</div>
             </div>
             <div className="p-5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-              <div className="font-heading font-extrabold text-2xl sm:text-3xl text-brand-forest">{selectedGIS.sites}</div>
-              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">Projects Completed</div>
+              <div className="font-heading font-extrabold text-2xl sm:text-3xl text-brand-forest">{selectedGIS.stat3Val}</div>
+              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">{selectedGIS.stat3Label}</div>
             </div>
             <div className="p-5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-              <div className="font-heading font-extrabold text-3xl sm:text-4xl text-brand-forest">Est. 2022</div>
-              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">Jaipur HQ · SunScope Group</div>
+              <div className="font-heading font-extrabold text-3xl sm:text-4xl text-brand-forest">{selectedGIS.stat4Val}</div>
+              <div className="font-body text-xs text-[#3F4942] mt-1.5 font-medium">{selectedGIS.stat4Label}</div>
             </div>
           </div>
 
@@ -606,11 +658,10 @@ const Projects: React.FC = () => {
                   key={seg}
                   type="button"
                   onClick={() => setActiveSegment(seg)}
-                  className={`px-4 py-2 rounded-xl text-xs font-heading font-semibold transition-all border whitespace-nowrap flex-shrink-0 ${
-                    activeSegment === seg
+                  className={`px-4 py-2 rounded-xl text-xs font-heading font-semibold transition-all border whitespace-nowrap flex-shrink-0 ${activeSegment === seg
                       ? 'bg-brand-forest text-white border-brand-forest shadow-card'
                       : 'bg-white text-[#3F4942] border-[#E8EAE3] hover:border-brand-forest'
-                  }`}
+                    }`}
                 >
                   {seg}
                 </button>
@@ -673,16 +724,18 @@ const Projects: React.FC = () => {
                     <div className="pt-3 border-t border-[#E8EAE3]">
                       <div className="grid grid-cols-3 gap-2 text-xs mb-3">
                         <div>
-                          <span className="text-[10px] text-[#7C8F83] block font-mono">Monthly Savings</span>
-                          <span className="font-heading font-bold text-brand-forest">{project.monthlySavings}</span>
+                          <span className="text-[10px] text-[#7C8F83] block font-mono">CUF</span>
+                          <span className="font-mono text-emerald-600 font-bold">{project.cuf}</span>
                         </div>
                         <div>
-                          <span className="text-[10px] text-[#7C8F83] block font-mono">Fleet Uptime</span>
-                          <span className="font-mono text-emerald-600 font-bold">{project.uptime}</span>
+                          <span className="text-[10px] text-[#7C8F83] block font-mono">Commissioned</span>
+                          <span className="font-mono text-[#1A1C19] font-bold">{formatCommissionDate(project.commissioningDate)}</span>
                         </div>
                         <div>
-                          <span className="text-[10px] text-[#7C8F83] block font-mono">Project IRR</span>
-                          <span className="font-mono text-[#1A1C19] font-bold">{project.irr}</span>
+                          <span className="text-[10px] text-[#7C8F83] block font-mono">Total Savings</span>
+                          <span className="font-heading font-bold text-brand-forest">
+                            {calculateTotalSavings(project.monthlyRateLakhs, project.commissioningDate)}
+                          </span>
                         </div>
                       </div>
 

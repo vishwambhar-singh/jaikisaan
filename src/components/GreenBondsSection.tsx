@@ -298,11 +298,10 @@ const GreenBondsSection: React.FC = () => {
               key={tab.id}
               type="button"
               onClick={() => setActiveTab(tab.id as GuideTab)}
-              className={`px-4 py-2.5 rounded-xl text-xs font-heading font-semibold transition-all border whitespace-nowrap flex-shrink-0 ${
-                activeTab === tab.id
+              className={`px-4 py-2.5 rounded-xl text-xs font-heading font-semibold transition-all border whitespace-nowrap flex-shrink-0 ${activeTab === tab.id
                   ? 'bg-[#17231D] text-brand-lime border-[#17231D] shadow-card'
                   : 'bg-[#F9FAF4] text-[#3F4942] border-[#E8EAE3] hover:border-brand-forest'
-              }`}
+                }`}
             >
               {tab.label}
             </button>
@@ -427,11 +426,10 @@ const GreenBondsSection: React.FC = () => {
                       key={item}
                       type="button"
                       onClick={() => toggleChecklist(idx)}
-                      className={`text-left p-4 rounded-xl border transition-all flex items-start gap-3 ${
-                        checked
+                      className={`text-left p-4 rounded-xl border transition-all flex items-start gap-3 ${checked
                           ? 'bg-[#E8F5E9] border-brand-forest text-[#17231D]'
                           : 'bg-white border-[#E8EAE3] text-[#3F4942] hover:border-brand-forest/50'
-                      }`}
+                        }`}
                     >
                       <CheckCircle
                         size={16}
