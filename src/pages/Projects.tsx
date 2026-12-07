@@ -499,15 +499,6 @@ const Projects: React.FC = () => {
                   &ldquo;Demonstrating how residential communities can unlock long-term savings and sustainability through professionally managed solar infrastructure.&rdquo; (₹27.43 Lakhs recovered against ₹44 Lakhs project cost).
                 </p>
               </div>
-
-              <div className="flex items-center pt-2">
-                <Link
-                  to="/projects/udb-harmony"
-                  className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full bg-[#005733] hover:bg-[#004729] text-white font-heading font-bold text-xs uppercase tracking-wider transition-colors shadow-card flex-shrink-0"
-                >
-                  Read UDB Harmony Case Study →
-                </Link>
-              </div>
             </div>
 
             {/* 4 Big Metrics in a row */}
@@ -713,7 +704,7 @@ const Projects: React.FC = () => {
                     </div>
 
                     <div className="pt-3 border-t border-[#E8EAE3]">
-                      <div className="grid grid-cols-3 gap-2 text-xs mb-3">
+                      <div className="grid grid-cols-3 gap-2 text-xs">
                         <div>
                           <span className="text-[10px] text-[#7C8F83] block font-mono">CUF</span>
                           <span className="font-mono text-emerald-600 font-bold">{project.cuf}</span>
@@ -729,14 +720,6 @@ const Projects: React.FC = () => {
                           </span>
                         </div>
                       </div>
-
-                      <Link
-                        to={`/projects/${project.slug}`}
-                        className="font-heading font-bold text-xs uppercase tracking-wider text-brand-forest hover:text-brand-forestLight transition-colors flex items-center justify-between"
-                      >
-                        <span>Explore Case Study</span>
-                        <ArrowRight size={14} />
-                      </Link>
                     </div>
                   </div>
                 </div>

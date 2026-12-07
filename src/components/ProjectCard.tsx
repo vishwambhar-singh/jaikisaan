@@ -75,14 +75,6 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
               <div className="text-xs font-body text-text-secondary">Monthly Savings</div>
               <div className="font-heading font-semibold text-brand-forest text-sm">{monthlySavings}</div>
             </div>
-            {slug && (
-              <Link
-                to={`/projects/${slug}`}
-                className="flex items-center gap-1 text-xs font-body font-semibold text-brand-forest hover:text-brand-forestLight transition-colors"
-              >
-                View case study <ArrowRight size={12} />
-              </Link>
-            )}
           </div>
         )}
       </div>

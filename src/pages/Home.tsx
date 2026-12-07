@@ -23,24 +23,14 @@ interface HeroSlide {
 
 const HERO_SLIDES: HeroSlide[] = [
   {
-    id: 'residential',
-    image: '/assets/images/hero_slide_1.webp',
-    alt: 'Residential rooftop solar canopy installation',
-    kicker: 'Residential Solar',
-    title: 'Smart rooftop solar for modern homes',
-    desc: 'Clean residential rooftop installation with a premium, trustworthy look for the homepage banner.',
-    tag: 'Rooftop Solar',
-    highlight: 'Up to 90% Bill Offset'
-  },
-  {
-    id: 'urban',
-    image: '/assets/images/hero_slide_2.webp',
-    alt: 'Large rooftop solar array over dense cityscape',
-    kicker: 'Urban Rooftop Solar',
-    title: 'High-performance systems across the city',
-    desc: 'Showcase beautifully executed rooftop solar arrays designed for households and commercial spaces.',
-    tag: 'Urban Rooftop Solar',
-    highlight: 'Net-Metered Banking'
+    id: 'commercial',
+    image: '/assets/images/709f7acc5449a720085baaeae6b5d101de5ffa01.jpg',
+    alt: 'Commercial rooftop solar installation',
+    kicker: 'Commercial Solar',
+    title: 'Commercial rooftop solar built for business ROI',
+    desc: 'Custom commercial rooftop arrays engineered for office complexes, cold chains, and retail facilities with accelerated tax depreciation.',
+    tag: 'Commercial Solar',
+    highlight: '2.8 – 3.4 Yr Payback'
   },
   {
     id: 'industrial',
@@ -53,14 +43,14 @@ const HERO_SLIDES: HeroSlide[] = [
     highlight: 'Heavy Load Management'
   },
   {
-    id: 'execution',
-    image: '/assets/images/hero_slide_4.webp',
-    alt: 'Modern rooftop canopy solar installation',
-    kicker: 'Project Execution',
-    title: 'Reliable installations. Long-term energy value.',
-    desc: 'Feature clean canopy structures and professionally installed panels with a strong premium feel.',
-    tag: 'Turnkey Delivery',
-    highlight: '25-Year Linear Warranty'
+    id: 'residential',
+    image: '/assets/images/hero_slide_1.webp',
+    alt: 'Residential rooftop solar canopy installation',
+    kicker: 'Residential Solar',
+    title: 'Smart rooftop solar for modern homes & societies',
+    desc: 'Clean residential rooftop installations for villas and housing societies backed by PM Surya Ghar subsidies and 25-year warranty.',
+    tag: 'Residential Solar',
+    highlight: 'Up to 90% Bill Offset'
   }
 ];
 
@@ -732,8 +722,8 @@ const ProjectShowcaseSection: React.FC = () => {
                   <span>•</span>
                   <span>132,853 Units</span>
                   <span>•</span>
-                  <Link to="/projects/udb-harmony" className="text-brand-lime font-bold hover:underline ml-auto">
-                    View Case Study →
+                  <Link to="/projects" className="text-brand-lime font-bold hover:underline ml-auto">
+                    Explore Projects →
                   </Link>
                 </div>
               </div>
@@ -766,8 +756,8 @@ const ProjectShowcaseSection: React.FC = () => {
                 </div>
                 <div className="pt-3 border-t border-[#E8EAE3] flex items-center justify-between text-xs font-mono">
                   <span className="text-brand-forest font-semibold">21+ MWp Commissioned Portfolio</span>
-                  <Link to="/projects/raghunathpura-pm-kusum" className="text-brand-forest font-bold hover:underline">
-                    Read Case Study →
+                  <Link to="/projects" className="text-brand-forest font-bold hover:underline">
+                    Explore Portfolio →
                   </Link>
                 </div>
               </div>
