@@ -290,7 +290,7 @@ const PROJECT_META: Record<string, {
     city: 'Rajasthan',
     savings: '₹3.36 Lakh/yr Est.',
     discom: 'DISCOM Net-Metered & Commissioned',
-    image: '/assets/images/766e70fb79bc4f528d51955d28ba5eb5847f85b2.jpg',
+    image: '/assets/images/hotel-manmuralidhar.jpg',
   },
   'kapil-agrawal-rooftop': {
     title: 'Mr. Kapil Agarwal Residential Rooftop',
@@ -320,7 +320,7 @@ const PROJECT_META: Record<string, {
     city: 'Rajasthan',
     savings: '₹1.38 Lakh/yr Est.',
     discom: 'DISCOM Net-Metered & Commissioned',
-    image: '/assets/images/3712df8d0ed3a730f764212b2da268c26dd7890b.jpg',
+    image: '/assets/images/mk-goyal-home.jpg',
   },
 };
 
