@@ -792,7 +792,7 @@ const ProjectShowcaseSection: React.FC = () => {
                     Naredi Group (1.26 MWp) &amp; EMGEE (500 kWp)
                   </h4>
                   <p className="font-body text-xs text-[#3F4942] mt-1 text-justify">
-                    Industrial &amp; Manufacturing leads our portfolio at 12+ MWp, joined by Commercial (5+ MWp), Residential (4+ MWp), and Institutional campuses like Bhartiya Public School (228 kWp).
+                    Industrial &amp; Manufacturing leads our portfolio at 12+ MWp, joined by Commercial (5+ MWp), Residential (4+ MWp), and Institutional campuses like Bhartiya Institute of Engineering &amp; Technology (238 kWp) and Bhartiya Public School (166 kWp).
                   </p>
                 </div>
                 <div className="pt-3 border-t border-[#E8EAE3] flex items-center justify-between text-xs font-mono">

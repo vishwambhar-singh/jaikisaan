@@ -11,6 +11,7 @@ import { asset } from '../lib/assets';
 const REFERENCE_TODAY = new Date();
 
 function formatCommissionDate(iso: string): string {
+  if (iso.toLowerCase() === 'ongoing') return 'Ongoing';
   return new Date(iso).toLocaleDateString('en-IN', {
     day: '2-digit',
     month: 'short',
@@ -19,6 +20,9 @@ function formatCommissionDate(iso: string): string {
 }
 
 function calculateTotalSavings(monthlyRateLakhs: number, commissionedISO: string): string {
+  if (commissionedISO.toLowerCase() === 'ongoing') {
+    return 'Under Execution';
+  }
   const start = new Date(commissionedISO);
   const diffDays = Math.max(30, (REFERENCE_TODAY.getTime() - start.getTime()) / (1000 * 60 * 60 * 24));
   const months = diffDays / 30.4375;
@@ -37,7 +41,7 @@ function calculateTotalSavings(monthlyRateLakhs: number, commissionedISO: string
 const ALL_PROJECTS = [
   {
     title: 'Raghunathpura PM-KUSUM Solar Plant',
-    capacity: '2 MWp',
+    capacity: '2000 kWp',
     facilityType: 'PM-KUSUM Feeder Project',
     client: 'PM-KUSUM Agricultural Cluster',
     city: 'Rajasthan',
@@ -46,11 +50,11 @@ const ALL_PROJECTS = [
     slug: 'raghunathpura-pm-kusum',
     segment: 'PM-KUSUM',
     cuf: '16.8%',
-    commissioningDate: '2024-04-18',
+    commissioningDate: 'Ongoing',
   },
   {
     title: 'Naredi Group (3 Industrial Projects)',
-    capacity: '1.26 MWp',
+    capacity: '1260 kWp',
     facilityType: 'Industrial',
     client: 'Naredi Group',
     city: 'Rajasthan',
@@ -59,7 +63,7 @@ const ALL_PROJECTS = [
     slug: 'naredi-group',
     segment: 'Industrial',
     cuf: '16.5%',
-    commissioningDate: '2024-06-11',
+    commissioningDate: '2026-04-04',
   },
   {
     title: 'EMGEE Industries Solar Plant',
@@ -72,20 +76,7 @@ const ALL_PROJECTS = [
     slug: 'emgee-industries',
     segment: 'Industrial',
     cuf: '16.4%',
-    commissioningDate: '2024-08-22',
-  },
-  {
-    title: 'Hakimi Rope Industrial Rooftop',
-    capacity: '480 kWp',
-    facilityType: 'Industrial',
-    client: 'Hakimi Rope',
-    city: 'Rajasthan',
-    monthlyRateLakhs: 5.0,
-    image: '/assets/images/5be129ff0eab27a57ee6c861001a327d9c19cd89.jpg',
-    slug: 'hakimi-rope',
-    segment: 'Industrial',
-    cuf: '16.2%',
-    commissioningDate: '2024-10-09',
+    commissioningDate: '2025-08-06',
   },
   {
     title: 'Shakambari Minerals Solar EPC',
@@ -98,7 +89,7 @@ const ALL_PROJECTS = [
     slug: 'shakambari-minerals',
     segment: 'Industrial',
     cuf: '15.9%',
-    commissioningDate: '2024-11-27',
+    commissioningDate: '2026-05-23',
   },
   {
     title: 'Marudhar Minerals Solar Array',
@@ -111,20 +102,20 @@ const ALL_PROJECTS = [
     slug: 'marudhar-minerals',
     segment: 'Industrial',
     cuf: '16.1%',
-    commissioningDate: '2025-01-16',
+    commissioningDate: '2026-05-25',
   },
   {
-    title: 'Bhartiya Public School, Sikar',
-    capacity: '228 kWp',
+    title: 'Bhartiya Institute of Engineering & Technology',
+    capacity: '238 kWp',
     facilityType: 'Institutional / Education',
-    client: 'Bhartiya Public School',
+    client: 'Bhartiya Institute of Engineering & Technology',
     city: 'Sikar, Rajasthan',
-    monthlyRateLakhs: 2.3,
-    image: '/assets/images/bhartiya-school-sikar.jpg',
-    slug: 'bhartiya-public-school-sikar',
+    monthlyRateLakhs: 2.4,
+    image: '/assets/images/bhartiya-college-sikar.jpg',
+    slug: 'bhartiya-engineering-college-sikar',
     segment: 'Institutional',
-    cuf: '15.8%',
-    commissioningDate: '2025-03-08',
+    cuf: '15.6%',
+    commissioningDate: '2026-06-21',
   },
   {
     title: 'Mr. Vikas Data Large Rooftop Solar',
@@ -140,30 +131,30 @@ const ALL_PROJECTS = [
     commissioningDate: '2024-05-19',
   },
   {
-    title: 'Bhartiya Engineering College, Sikar',
-    capacity: '181 kWp',
+    title: 'Bhartiya Public School, Sikar',
+    capacity: '166 kWp',
     facilityType: 'Institutional / Education',
-    client: 'Bhartiya Engineering College',
+    client: 'Bhartiya Public School',
     city: 'Sikar, Rajasthan',
-    monthlyRateLakhs: 1.85,
-    image: '/assets/images/bhartiya-college-sikar.jpg',
-    slug: 'bhartiya-engineering-college-sikar',
+    monthlyRateLakhs: 1.75,
+    image: '/assets/images/bhartiya-school-sikar.jpg',
+    slug: 'bhartiya-public-school-sikar',
     segment: 'Institutional',
-    cuf: '15.6%',
-    commissioningDate: '2025-05-24',
+    cuf: '15.8%',
+    commissioningDate: '2026-06-15',
   },
   {
     title: 'Bhartiya Public School, Laxmangarh',
-    capacity: '175 kWp',
+    capacity: '162 kWp',
     facilityType: 'Institutional / Education',
     client: 'Bhartiya Public School',
     city: 'Laxmangarh, Rajasthan',
-    monthlyRateLakhs: 1.75,
+    monthlyRateLakhs: 1.7,
     image: '/assets/images/bhartiya-school-laxmangarh.jpg',
     slug: 'bhartiya-public-school-laxmangarh',
     segment: 'Institutional',
     cuf: '15.5%',
-    commissioningDate: '2025-07-12',
+    commissioningDate: '2026-07-09',
   },
   {
     title: 'UDB Harmony Residential Society',
@@ -176,20 +167,20 @@ const ALL_PROJECTS = [
     slug: 'udb-harmony',
     segment: 'Residential',
     cuf: '16.9%',
-    commissioningDate: '2025-02-14',
+    commissioningDate: '2025-07-19',
   },
   {
     title: 'Shri Om Alloys Industrial Rooftop',
-    capacity: '95 kWp',
+    capacity: '96 kWp',
     facilityType: 'Industrial',
     client: 'Shri Om Alloys',
     city: 'Rajasthan',
-    monthlyRateLakhs: 1.05,
+    monthlyRateLakhs: 1.06,
     image: '/assets/images/0019f8090728c6f432e84cd7cf886ecf866928b6.jpg',
     slug: 'shri-om-alloys',
     segment: 'Industrial',
     cuf: '15.7%',
-    commissioningDate: '2025-09-05',
+    commissioningDate: '2026-08-15',
   },
   {
     title: 'Deepak Enterprises Business Rooftop',
@@ -202,7 +193,7 @@ const ALL_PROJECTS = [
     slug: 'deepak-enterprises',
     segment: 'Commercial',
     cuf: '16.0%',
-    commissioningDate: '2025-11-18',
+    commissioningDate: '2025-05-24',
   },
   {
     title: 'Mr. Sharad Purohit Solar Installation',
@@ -215,20 +206,20 @@ const ALL_PROJECTS = [
     slug: 'sharad-purohit-hotel',
     segment: 'Commercial',
     cuf: '15.4%',
-    commissioningDate: '2026-01-25',
+    commissioningDate: '2025-05-01',
   },
   {
-    title: 'Mr. Kapil Agrawal Residential Rooftop',
+    title: 'Mr. Kapil Agarwal Residential Rooftop',
     capacity: '12 kWp',
     facilityType: 'Residential Rooftop',
-    client: 'Mr. Kapil Agrawal',
+    client: 'Mr. Kapil Agarwal',
     city: 'Jaipur, Rajasthan',
     monthlyRateLakhs: 0.185,
     image: '/assets/images/93afca6b07cac7330b2afb02d1260e46dcc0c19d.jpg',
     slug: 'kapil-agrawal-rooftop',
     segment: 'Residential',
     cuf: '16.3%',
-    commissioningDate: '2026-03-14',
+    commissioningDate: '2024-08-13',
   },
   {
     title: 'Mr. Rajesh Chopra Rooftop Solar',
@@ -241,7 +232,7 @@ const ALL_PROJECTS = [
     slug: 'rajesh-chopra-solar',
     segment: 'Residential',
     cuf: '15.3%',
-    commissioningDate: '2026-06-22',
+    commissioningDate: '2025-01-20',
   },
   {
     title: 'Mr. M. K. Goyal Rooftop Solar',
@@ -254,7 +245,7 @@ const ALL_PROJECTS = [
     slug: 'mk-goyal-solar',
     segment: 'Residential',
     cuf: '15.9%',
-    commissioningDate: '2026-09-10',
+    commissioningDate: '2024-06-29',
   },
 ];
 
