@@ -663,9 +663,73 @@ const WhyChooseUsSection: React.FC = () => (
   </section>
 );
 
-// ─── Section 06: Project Showcase (Asymmetric Masonry: 1 Tall + 2 Stacked) ────
+// ─── Section 06: Project Showcase (Balanced 2x2 Verified Flagship Grid) ───────
+const SHOWCASE_PROJECTS = [
+  {
+    segment: 'Residential Society',
+    badge: '100 kWp · Residential Society',
+    eyebrow: 'Jaipur, Rajasthan · Success Story',
+    title: 'UDB Harmony — Residential Group Housing',
+    desc: 'Generated 132,853 units (₹9.37 Lakh electricity value) and realized ₹18 Lakh in subsidies, recovering 62% of total project cost (₹27.43L of ₹44L CAPEX) in under one year.',
+    image: '/assets/images/5db45a4e1ad928206d57e0afc7e7917f3d641b92.jpg',
+    metrics: [
+      { label: 'Performance', value: '110.6% PR' },
+      { label: 'Commissioned', value: '19 Jul 2025' },
+      { label: 'Cost Recovered', value: '62% < 1 Yr' },
+    ],
+    footerTag: 'Verified Community Solar Model',
+  },
+  {
+    segment: 'PM-KUSUM',
+    badge: '2000 kWp · PM-KUSUM Feeder',
+    eyebrow: 'Rajasthan · Rural Clean Grid',
+    title: 'Raghunathpura PM-KUSUM Solar Plant',
+    desc: 'Flagship PM-KUSUM feeder-level ground-mounted solar park engineered to deliver clean daytime power across agricultural feeders with high-voltage substation evacuation.',
+    image: '/assets/images/86f4a949d08f6296a12f8e095d8f906c5f5481b1.jpg',
+    metrics: [
+      { label: 'Target CUF', value: '16.8%' },
+      { label: 'Commissioning', value: 'Ongoing' },
+      { label: 'Capacity', value: '2000 kWp' },
+    ],
+    footerTag: 'Feeder-Level Rural Infrastructure',
+  },
+  {
+    segment: 'Industrial',
+    badge: '1260 kWp & 500 kWp · Industrial EPC',
+    eyebrow: 'Rajasthan · Heavy Manufacturing',
+    title: 'Naredi Group & EMGEE Industries Fleet',
+    desc: 'Industrial solar EPC plants spanning Naredi Group (1260 kWp across 3 units), EMGEE Industries (500 kWp), Shakambari & Marudhar Minerals (425 kWp each), and Shri Om Alloys (96 kWp).',
+    image: '/assets/images/8349f6c272bb152837fe32fc71728bde82a71960.jpg',
+    metrics: [
+      { label: 'Industrial Base', value: '12+ MWp' },
+      { label: 'Avg Fleet CUF', value: '16.4%' },
+      { label: 'Grid Tie', value: 'HT Net-Metered' },
+    ],
+    footerTag: 'Industrial Peak Tariff Reduction',
+  },
+  {
+    segment: 'Institutional',
+    badge: '238 kWp & 166 kWp · Institutional',
+    eyebrow: 'Sikar & Laxmangarh · Education Campuses',
+    title: 'Bhartiya Institute & Public Schools',
+    desc: 'High-efficiency institutional rooftop arrays powering Bhartiya Institute of Engineering & Technology (238 kWp) and Bhartiya Public Schools at Sikar (166 kWp) and Laxmangarh (162 kWp).',
+    image: '/assets/images/bhartiya-college-sikar.jpg',
+    metrics: [
+      { label: 'Campus Capacity', value: '566 kWp' },
+      { label: 'Commissioned', value: 'Jun–Jul 2026' },
+      { label: 'Campus CUF', value: '15.8%' },
+    ],
+    footerTag: 'Educational Campus Clean Energy',
+  },
+];
+
 const ProjectShowcaseSection: React.FC = () => {
   const [filter, setFilter] = useState('All');
+
+  const visibleProjects =
+    filter === 'All'
+      ? SHOWCASE_PROJECTS
+      : SHOWCASE_PROJECTS.filter((p) => p.segment === filter);
 
   return (
     <section className="bg-[#F9FAF4] py-20 md:py-28 border-b border-[#E8EAE3]">
@@ -680,16 +744,18 @@ const ProjectShowcaseSection: React.FC = () => {
             </h2>
           </div>
 
-          {/* Filter Pills matching Figma */}
+          {/* Interactive Segment Filters */}
           <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2">
-            {['All', 'Commercial Cold Storage', 'Farm Pumps', 'Industrial'].map((item) => (
+            {['All', 'Residential Society', 'PM-KUSUM', 'Industrial', 'Institutional'].map((item) => (
               <button
                 key={item}
+                type="button"
                 onClick={() => setFilter(item)}
-                className={`px-4 py-2 rounded-xl text-xs font-heading font-semibold transition-colors whitespace-nowrap flex-shrink-0 ${filter === item
-                  ? 'bg-brand-forest text-white'
-                  : 'bg-white text-[#3F4942] border border-[#E8EAE3] hover:border-brand-forest'
-                  }`}
+                className={`px-4 py-2 rounded-xl text-xs font-heading font-semibold transition-colors whitespace-nowrap flex-shrink-0 ${
+                  filter === item
+                    ? 'bg-brand-forest text-white'
+                    : 'bg-white text-[#3F4942] border border-[#E8EAE3] hover:border-brand-forest'
+                }`}
               >
                 {item}
               </button>
@@ -697,147 +763,62 @@ const ProjectShowcaseSection: React.FC = () => {
           </div>
         </div>
 
-        {/* Asymmetric Masonry: 1 Tall Real Flagship Story + 2 Stacked Flagship Cards */}
-        <div className="grid lg:grid-cols-12 gap-8 items-stretch">
-          {/* Left Column: 1 Tall Flagship Card — UDB Harmony (7 cols) */}
-          <div className="lg:col-span-7 rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow flex flex-col group">
-            <div className="h-72 sm:h-80 lg:h-[360px] relative overflow-hidden">
-              <img
-                src={asset('/assets/images/5db45a4e1ad928206d57e0afc7e7917f3d641b92.jpg')}
-                alt="UDB Harmony 100 kWp Residential Group Housing Society"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" />
-              <div className="absolute top-5 left-5 bg-brand-forest text-brand-lime text-xs font-mono font-bold px-3 py-1 rounded-full">
-                100 kWp Residential Society · 110.6% PR
-              </div>
-              <div className="absolute bottom-5 left-6 right-6 text-white">
-                <span className="text-xs font-mono text-brand-lime uppercase">Jaipur, Rajasthan · Success Story</span>
-                <h3 className="font-heading font-extrabold text-2xl sm:text-3xl mt-1">UDB Harmony — Residential Group Housing</h3>
-                <p className="font-body text-xs sm:text-sm text-gray-200 mt-1.5 line-clamp-2 text-justify">
-                  132,853 units generated (₹9.37 Lakhs electricity value) and ₹18 Lakhs subsidy realized — recovering 62% of project cost (₹27.43L of ₹44L) in less than one year.
-                </p>
-              </div>
-            </div>
-
-            {/* Detailed Metrics & Scope Fill Section matching right column cards */}
-            <div className="p-6 sm:p-8 flex flex-col justify-between gap-6 flex-1 bg-white">
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-                <div className="p-3.5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-                  <div className="font-heading font-extrabold text-lg sm:text-xl text-brand-forest">132,853</div>
-                  <div className="text-[11px] font-mono text-[#3F4942] mt-0.5">Units Generated</div>
-                </div>
-                <div className="p-3.5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-                  <div className="font-heading font-extrabold text-lg sm:text-xl text-[#1A1C19]">₹9.37L</div>
-                  <div className="text-[11px] font-mono text-[#3F4942] mt-0.5">Electricity Value</div>
-                </div>
-                <div className="p-3.5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-                  <div className="font-heading font-extrabold text-lg sm:text-xl text-[#4B6D00]">₹18 Lakh</div>
-                  <div className="text-[11px] font-mono text-[#3F4942] mt-0.5">Subsidy Realized</div>
-                </div>
-                <div className="p-3.5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
-                  <div className="font-heading font-extrabold text-lg sm:text-xl text-brand-forest">62% &lt; 1 Yr</div>
-                  <div className="text-[11px] font-mono text-[#3F4942] mt-0.5">Cost Recovered</div>
-                </div>
-              </div>
-
-              <div className="flex flex-col gap-3">
-                <div className="text-[11px] font-mono font-bold text-[#4B6D00] uppercase tracking-wider">
-                  Verified Turnkey Community Scope
-                </div>
-                <div className="grid sm:grid-cols-2 gap-2.5 text-xs font-body text-[#3F4942]">
-                  <div className="flex items-center gap-2 bg-[#F9FAF4] px-3 py-2 rounded-xl border border-[#E8EAE3]">
-                    <span className="w-1.5 h-1.5 rounded-full bg-brand-forest flex-shrink-0" />
-                    <span>EPC Design, Net Metering &amp; JVVNL Liaison</span>
-                  </div>
-                  <div className="flex items-center gap-2 bg-[#F9FAF4] px-3 py-2 rounded-xl border border-[#E8EAE3]">
-                    <span className="w-1.5 h-1.5 rounded-full bg-brand-forest flex-shrink-0" />
-                    <span>PM Surya Ghar Housing Society Subsidy</span>
-                  </div>
-                  <div className="flex items-center gap-2 bg-[#F9FAF4] px-3 py-2 rounded-xl border border-[#E8EAE3]">
-                    <span className="w-1.5 h-1.5 rounded-full bg-brand-forest flex-shrink-0" />
-                    <span>Live Digital SCADA Yield Telemetry</span>
-                  </div>
-                  <div className="flex items-center gap-2 bg-[#F9FAF4] px-3 py-2 rounded-xl border border-[#E8EAE3]">
-                    <span className="w-1.5 h-1.5 rounded-full bg-brand-forest flex-shrink-0" />
-                    <span>Scheduled O&amp;M &amp; Power Module Cleaning</span>
-                  </div>
-                </div>
-              </div>
-
-              <div className="pt-3 border-t border-[#E8EAE3] flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
-                <span className="text-[#3F4942]">₹27.43 Lakhs recovered against ₹44 Lakhs total CAPEX</span>
-                <Link to="/projects" className="text-brand-forest font-bold hover:underline">
-                  Explore All Projects →
-                </Link>
-              </div>
-            </div>
-          </div>
-
-          {/* Right Column: 2 Stacked Verified Flagship Project Cards (5 cols) */}
-          <div className="lg:col-span-5 flex flex-col gap-8">
-            {/* Top Card: Raghunathpura PM-KUSUM 2 MWp */}
-            <div className="rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow flex flex-col group flex-1">
-              <div className="h-48 sm:h-56 relative overflow-hidden">
+        {/* Balanced 2x2 Grid of 4 Verified Landmark Projects */}
+        <div className="grid md:grid-cols-2 gap-8">
+          {visibleProjects.map((project) => (
+            <div
+              key={project.title}
+              className="rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow flex flex-col group"
+            >
+              <div className="h-56 sm:h-64 relative overflow-hidden">
                 <img
-                  src={asset('/assets/images/86f4a949d08f6296a12f8e095d8f906c5f5481b1.jpg')}
-                  alt="Raghunathpura PM-KUSUM 2 MWp Ground-Mounted Solar Project"
+                  src={asset(project.image)}
+                  alt={project.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
-                <div className="absolute top-3 left-3 bg-[#17231D]/90 text-brand-lime text-[11px] font-mono font-bold px-2.5 py-1 rounded-full">
-                  2 MWp · PM-KUSUM
+                <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
+                <div className="absolute top-4 left-4 bg-[#17231D]/90 text-brand-lime text-[11px] font-mono font-bold px-3 py-1 rounded-full">
+                  {project.badge}
                 </div>
               </div>
-              <div className="p-6 flex flex-col gap-2 flex-1 justify-between">
-                <div>
-                  <span className="text-[11px] font-mono text-[#4B6D00] uppercase">Rajasthan · Rural Clean Grid</span>
-                  <h4 className="font-heading font-bold text-lg text-[#1A1C19] mt-0.5">
-                    Raghunathpura PM-KUSUM — 2 MWp
-                  </h4>
-                  <p className="font-body text-xs text-[#3F4942] mt-1 text-justify">
-                    Landmark PM-KUSUM feeder-level ground-mounted solar generation installation supporting rural energy infrastructure alongside 1.26 MWp Naredi Group industrial assets.
-                  </p>
-                </div>
-                <div className="pt-3 border-t border-[#E8EAE3] flex items-center justify-between text-xs font-mono">
-                  <span className="text-brand-forest font-semibold">21+ MWp Commissioned Portfolio</span>
-                  <Link to="/projects" className="text-brand-forest font-bold hover:underline">
-                    Explore Portfolio →
-                  </Link>
-                </div>
-              </div>
-            </div>
 
-            {/* Bottom Card: Naredi Group & Industrial Fleet */}
-            <div className="rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow flex flex-col group flex-1">
-              <div className="h-48 sm:h-56 relative overflow-hidden">
-                <img
-                  src={asset('/assets/images/8349f6c272bb152837fe32fc71728bde82a71960.jpg')}
-                  alt="Naredi Group 1.26 MWp & Industrial Factory Rooftop EPC"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute top-3 left-3 bg-[#17231D]/90 text-brand-lime text-[11px] font-mono font-bold px-2.5 py-1 rounded-full">
-                  1.26 MWp · 3 Industrial Projects
-                </div>
-              </div>
-              <div className="p-6 flex flex-col gap-2 flex-1 justify-between">
+              <div className="p-6 sm:p-7 flex flex-col gap-4 flex-1 justify-between">
                 <div>
-                  <span className="text-[11px] font-mono text-[#4B6D00] uppercase">Industrial &amp; Institutional Segments</span>
-                  <h4 className="font-heading font-bold text-lg text-[#1A1C19] mt-0.5">
-                    Naredi Group (1.26 MWp) &amp; EMGEE (500 kWp)
-                  </h4>
-                  <p className="font-body text-xs text-[#3F4942] mt-1 text-justify">
-                    Industrial &amp; Manufacturing leads our portfolio at 12+ MWp, joined by Commercial (5+ MWp), Residential (4+ MWp), and Institutional campuses like Bhartiya Institute of Engineering &amp; Technology (238 kWp) and Bhartiya Public School (166 kWp).
+                  <span className="text-[11px] font-mono text-[#4B6D00] uppercase font-semibold">
+                    {project.eyebrow}
+                  </span>
+                  <h3 className="font-heading font-bold text-xl text-[#1A1C19] mt-1">
+                    {project.title}
+                  </h3>
+                  <p className="font-body text-xs sm:text-sm text-[#3F4942] mt-2 leading-relaxed text-justify">
+                    {project.desc}
                   </p>
                 </div>
-                <div className="pt-3 border-t border-[#E8EAE3] flex items-center justify-between text-xs font-mono">
-                  <span className="text-brand-forest font-semibold">12+ MWp Industrial Track Record</span>
-                  <Link to="/projects" className="text-brand-forest font-bold hover:underline">
-                    Explore All Projects →
-                  </Link>
+
+                <div>
+                  <div className="grid grid-cols-3 gap-3 py-3.5 px-4 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3] mb-4">
+                    {project.metrics.map((m) => (
+                      <div key={m.label}>
+                        <span className="text-[10px] font-mono text-[#6E776F] uppercase block">
+                          {m.label}
+                        </span>
+                        <span className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19]">
+                          {m.value}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+
+                  <div className="pt-3 border-t border-[#E8EAE3] flex items-center justify-between text-xs font-mono">
+                    <span className="text-brand-forest font-semibold">{project.footerTag}</span>
+                    <Link to="/projects" className="text-brand-forest font-bold hover:underline">
+                      Explore All Projects →
+                    </Link>
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
+          ))}
         </div>
       </div>
     </section>
