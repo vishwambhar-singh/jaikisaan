@@ -1,47 +1,22 @@
-# Jai Kisaan Solar
+# JaiKisaan Solar
 
-> Jai Kisaan Solar (a SunScope Group company) designs and installs rooftop solar systems, commercial & industrial solar plants, utility EPC projects, EV charging infrastructure, and PM-KUSUM agricultural solar water pumps across India.
-
-## About Us
-
-Established in 2022 and headquartered in Jaipur, Jai Kisaan Solar delivers precision-engineered residential, commercial, institutional, and agricultural solar power systems backed by SunScope Group (500MW+ across 3 continents, 5000+ residential projects on digital platform, 1500+ projects booked, and 1400+ projects completed).
-
-- [About Jai Kisaan Solar](https://jaikisaansolar.com/about/)
-
-## Contact Us
-
-- Head Office: Jai Kisaan Solar Pvt. Ltd., S.P Tower, 150, Sirsi Rd, Officers Campus Colony, Jaipur, Rajasthan 302012, India
-- Phone: +91 7239992778 / +91 85299 99277
-- Support Helpline: +91 7239999277
-- Email: info@jaikisaansolar.com | welisten@jaikisaansolar.com
-- [Contact Page](https://jaikisaansolar.com/contact/)
-
-## Main Pages
-
-- [Home](https://jaikisaansolar.com/): Overview of rooftop, commercial, industrial, and farm solar engineering across India
-- [About](https://jaikisaansolar.com/about/): Company heritage, SunScope Group background, leadership, and delivery methodology
-- [Services](https://jaikisaansolar.com/services/): Full EPC portfolio including survey, design, net metering, and O&M
-- [Projects](https://jaikisaansolar.com/projects/): Completed installations across industrial, commercial, institutional, residential, and PM-KUSUM segments
-- [Solar Subsidy Guide](https://jaikisaansolar.com/solar-subsidy/): Eligibility, amounts, and step-by-step PM Surya Ghar & PM-KUSUM guidance
-- [Solar Savings Calculator](https://jaikisaansolar.com/solar-calculator/): System size, cost, subsidy, and monthly bill savings estimator
-- [Solar FAQs](https://jaikisaansolar.com/faq/): Clear engineering answers on cost, subsidy, net metering, maintenance, and warranties
-- [Blog](https://jaikisaansolar.com/blog/): Guides, system costs, DISCOM policies, and maintenance articles
-- [Privacy Policy](https://jaikisaansolar.com/privacy-policy/): Website data handling and privacy information
-- [Terms & Conditions](https://jaikisaansolar.com/terms-and-conditions/): Terms for using the JaiKisaan Solar website and services
+> JaiKisaan Solar (Jai Kisaan Solar Private Limited) is a Jaipur, Rajasthan based solar company providing "Precision Solar Engineering": site survey, design, installation, net metering support and maintenance of rooftop solar for homes, commercial and industrial solar plants, and solar water pumps for farmers. Service states: Rajasthan, Madhya Pradesh, Uttar Pradesh, Punjab, Telangana and Delhi NCR.
 
 ## Services
+- [Residential Rooftop Solar](https://jaikisaansolar.com/services/residential-solar/): Home rooftop systems, subsidy guidance, net metering
+- [Commercial & Industrial Solar](https://jaikisaansolar.com/services/commercial-industrial-solar/): Plants for factories, offices, schools, warehouses
+- [Solar Water Pumps](https://jaikisaansolar.com/services/solar-water-pump/): Farm irrigation pumps with PM-KUSUM guidance
 
-- [Residential Solar](https://jaikisaansolar.com/services/residential-solar/): On-grid net-metered rooftop solar for homes and housing societies with PM Surya Ghar subsidy assistance
-- [Commercial & Industrial Solar](https://jaikisaansolar.com/services/commercial-industrial-solar/): Engineered rooftop and ground-mounted plants for factories, cold chains, schools, hospitals, and offices
-- [Solar Water Pumps](https://jaikisaansolar.com/services/solar-water-pump/): 3 kW to 15 kW farm solar pumps under PM-KUSUM Component B & C
+## Guides
+- [Solar Subsidy Guide](https://jaikisaansolar.com/solar-subsidy/): PM Surya Ghar and PM-KUSUM eligibility and process
+- [Solar Savings Calculator](https://jaikisaansolar.com/solar-calculator/): Estimate system size, cost and savings
+- [FAQ](https://jaikisaansolar.com/faq/): Cost, subsidy, net metering, maintenance
+- [Blog](https://jaikisaansolar.com/blog/): Solar guides and updates
 
 ## Locations
+- [Rajasthan](https://jaikisaansolar.com/locations/rajasthan/) | [Jaipur](https://jaikisaansolar.com/locations/rajasthan/jaipur/) | [Madhya Pradesh](https://jaikisaansolar.com/locations/madhya-pradesh/) | [Uttar Pradesh](https://jaikisaansolar.com/locations/uttar-pradesh/) | [Punjab](https://jaikisaansolar.com/locations/punjab/) | [Telangana](https://jaikisaansolar.com/locations/telangana/) | [Delhi NCR](https://jaikisaansolar.com/locations/delhi/)
 
-- [Locations Hub](https://jaikisaansolar.com/locations/): Operational presence across Rajasthan, Madhya Pradesh, Uttar Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR
-- [Rajasthan](https://jaikisaansolar.com/locations/rajasthan/): Rooftop, C&I, and farm solar installations across Rajasthan DISCOMs
-- [Jaipur](https://jaikisaansolar.com/locations/rajasthan/jaipur/): Corporate HQ and rooftop solar EPC services in Jaipur
-- [Madhya Pradesh](https://jaikisaansolar.com/locations/madhya-pradesh/): Rooftop systems and commercial plants via Indore hub
-- [Uttar Pradesh](https://jaikisaansolar.com/locations/uttar-pradesh/): Residential, cold chain, and agri solar across Lucknow, Agra, and Kanpur
-- [Punjab](https://jaikisaansolar.com/locations/punjab/): Rooftop solar and agricultural microgrids via Amritsar hub
-- [Telangana](https://jaikisaansolar.com/locations/telangana/): Industrial rooftop and C&I deployments from Hyderabad hub
-- [Delhi NCR](https://jaikisaansolar.com/locations/delhi/): Residential, society, and corporate solar installations via Surajmal Vihar Delhi office
+## Company
+- [About](https://jaikisaansolar.com/about/)
+- [Projects](https://jaikisaansolar.com/projects/)
+- [Contact](https://jaikisaansolar.com/contact/)
