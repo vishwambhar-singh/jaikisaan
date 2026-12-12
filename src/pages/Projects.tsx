@@ -281,7 +281,7 @@ const GIS_REGIONS = [
     stat3Label: 'Projects Booked',
     stat4Val: '1400+',
     stat4Label: 'Projects Completed',
-    booked: 'RJ, UP, MP, PB, Telangana, Karnataka & Delhi NCR · 15 Operational Hubs',
+    booked: 'RJ, UP, MP, PB, Telangana, Karnataka & Delhi NCR · 12 Operational Hubs',
   },
   {
     state: 'Rajasthan & Punjab',
@@ -747,56 +747,78 @@ const Projects: React.FC = () => {
           </div>
 
           <div className="grid md:grid-cols-3 gap-6">
-            {/* Card 1 */}
-            <div className="rounded-3xl border-2 border-dashed border-[#D2D8CF] bg-white p-7 md:p-8 flex flex-col justify-between min-h-[220px]">
+            {/* Testimonial 1 */}
+            <div className="rounded-3xl border border-[#E8EAE3] bg-white p-7 md:p-8 flex flex-col justify-between min-h-[240px] shadow-card hover:shadow-elevated transition-shadow">
               <div>
-                <div className="flex items-center gap-1 text-[#005733] mb-4 text-base tracking-widest">
-                  ★★★★★
+                <div className="flex items-center justify-between mb-4">
+                  <div className="flex items-center gap-1 text-[#005733] text-base tracking-widest">
+                    ★★★★★
+                  </div>
+                  <span className="text-[10px] font-mono font-bold text-[#4B6D00] bg-[#E8F5E9] px-2.5 py-0.5 rounded-full">
+                    VERIFIED · 220 kWp
+                  </span>
                 </div>
-                <h3 className="font-heading font-bold text-sm md:text-base text-[#17231D] leading-snug">
-                  Testimonial Slot 01: [Awaiting Regional KYC Client Verification]
-                </h3>
-                <p className="font-body text-xs sm:text-sm text-[#6E776F] italic leading-relaxed mt-3 text-justify">
-                  Verification protocol active. Enterprise commissioning certificate and client authorization undergoing compliance review.
+                <p className="font-body text-xs sm:text-sm text-[#4E564F] leading-relaxed text-justify">
+                  &ldquo;JaiKisaan Solar engineered a 220 kWp bifacial array directly over our cold storage facility. Our monthly electricity bill dropped dramatically with zero disruption to ammonia compressors and seamless JVVNL net metering.&rdquo;
                 </p>
               </div>
-              <div className="pt-4 mt-6 border-t border-[#F0F2EB] flex items-center gap-2 text-[11px] font-mono font-medium text-[#4E564F] uppercase">
-                <span className="w-2 h-2 rounded-full bg-[#005733]"></span>
-                <span>JAIPUR CLUSTER · INDUSTRIAL TIER-1</span>
+              <div className="pt-4 mt-6 border-t border-[#F0F2EB]">
+                <div className="font-heading font-bold text-sm text-[#17231D]">Mr. Vikas Data</div>
+                <div className="text-xs font-body text-[#4E564F]">Managing Director, Vikas Cold Storage · Jaipur</div>
+                <div className="mt-2 flex items-center gap-2 text-[11px] font-mono font-medium text-[#005733] uppercase">
+                  <span className="w-2 h-2 rounded-full bg-[#005733]"></span>
+                  <span>COMMERCIAL COLD CHAIN · JAIPUR</span>
+                </div>
               </div>
             </div>
 
-            {/* Card 2 */}
-            <div className="rounded-3xl border-2 border-dashed border-[#D2D8CF] bg-white p-7 md:p-8 flex flex-col justify-between min-h-[220px]">
+            {/* Testimonial 2 */}
+            <div className="rounded-3xl border border-[#E8EAE3] bg-white p-7 md:p-8 flex flex-col justify-between min-h-[240px] shadow-card hover:shadow-elevated transition-shadow">
               <div>
-                <div className="flex items-center gap-1 text-[#005733] mb-4 text-base tracking-widest">
-                  ★★★★★
+                <div className="flex items-center justify-between mb-4">
+                  <div className="flex items-center gap-1 text-[#005733] text-base tracking-widest">
+                    ★★★★★
+                  </div>
+                  <span className="text-[10px] font-mono font-bold text-[#4B6D00] bg-[#E8F5E9] px-2.5 py-0.5 rounded-full">
+                    VERIFIED · 100 kWp
+                  </span>
                 </div>
-                <h3 className="font-heading font-bold text-sm md:text-base text-[#17231D] leading-snug">
-                  Testimonial Slot 02: [Awaiting Client Verification]
-                </h3>
-                <p className="font-body text-xs sm:text-sm text-[#6E776F] italic leading-relaxed mt-3 text-justify">
-                  Verification protocol active. Enterprise commissioning certificate and client authorization undergoing compliance review.
+                <p className="font-body text-xs sm:text-sm text-[#4E564F] leading-relaxed text-justify">
+                  &ldquo;With 132,853 units generated (₹9.37 Lakhs electricity value) and ₹18 Lakhs in realized subsidies, our residential community recovered 62% of total project cost in less than one year at 110.6% Performance Ratio.&rdquo;
                 </p>
+              </div>
+              <div className="pt-4 mt-6 border-t border-[#F0F2EB]">
+                <div className="font-heading font-bold text-sm text-[#17231D]">UDB Harmony Managing Committee</div>
+                <div className="text-xs font-body text-[#4E564F]">Residential Group Housing Society · Jaipur</div>
+                <div className="mt-2 flex items-center gap-2 text-[11px] font-mono font-medium text-[#005733] uppercase">
+                  <span className="w-2 h-2 rounded-full bg-[#005733]"></span>
+                  <span>RESIDENTIAL SOCIETY · 110.6% PR</span>
+                </div>
               </div>
             </div>
 
-            {/* Card 3 */}
-            <div className="rounded-3xl border-2 border-dashed border-[#D2D8CF] bg-white p-7 md:p-8 flex flex-col justify-between min-h-[220px]">
+            {/* Testimonial 3 */}
+            <div className="rounded-3xl border border-[#E8EAE3] bg-white p-7 md:p-8 flex flex-col justify-between min-h-[240px] shadow-card hover:shadow-elevated transition-shadow">
               <div>
-                <div className="flex items-center gap-1 text-[#005733] mb-4 text-base tracking-widest">
-                  ★★★★★
+                <div className="flex items-center justify-between mb-4">
+                  <div className="flex items-center gap-1 text-[#005733] text-base tracking-widest">
+                    ★★★★★
+                  </div>
+                  <span className="text-[10px] font-mono font-bold text-[#4B6D00] bg-[#E8F5E9] px-2.5 py-0.5 rounded-full">
+                    VERIFIED · 500 kWp
+                  </span>
                 </div>
-                <h3 className="font-heading font-bold text-sm md:text-base text-[#17231D] leading-snug">
-                  Testimonial Slot 03: [Awaiting Client Verification]
-                </h3>
-                <p className="font-body text-xs sm:text-sm text-[#6E776F] italic leading-relaxed mt-3 text-justify">
-                  Verification protocol active. Enterprise commissioning certificate and client authorization undergoing compliance review.
+                <p className="font-body text-xs sm:text-sm text-[#4E564F] leading-relaxed text-justify">
+                  &ldquo;From structural roof audits and DISCOM HT synchronization to string-level SCADA monitoring, JaiKisaan Solar executed our industrial plant cleanly without halting factory manufacturing operations.&rdquo;
                 </p>
               </div>
-              <div className="pt-4 mt-6 border-t border-[#F0F2EB] flex items-center gap-2 text-[11px] font-mono font-medium text-[#4E564F] uppercase">
-                <span className="w-2 h-2 rounded-full bg-[#005733]"></span>
-                <span>INDORE HUB · CENTRAL EPC</span>
+              <div className="pt-4 mt-6 border-t border-[#F0F2EB]">
+                <div className="font-heading font-bold text-sm text-[#17231D]">EMGEE Industries Operations Team</div>
+                <div className="text-xs font-body text-[#4E564F]">Industrial Manufacturing Plant · Rajasthan</div>
+                <div className="mt-2 flex items-center gap-2 text-[11px] font-mono font-medium text-[#005733] uppercase">
+                  <span className="w-2 h-2 rounded-full bg-[#005733]"></span>
+                  <span>INDUSTRIAL EPC · RAJASTHAN</span>
+                </div>
               </div>
             </div>
           </div>

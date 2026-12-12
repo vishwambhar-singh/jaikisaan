@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { asset } from '../lib/assets';
 import { submitInquiryToEmail } from '../lib/mail';
 import SolarSavingsCalculator from '../components/SolarSavingsCalculator';
@@ -701,7 +701,7 @@ const ProjectShowcaseSection: React.FC = () => {
         <div className="grid lg:grid-cols-12 gap-8 items-stretch">
           {/* Left Column: 1 Tall Flagship Card — UDB Harmony (7 cols) */}
           <div className="lg:col-span-7 rounded-3xl overflow-hidden bg-white border border-[#E8EAE3] shadow-card hover:shadow-elevated transition-shadow flex flex-col group">
-            <div className="h-80 sm:h-96 lg:h-[460px] relative overflow-hidden">
+            <div className="h-72 sm:h-80 lg:h-[360px] relative overflow-hidden">
               <img
                 src={asset('/assets/images/5db45a4e1ad928206d57e0afc7e7917f3d641b92.jpg')}
                 alt="UDB Harmony 100 kWp Residential Group Housing Society"
@@ -711,21 +711,65 @@ const ProjectShowcaseSection: React.FC = () => {
               <div className="absolute top-5 left-5 bg-brand-forest text-brand-lime text-xs font-mono font-bold px-3 py-1 rounded-full">
                 100 kWp Residential Society · 110.6% PR
               </div>
-              <div className="absolute bottom-6 left-6 right-6 text-white">
+              <div className="absolute bottom-5 left-6 right-6 text-white">
                 <span className="text-xs font-mono text-brand-lime uppercase">Jaipur, Rajasthan · Success Story</span>
                 <h3 className="font-heading font-extrabold text-2xl sm:text-3xl mt-1">UDB Harmony — Residential Group Housing</h3>
-                <p className="font-body text-xs sm:text-sm text-gray-200 mt-2 line-clamp-2 text-justify">
+                <p className="font-body text-xs sm:text-sm text-gray-200 mt-1.5 line-clamp-2 text-justify">
                   132,853 units generated (₹9.37 Lakhs electricity value) and ₹18 Lakhs subsidy realized — recovering 62% of project cost (₹27.43L of ₹44L) in less than one year.
                 </p>
-                <div className="flex flex-wrap items-center gap-4 mt-4 pt-3 border-t border-white/20 text-xs font-mono">
-                  <span>62% Cost Recovered &lt; 1 Yr</span>
-                  <span>•</span>
-                  <span>132,853 Units</span>
-                  <span>•</span>
-                  <Link to="/projects" className="text-brand-lime font-bold hover:underline ml-auto">
-                    Explore Projects →
-                  </Link>
+              </div>
+            </div>
+
+            {/* Detailed Metrics & Scope Fill Section matching right column cards */}
+            <div className="p-6 sm:p-8 flex flex-col justify-between gap-6 flex-1 bg-white">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <div className="p-3.5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
+                  <div className="font-heading font-extrabold text-lg sm:text-xl text-brand-forest">132,853</div>
+                  <div className="text-[11px] font-mono text-[#3F4942] mt-0.5">Units Generated</div>
                 </div>
+                <div className="p-3.5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
+                  <div className="font-heading font-extrabold text-lg sm:text-xl text-[#1A1C19]">₹9.37L</div>
+                  <div className="text-[11px] font-mono text-[#3F4942] mt-0.5">Electricity Value</div>
+                </div>
+                <div className="p-3.5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
+                  <div className="font-heading font-extrabold text-lg sm:text-xl text-[#4B6D00]">₹18 Lakh</div>
+                  <div className="text-[11px] font-mono text-[#3F4942] mt-0.5">Subsidy Realized</div>
+                </div>
+                <div className="p-3.5 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
+                  <div className="font-heading font-extrabold text-lg sm:text-xl text-brand-forest">62% &lt; 1 Yr</div>
+                  <div className="text-[11px] font-mono text-[#3F4942] mt-0.5">Cost Recovered</div>
+                </div>
+              </div>
+
+              <div className="flex flex-col gap-3">
+                <div className="text-[11px] font-mono font-bold text-[#4B6D00] uppercase tracking-wider">
+                  Verified Turnkey Community Scope
+                </div>
+                <div className="grid sm:grid-cols-2 gap-2.5 text-xs font-body text-[#3F4942]">
+                  <div className="flex items-center gap-2 bg-[#F9FAF4] px-3 py-2 rounded-xl border border-[#E8EAE3]">
+                    <span className="w-1.5 h-1.5 rounded-full bg-brand-forest flex-shrink-0" />
+                    <span>EPC Design, Net Metering &amp; JVVNL Liaison</span>
+                  </div>
+                  <div className="flex items-center gap-2 bg-[#F9FAF4] px-3 py-2 rounded-xl border border-[#E8EAE3]">
+                    <span className="w-1.5 h-1.5 rounded-full bg-brand-forest flex-shrink-0" />
+                    <span>PM Surya Ghar Housing Society Subsidy</span>
+                  </div>
+                  <div className="flex items-center gap-2 bg-[#F9FAF4] px-3 py-2 rounded-xl border border-[#E8EAE3]">
+                    <span className="w-1.5 h-1.5 rounded-full bg-brand-forest flex-shrink-0" />
+                    <span>Live Digital SCADA Yield Telemetry</span>
+                  </div>
+                  <div className="flex items-center gap-2 bg-[#F9FAF4] px-3 py-2 rounded-xl border border-[#E8EAE3]">
+                    <span className="w-1.5 h-1.5 rounded-full bg-brand-forest flex-shrink-0" />
+                    <span>Scheduled O&amp;M &amp; Power Module Cleaning</span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="pt-3 border-t border-[#E8EAE3] flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+                <span className="text-[#3F4942]">₹27.43 Lakhs recovered against ₹44 Lakhs total CAPEX</span>
+                <Link to="/projects" className="text-brand-forest font-bold hover:underline">
+                  Explore All Projects →
+                </Link>
               </div>
             </div>
           </div>
@@ -1263,22 +1307,40 @@ const ConversionSection: React.FC = () => {
 };
 
 // ─── Master Home Page Component ───────────────────────────────────────────────
-const Home: React.FC = () => (
-  <>
-    <HeroSection />
-    <FeatureStrip />
-    <AboutSection />
-    <CEOMessageBanner />
-    <SolutionsSection />
-    <GreenBondsSection />
-    <WhyChooseUsSection />
-    <ProjectShowcaseSection />
-    <SustainabilitySection />
-    <InsightsSection />
-    <CalculatorSection />
-    <TestimonialsSection />
-    <ConversionSection />
-  </>
-);
+// ─── Master Home Page Component ───────────────────────────────────────────────
+const Home: React.FC = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    const clean = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+    if (clean === '/solar-calculator' || clean === '/calculator') {
+      setTimeout(() => {
+        document.getElementById('calculator')?.scrollIntoView({ behavior: 'smooth' });
+      }, 120);
+    } else if (clean === '/feasibility') {
+      setTimeout(() => {
+        document.getElementById('feasibility')?.scrollIntoView({ behavior: 'smooth' });
+      }, 120);
+    }
+  }, [pathname]);
+
+  return (
+    <>
+      <HeroSection />
+      <FeatureStrip />
+      <AboutSection />
+      <CEOMessageBanner />
+      <SolutionsSection />
+      <GreenBondsSection />
+      <WhyChooseUsSection />
+      <ProjectShowcaseSection />
+      <SustainabilitySection />
+      <InsightsSection />
+      <CalculatorSection />
+      <TestimonialsSection />
+      <ConversionSection />
+    </>
+  );
+};
 
 export default Home;

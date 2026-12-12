@@ -309,7 +309,7 @@ const About: React.FC = () => {
               <div className="p-4 sm:p-6 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
                 <div className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brand-forest">1400+</div>
                 <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] mt-2">Projects Completed</div>
-                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">15 Operational Hubs · Est. 2022</p>
+                <p className="font-body text-[11px] sm:text-xs text-[#3F4942] mt-1">12 Operational Hubs · Est. 2022</p>
               </div>
             </div>
           </div>
@@ -419,7 +419,7 @@ const About: React.FC = () => {
             {[
               { label: 'Tier-1 BOS Hardware', sub: 'Waaree / Adani Bifacial' },
               { label: 'Bankable Financial Engineering', sub: 'Sec 32 40% Tax Alpha' },
-              { label: '48-Hour Rapid Regional O&M', sub: '15 Mobile Field Hubs' },
+              { label: '48-Hour Rapid Regional O&M', sub: '12 Mobile Field Hubs' },
               { label: 'Sovereign Grid Security', sub: 'CEA Anti-Islanding Standards' },
             ].map((p) => (
               <div key={p.label} className="p-4 rounded-xl bg-[#F3F4EE] border border-[#E8EAE3] text-center">

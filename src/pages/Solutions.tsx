@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState, useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import {
   ArrowRight, CheckCircle, Zap, Sun, Battery, Droplets, Building2,
   Home as HomeIcon, MessageCircle, Shield, Award
@@ -290,7 +290,29 @@ const ALL_FAQS: FAQItem[] = [
 ];
 
 const Solutions: React.FC = () => {
+  const { pathname } = useLocation();
   const [activeFaqCategory, setActiveFaqCategory] = useState('All (16)');
+
+  useEffect(() => {
+    const clean = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+    const sectionMap: Record<string, string> = {
+      '/services/residential-solar': 'rooftop',
+      '/services/commercial-industrial-solar': 'utility',
+      '/services/solar-water-pump': 'agri-pumps',
+      '/faq': 'solar-faq',
+      '/faqs': 'solar-faq',
+    };
+    const targetId = sectionMap[clean];
+    if (targetId) {
+      setTimeout(() => {
+        const el = document.getElementById(targetId);
+        if (el) {
+          const y = el.getBoundingClientRect().top + window.pageYOffset - 100;
+          window.scrollTo({ top: y, behavior: 'smooth' });
+        }
+      }, 120);
+    }
+  }, [pathname]);
 
   const filteredFaqs = ALL_FAQS.filter((faq) => {
     if (activeFaqCategory === 'All (16)') return true;

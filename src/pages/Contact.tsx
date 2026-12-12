@@ -1,6 +1,6 @@
 
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState, useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { submitInquiryToEmail } from '../lib/mail';
 import {
   Phone, Mail, MapPin, MessageCircle, CheckCircle, Clock, ArrowRight,
@@ -135,37 +135,10 @@ const HUBS: Hub[] = [
     phone: '+91 81309 60888',
     state: 'Delhi NCR',
   },
-  {
-    badge: 'Associate Location',
-    name: 'Sunrise Solar · Jaipur',
-    division: 'Regional Associate',
-    address: '08, Ganesh Nagar, Benar Road, Jaipur, Rajasthan, India',
-    phoneLabel: 'Directory Direct:',
-    phone: '+91 7239992778',
-    state: 'Rajasthan',
-  },
-  {
-    badge: 'Associate Location',
-    name: 'Sungrid Solar · Bayana',
-    division: 'Eastern Rajasthan Associate',
-    address: 'Upadhyay Tower, Bayana, Bharatpur, Rajasthan, India',
-    phoneLabel: 'Directory Direct:',
-    phone: '+91 7239992778',
-    state: 'Rajasthan',
-  },
-  {
-    badge: 'Associate Location',
-    name: 'Satnaara Solar · Jaipur',
-    division: 'Urban Jaipur Associate',
-    address: 'Agrasen Tower, Vidyadhar Nagar, Jaipur, Rajasthan, India',
-    phoneLabel: 'Directory Direct:',
-    phone: '+91 7239992778',
-    state: 'Rajasthan',
-  },
 ];
 
 const FILTER_TABS = [
-  'All Hubs (15 Displayed)',
+  'All Hubs (12 Displayed)',
   'Rajasthan',
   'Uttar Pradesh',
   'Madhya Pradesh',
@@ -175,8 +148,25 @@ const FILTER_TABS = [
   'Delhi NCR',
 ];
 
+const ROUTE_STATE_MAP: Record<string, string> = {
+  '/locations/rajasthan': 'Rajasthan',
+  '/locations/rajasthan/jaipur': 'Rajasthan',
+  '/locations/madhya-pradesh': 'Madhya Pradesh',
+  '/locations/uttar-pradesh': 'Uttar Pradesh',
+  '/locations/punjab': 'Punjab',
+  '/locations/telangana': 'Telangana',
+  '/locations/delhi': 'Delhi NCR',
+};
+
 const Contact: React.FC = () => {
-  const [activeFilter, setActiveFilter] = useState('All Hubs (15 Displayed)');
+  const { pathname } = useLocation();
+  const [activeFilter, setActiveFilter] = useState('All Hubs (12 Displayed)');
+
+  useEffect(() => {
+    const clean = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+    const matched = ROUTE_STATE_MAP[clean];
+    setActiveFilter(matched || 'All Hubs (12 Displayed)');
+  }, [pathname]);
   const [submitting, setSubmitting] = useState(false);
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
@@ -237,7 +227,7 @@ const Contact: React.FC = () => {
                 <span className="text-[#C5F176]">Jai Kisaan Solar</span>
               </h1>
               <p className="font-body text-sm md:text-base text-[#A3B3AA] mt-4 leading-relaxed max-w-xl text-justify">
-                Take the leap to sovereign clean energy. From decentralized farming microgrids to multi-megawatt commercial cold chains, our engineering teams across 15 regional hubs spanning Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR are ready to assist you.
+                Take the leap to sovereign clean energy. From decentralized farming microgrids to multi-megawatt commercial cold chains, our engineering teams across 12 regional hubs spanning Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR are ready to assist you.
               </p>
             </div>
 
@@ -555,7 +545,7 @@ const Contact: React.FC = () => {
                 </span>
               </div>
               <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-[#17231D] tracking-tight">
-                Visit Us Across 15 Operational Hubs &amp; Regional Offices
+                Visit Us Across 12 Operational Hubs &amp; Regional Offices
               </h2>
               <p className="font-body text-xs sm:text-sm text-[#4E564F] mt-2 max-w-2xl leading-relaxed text-justify">
                 Fully staffed project command centres, customer liaison lounges, and EPC logistics depots across Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR.
