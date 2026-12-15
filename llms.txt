@@ -1,0 +1,22 @@
+# JaiKisaan Solar
+
+> JaiKisaan Solar (Jai Kisaan Solar Private Limited) is a Jaipur, Rajasthan based solar company providing "Precision Solar Engineering": site survey, design, installation, net metering support and maintenance of rooftop solar for homes, commercial and industrial solar plants, and solar water pumps for farmers. Service states: Rajasthan, Madhya Pradesh, Uttar Pradesh, Punjab, Telangana and Delhi NCR.
+
+## Services
+- [Residential Rooftop Solar](https://jaikisaansolar.com/services/residential-solar/): Home rooftop systems, subsidy guidance, net metering
+- [Commercial & Industrial Solar](https://jaikisaansolar.com/services/commercial-industrial-solar/): Plants for factories, offices, schools, warehouses
+- [Solar Water Pumps](https://jaikisaansolar.com/services/solar-water-pump/): Farm irrigation pumps with PM-KUSUM guidance
+
+## Guides
+- [Solar Subsidy Guide](https://jaikisaansolar.com/solar-subsidy/): PM Surya Ghar and PM-KUSUM eligibility and process
+- [Solar Savings Calculator](https://jaikisaansolar.com/solar-calculator/): Estimate system size, cost and savings
+- [FAQ](https://jaikisaansolar.com/faq/): Cost, subsidy, net metering, maintenance
+- [Blog](https://jaikisaansolar.com/blog/): Solar guides and updates
+
+## Locations
+- [Rajasthan](https://jaikisaansolar.com/locations/rajasthan/) | [Jaipur](https://jaikisaansolar.com/locations/rajasthan/jaipur/) | [Madhya Pradesh](https://jaikisaansolar.com/locations/madhya-pradesh/) | [Uttar Pradesh](https://jaikisaansolar.com/locations/uttar-pradesh/) | [Punjab](https://jaikisaansolar.com/locations/punjab/) | [Telangana](https://jaikisaansolar.com/locations/telangana/) | [Delhi NCR](https://jaikisaansolar.com/locations/delhi/)
+
+## Company
+- [About](https://jaikisaansolar.com/about/)
+- [Projects](https://jaikisaansolar.com/projects/)
+- [Contact](https://jaikisaansolar.com/contact/)
