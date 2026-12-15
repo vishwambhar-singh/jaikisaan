@@ -216,6 +216,12 @@ function upsertCanonical(href: string) {
   link.href = href;
 }
 
+declare global {
+  interface Window {
+    gtag?: (...args: unknown[]) => void;
+  }
+}
+
 const SeoMeta: React.FC = () => {
   const { pathname } = useLocation();
 
@@ -225,6 +231,13 @@ const SeoMeta: React.FC = () => {
     document.title = entry.title;
     upsertMetaTag('description', entry.description);
     upsertCanonical(entry.canonical);
+
+    if (typeof window.gtag === 'function') {
+      window.gtag('config', 'G-KZ30P08HR2', {
+        page_path: pathname,
+        page_title: entry.title,
+      });
+    }
   }, [pathname]);
 
   return null;
