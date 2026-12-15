@@ -36,6 +36,7 @@ jobs:
         run: npm run build
 
       - name: Prepare deployment directory
+        if: github.repository == 'Cityscene-Global-pvt-ltd/jaikisaansolar-website'
         uses: appleboy/ssh-action@v1.2.2
         with:
           host: ${{ secrets.DEPLOY_HOST }}
@@ -48,6 +49,7 @@ jobs:
             find /opt/apps/jaikisaansolar-website/frontend -mindepth 1 -maxdepth 1 -exec rm -rf {} +
 
       - name: Copy frontend to EC2
+        if: github.repository == 'Cityscene-Global-pvt-ltd/jaikisaansolar-website'
         uses: appleboy/scp-action@v0.1.7
         with:
           host: ${{ secrets.DEPLOY_HOST }}
