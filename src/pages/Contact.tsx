@@ -27,7 +27,7 @@ const HUBS: Hub[] = [
     division: 'State Command NOC & Dispatch',
     address: 'Jai Kisaan Solar Pvt. Ltd., S.P Tower, 150, Sirsi Rd, Officers Campus Colony, Jaipur, Rajasthan 302012',
     phoneLabel: 'Director Desk:',
-    phone: '+91 7239992778',
+    phone: '+91 7982940751',
     email: 'info@jaikisaansolar.com',
     state: 'Rajasthan',
   },
@@ -57,7 +57,7 @@ const HUBS: Hub[] = [
     division: 'Pumping & High-Torque Dispatch',
     address: 'Chungi No. 03, Udaipurwati, Jhunjhunu District, Rajasthan',
     phoneLabel: 'Zonal Helpline:',
-    phone: '+91 7239992778',
+    phone: '+91 7982940751',
     state: 'Rajasthan',
   },
   {
@@ -76,7 +76,7 @@ const HUBS: Hub[] = [
     division: 'Industrial Rooftop & Cold Storage',
     address: '8th Floor, Corporate Park, Zudio Building / Adhar Building, Opposite GG Hospital, Sanjay Palace, Civil Lines, Agra, UP – 282002',
     phoneLabel: 'Corporate Direct:',
-    phone: '+91 7239992778',
+    phone: '+91 7982940751',
     state: 'Uttar Pradesh',
   },
   {
@@ -85,7 +85,7 @@ const HUBS: Hub[] = [
     division: 'Heavy Manufacturing & Captive Plants',
     address: '127/T/25, Canal Colony, Vinoba Nagar, Juhi Kalan, Kidwai Nagar, Kanpur, Uttar Pradesh – 208014',
     phoneLabel: 'Regional Line:',
-    phone: '+91 7239992778',
+    phone: '+91 7982940751',
     state: 'Uttar Pradesh',
   },
   {
@@ -103,7 +103,7 @@ const HUBS: Hub[] = [
     division: 'Telangana C&I & Green Hydrogen',
     address: 'Floor 3, Oyster Complex, Awfis Oyster Complex, Greenlands Road, Somajiguda, Hyderabad, Telangana – 500016',
     phoneLabel: 'Telangana Desk:',
-    phone: '+91 7239992778',
+    phone: '+91 7982940751',
     state: 'Telangana',
   },
   {
@@ -113,7 +113,7 @@ const HUBS: Hub[] = [
     division: 'Karnataka C&I, Tech Parks & EV Microgrids',
     address: 'HSR Layout Sector 2, 27th Main Road & Peenya Industrial Tech Corridor, Bengaluru, Karnataka – 560102',
     phoneLabel: 'Karnataka Desk:',
-    phone: '+91 7239992778',
+    phone: '+91 7982940751',
     state: 'Karnataka',
   },
   {
@@ -122,7 +122,7 @@ const HUBS: Hub[] = [
     division: 'Agri Microgrids & Cold Storage',
     address: 'Vrindavan Garden, Fateh Garh Churiya Road, Lane No. 2, Amritsar, Punjab',
     phoneLabel: 'Punjab Helpdesk:',
-    phone: '+91 7239992778',
+    phone: '+91 7982940751',
     state: 'Punjab',
   },
   {
@@ -249,8 +249,8 @@ const Contact: React.FC = () => {
               </div>
               <div className="pt-3 text-xs font-mono text-[#A3B3AA] flex items-center justify-between">
                 <span>Toll-Free Dispatch:</span>
-                <a href="tel:+917239992778" className="text-white font-bold hover:text-[#C5F176]">
-                  +91 7239992778
+                <a href="tel:+917982940751" className="text-white font-bold hover:text-[#C5F176]">
+                  +91 7982940751
                 </a>
               </div>
             </div>
@@ -442,10 +442,10 @@ const Contact: React.FC = () => {
                 <div className="mt-5 p-4 rounded-2xl bg-[#F9FAF4] border border-[#E8EAE3]">
                   <div className="text-[10px] font-mono text-[#6E776F] uppercase tracking-wider">PRIMARY ENGINEERING HOTLINE</div>
                   <a
-                    href="tel:+917239992778"
+                    href="tel:+917982940751"
                     className="font-heading font-extrabold text-2xl text-[#005733] hover:underline flex items-center gap-2 mt-1"
                   >
-                    <span>+91 7239992778</span>
+                    <span>+91 7982940751</span>
                     <span className="text-sm">↗</span>
                   </a>
                   <p className="text-[11px] font-body text-[#6E776F] mt-1">
@@ -483,7 +483,7 @@ const Contact: React.FC = () => {
                 </div>
 
                 <a
-                  href="https://wa.me/917239992778"
+                  href="https://wa.me/917982940751"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-4 w-full h-11 px-4 rounded-xl bg-[#E8F5E9] hover:bg-[#D4EDDA] text-[#005733] font-heading font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-colors border border-[#B2DFBD]"
@@ -722,7 +722,7 @@ const Contact: React.FC = () => {
               </div>
 
               <a
-                href="tel:+917239992778"
+                href="tel:+917982940751"
                 className="mt-3 inline-flex items-center justify-center gap-2 h-12 px-6 rounded-xl bg-[#C5F176] hover:bg-[#d6f799] text-[#17231D] font-heading font-bold text-xs uppercase tracking-wider transition-colors shadow-glow-lime text-center w-full"
               >
                 Call Immediate Field Desk 📞
