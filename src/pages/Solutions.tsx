@@ -16,7 +16,7 @@ const SOLUTIONS = [
     eyebrow: 'Residential, C&I & Housing Societies',
     title: 'Rooftop Solar Installation',
     subtitle: 'Customized on-grid net-metered rooftop systems for homes, factories, and commercial institutions.',
-    desc: 'At JaiKisaan Solar, we take pride in being one of the most trusted solar installers and EPC providers. We offer comprehensive rooftop solar solutions for residential, commercial, and industrial sectors, ensuring sustainable energy, lower electricity bills, and seamless net metering approvals under PM Surya Ghar and state DISCOM regulations.',
+    desc: 'At Jai Kisaan Solar, we provide reliable solar panel installation for home and complete residential solar installation solutions designed to reduce electricity bills and promote clean energy. From rooftop assessment and customized system design to installation, net metering approvals, and commissioning, we deliver end-to-end solar solutions with high-quality components, expert engineering, and long-term performance support.',
     image: '/assets/images/5646a8061d9fc24e1f2e7653ea3d0e6b9eff6a2e.jpg',
     icon: HomeIcon,
     stats: [
@@ -39,7 +39,7 @@ const SOLUTIONS = [
     eyebrow: 'Ground-Mount & Captive Open-Access',
     title: 'Utility-Scale EPC Construction',
     subtitle: 'Large-scale MW-capacity solar energy solutions engineered to global quality and performance standards.',
-    desc: 'We provide large-scale, efficient, and reliable utility-scale solar EPC projects supporting the national transition to renewable energy. From geotechnical analysis and solar resource assessment to civil engineering, high-voltage substation connectivity, and SCADA dispatch, our turnkey execution ensures maximized generation yield and bankable project IRRs.',
+    desc: 'As a trusted commercial solar EPC company, Jai Kisaan Solar provides comprehensive EPC solutions for large-scale ground-mounted solar power plants and commercial energy projects. From engineering and procurement to construction, grid connectivity, and commissioning, we deliver cost-effective solar infrastructure. Our team also helps businesses understand commercial solar system cost, project feasibility, and energy savings to maximize their return on investment.',
     image: '/assets/images/86f4a949d08f6296a12f8e095d8f906c5f5481b1.jpg',
     icon: Building2,
     stats: [
@@ -62,7 +62,7 @@ const SOLUTIONS = [
     eyebrow: 'Power Evacuation & Infrastructure',
     title: 'Transmission Line Services',
     subtitle: 'Reliable energy evacuation through expertly engineered transmission lines and efficient substations.',
-    desc: 'We specialize in the seamless execution of transmission line projects and the establishment of high-efficiency substations. Our comprehensive approach ensures optimal transmission routes, right-of-way clearances, tower erection, conductor stringing, and precision testing for dependable energy distribution connecting solar plants to the central grid.',
+    desc: 'Jai Kisaan Solar offers professional transmission line services to ensure reliable power evacuation and seamless grid connectivity for renewable energy projects. Our expertise supports solar panel installation projects through transmission infrastructure, grid interconnection, substation development, and power distribution. We also support infrastructure planning for projects ranging from utility-scale solar plants to solar panel installation for home requirements, ensuring efficient and dependable energy transmission.',
     image: '/assets/images/ac967a322b0196b6b20ad68acd24ab8e58c871f5.jpg',
     icon: Zap,
     stats: [

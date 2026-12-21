@@ -118,12 +118,6 @@ const LEADERSHIP = [
     image: '/assets/images/sanjeev-kumar-portrait.jpg',
   },
   {
-    name: 'Ravi Tiwari',
-    role: 'State Head – Rajasthan & Punjab · HQ: Jaipur',
-    bio: '7+ years in solar project management. Spearheaded numerous large-scale solar projects across Rajasthan, focusing on commercial and industrial installations with deep expertise in policy navigation.',
-    image: '/assets/images/ec93fb54d6f34afd281f8e8c0cae0dd28a7d011e.jpg',
-  },
-  {
     name: 'Arpit Choudhary',
     role: 'State Head – Uttar Pradesh · HQ: Lucknow',
     bio: '5+ years in commercial solar development. Led successful expansion into UP’s residential and industrial sector, delivering significant energy savings for manufacturing clients with innovative financing.',
@@ -268,10 +262,10 @@ const About: React.FC = () => {
                 EPC EXCELLENCE
               </span>
               <h2 className="font-heading font-extrabold text-3xl sm:text-4xl text-[#1A1C19] leading-tight">
-                Engineering Renewable Sovereignty for India&apos;s Future
+                Utility-Scale Solar EPC Installation
               </h2>
               <p className="font-body text-base text-[#3F4942] leading-relaxed text-justify">
-                Established in 2022 and headquartered in Jaipur, Jai Kisaan Solar is a technology-enabled solar EPC company within the SunScope Group, focused on accelerating rooftop solar adoption across residential, agricultural, commercial, institutional, and utility sectors. Operating across Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR, we bridge the gap between fragmented local installers and large utility EPCs with standardised digital execution.
+                Jai Kisaan Solar delivers end-to-end Utility-Scale Solar EPC Installation services, specializing in ground-mounted solar power plants, large-scale solar project development, and renewable energy infrastructure. From engineering and procurement to construction, installation, and commissioning, we provide reliable solar EPC solutions for commercial, industrial, institutional, and utility-scale projects. With a strong presence across Rajasthan, Uttar Pradesh, Madhya Pradesh, Punjab, Telangana, Karnataka, and Delhi NCR, we focus on efficient project execution, quality engineering, and long-term energy generation.
               </p>
               <div className="flex flex-col gap-3 pt-2">
                 {[
@@ -601,7 +595,7 @@ const About: React.FC = () => {
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {LEADERSHIP.map((leader) => (
               <div
                 key={leader.name}
@@ -702,7 +696,7 @@ const About: React.FC = () => {
               <h2 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#1A1C19] leading-tight">
                 Our People Are the Driving Force Behind Our Success
               </h2>
-              <div className="flex flex-col gap-3.5 text-sm font-body text-[#3F4942] leading-relaxed">
+              <div className="flex flex-col gap-3.5 text-sm font-body text-[#3F4942] leading-relaxed text-justify">
                 <p>
                   At Jai Kisaan Solar, we recognize that our team members are the backbone of everything we achieve. We are deeply committed to fostering a culture of continuous growth, mutual respect, and leadership development.
                 </p>
@@ -734,6 +728,36 @@ const About: React.FC = () => {
                 </Link>
               </div>
             </div>
+          </div>
+
+          {/* Team Member Photo Gallery */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 mt-12">
+            {TEAM_MOMENTS.map((item, idx) => (
+              <button
+                key={item.title}
+                type="button"
+                onClick={() => setTeamSlide(idx)}
+                className={`text-left rounded-2xl overflow-hidden bg-white border transition-all shadow-card hover:shadow-elevated group ${
+                  teamSlide === idx ? 'border-brand-forest ring-2 ring-brand-forest/20' : 'border-[#E8EAE3]'
+                }`}
+              >
+                <div className="aspect-[4/3] overflow-hidden relative">
+                  <img
+                    src={asset(item.image)}
+                    alt={item.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+                <div className="p-3.5">
+                  <div className="font-heading font-bold text-xs sm:text-sm text-[#1A1C19] leading-snug">
+                    {item.title}
+                  </div>
+                  <div className="font-body text-[11px] text-[#4E564F] mt-0.5 line-clamp-1">
+                    {item.subtitle}
+                  </div>
+                </div>
+              </button>
+            ))}
           </div>
         </div>
       </section>
